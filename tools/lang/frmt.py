@@ -1864,3 +1864,17 @@ T.update({
 })
 
 KEEP |= {"Discord", "X", "Instagram"}  # names, the same in every language
+
+# ---------------------------------------------------------------- 1.3, November 2026
+#
+# The page was rewritten for seven films. Its strings live in frmt_13.json beside this file, one
+# list per English string in the usual order. About half of them are not new writing: they are the
+# sentences the app's film cards and the 1.3 store listing already carry in each language, so the
+# page, the store and the app say the same thing in the same words.
+import json as _json
+from pathlib import Path as _Path
+
+T.update({k: tuple(v) for k, v in
+          _json.loads(_Path(__file__).with_name("frmt_13.json").read_text()).items()})
+
+KEEP |= {"Orpiment 400", "Realgar 500", "Stibnite 400", "GRNGE", "app-id=6800928630"}

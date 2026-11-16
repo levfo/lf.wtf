@@ -5,9 +5,11 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-66ZSZNSB3X"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-66ZSZNSB3X');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FRMT: Film Simulation App for iPhone</title>
-<meta name="description" content="FRMT is a film simulation app for iPhone that models the film itself, not a colour filter: halation, interimage effects and density-based grain, developed from RAW on device.">
+<title>FRMT: Film Simulation Camera App for iPhone, No Subscription</title>
+<meta name="description" content="FRMT develops iPhone photos through seven films: slide, colour negative, cinema, and black and white, with halation and grain. $14.99 once, no subscription.">
 <meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="apple-itunes-app" content="app-id=6800928630">
 <link rel="alternate" hreflang="en" href="https://lf.wtf/frmt/">
 <link rel="alternate" hreflang="de" href="https://lf.wtf/de/frmt/">
 <link rel="alternate" hreflang="es" href="https://lf.wtf/es/frmt/">
@@ -23,11 +25,14 @@
 <link rel="canonical" href="https://lf.wtf/frmt/">
 <link rel="icon" href="/frmt/assets/icon.png">
 <link rel="apple-touch-icon" href="/frmt/assets/icon.png">
+<link rel="preload" as="image" href="/frmt/assets/ba-13-realgar.jpg" fetchpriority="high">
 
-<meta property="og:title" content="FRMT: Film Simulation App for iPhone">
-<meta property="og:description" content="Every other film app is a colour filter. FRMT simulates the film itself: halation, interimage effects and density-based grain, developed from RAW on your iPhone.">
-<meta property="og:image" content="https://lf.wtf/frmt/assets/hero.jpg">
-<meta property="og:image:alt" content="A castle keep at dusk developed through the FRMT film simulation.">
+<meta property="og:title" content="FRMT: Film Simulation Camera for iPhone">
+<meta property="og:description" content="Seven films, developed on your iPhone: slide, colour negative, cinema, and black and white. Halation, colour and grain are worked out for every photo.">
+<meta property="og:image" content="https://lf.wtf/frmt/assets/og-13.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A night street with neon signs, developed on Realgar 500.">
 <meta property="og:url" content="https://lf.wtf/frmt/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Levi Foster">
@@ -57,7 +62,7 @@
       "alternateName": "FRMT - Film Simulation",
       "url": "https://lf.wtf/frmt/",
       "image": "https://lf.wtf/frmt/assets/icon.png",
-      "description": "A film simulation camera for iPhone that models the photographic process itself rather than applying a colour filter: halation, interimage coupler effects and density-based grain, developed from a RAW negative on device.",
+      "description": "FRMT is a film camera for iPhone. It develops each photo through a model of a real film stock, on your phone.",
       "applicationCategory": "PhotoApplication",
       "applicationSubCategory": "Camera",
       "operatingSystem": "iOS 17.2 or later",
@@ -69,20 +74,29 @@
       "mainEntityOfPage": {
         "@id": "https://lf.wtf/frmt/#webpage"
       },
+      "screenshot": [
+        "https://lf.wtf/frmt/assets/l10n/en/shot-13-1.jpg",
+        "https://lf.wtf/frmt/assets/l10n/en/shot-13-2.jpg",
+        "https://lf.wtf/frmt/assets/l10n/en/shot-13-3.jpg",
+        "https://lf.wtf/frmt/assets/l10n/en/shot-13-4.jpg",
+        "https://lf.wtf/frmt/assets/l10n/en/shot-13-5.jpg",
+        "https://lf.wtf/frmt/assets/l10n/en/shot-13-6.jpg"
+      ],
       "featureList": [
-        "Halation modelled from the light that scatters through the emulsion",
-        "Interimage coupler effects between dye layers",
-        "Density-based grain that forms where light actually landed",
-        "Four film stocks built from published manufacturer measurements",
-        "ProRAW capture developed on device",
-        "No account, no server, no subscription"
+        "Seven films: slide, colour negative, cinema, and black and white",
+        "Halation worked out for each film",
+        "Grain that follows the tones of the picture",
+        "A proof on your film about a second after the shutter",
+        "ProRAW capture, and RAW import from other cameras",
+        "No subscription · No account · Nothing leaves your phone"
       ],
       "offers": {
         "@type": "Offer",
         "price": "14.99",
         "priceCurrency": "USD",
         "category": "One-time purchase",
-        "availability": "https://schema.org/InStock"
+        "availability": "https://schema.org/InStock",
+        "url": "https://apps.apple.com/app/id6800928630"
       },
       "author": {
         "@id": "https://lf.wtf/#levifoster"
@@ -96,14 +110,16 @@
       "@type": "WebPage",
       "@id": "https://lf.wtf/frmt/#webpage",
       "url": "https://lf.wtf/frmt/",
-      "name": "FRMT: Film Simulation App for iPhone",
+      "name": "FRMT: Film Simulation Camera App for iPhone, No Subscription",
+      "description": "FRMT develops iPhone photos through seven films: slide, colour negative, cinema, and black and white, with halation and grain. $14.99 once, no subscription.",
       "isPartOf": {
         "@id": "https://lf.wtf/#website"
       },
       "about": {
         "@id": "https://lf.wtf/frmt/#app"
       },
-      "primaryImageOfPage": "https://lf.wtf/frmt/assets/hero.jpg",
+      "primaryImageOfPage": "https://lf.wtf/frmt/assets/og-13.jpg",
+      "dateModified": "2026-11-16",
       "inLanguage": "en",
       "breadcrumb": {
         "@id": "https://lf.wtf/frmt/#breadcrumb"
@@ -132,10 +148,18 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "What is FRMT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FRMT is a film camera for iPhone. It develops each photo through a model of a real film stock, on your phone."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How is FRMT different from a film filter or a LUT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A filter is a lookup table. Somebody decided in advance what every colour becomes, and the same input always gives the same output. FRMT simulates the process instead, so what happens to a pixel depends on what surrounds it: light spreads sideways into neighbouring areas, dye layers hold each other back, and grain forms according to how much light actually landed."
+            "text": "Most film apps are filters: one colour in, another colour out. Film is different. Light spreads through the emulsion, each dye layer holds back the layers next to it, and dye forms in grains. FRMT works through each of those steps for every photo."
           }
         },
         {
@@ -143,7 +167,23 @@
           "name": "Which film stocks are included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Four, each built from its manufacturer's published characteristic curves and spectral sensitivity data rather than eyeballed from somebody's scans."
+            "text": "Seven. Four slide films: Cinnabar 50, Galena 100, Baryta 100 and Flint 64. A colour negative, Orpiment 400. A cinema negative, Realgar 500. A black and white negative, Stibnite 400."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a black and white film?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Stibnite 400 is a black and white negative printed on paper, with grain you can see."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is halation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Light passes through the film, bounces off the base, and exposes the film again a little to the side. How much depends on the film: on Realgar 500, lamps carry a red glow."
           }
         },
         {
@@ -164,10 +204,26 @@
         },
         {
           "@type": "Question",
-          "name": "Why does developing take so long?",
+          "name": "How long does developing take?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Because it runs the chemistry rather than looking up an answer. Light transport through the emulsion, the interaction between dye layers and grain formation are all computed for every frame, and that costs real time on a phone."
+            "text": "The full develop takes about a minute per photo, while the app is open. If you leave the app, it carries on from where it stopped when you come back."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the viewfinder show the film?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The viewfinder shows the scene, not the film, the way a film camera's does. The proof shows the film a second after you shoot. The exposure dial makes a photo lighter or darker."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I develop photos from another camera?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Import a RAW file and FRMT develops it on the film you have loaded."
           }
         },
         {
@@ -228,7 +284,7 @@ header { padding: 3.2rem 0 2.6rem; }
 .mark { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.8rem; }
 .mark img { width: 62px; height: 62px; border-radius: 14px; }
 .mark h1 { font-size: 1.35rem; font-weight: 600; margin: 0; letter-spacing: -0.01em; }
-.mark p { margin: 0.15rem 0 0; }
+.mark h1 .label { display: block; margin-top: 0.5rem; }
 
 h2.claim {
   font-size: clamp(2.1rem, 7vw, 3.2rem);
@@ -259,7 +315,7 @@ figure { margin: 0; }
   background: #000;
 }
 .compare.square { aspect-ratio: 1 / 1; }
-.compare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.compare img { position: absolute; max-width: none; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .compare .top { clip-path: inset(0 0 0 var(--split, 50%)); }
 .compare .seam {
   position: absolute; top: 0; bottom: 0; left: var(--split, 50%);
@@ -289,17 +345,9 @@ section h3 {
 section p { color: var(--dim); margin: 0 0 1rem; max-width: 34rem; }
 section p:last-child { margin-bottom: 0; }
 section p strong { color: var(--white); font-weight: 600; }
+section figure { margin-top: 1.8rem; }
 
-/* A line that is the argument, not a decoration around it. */
-.pull {
-  font-size: clamp(1.25rem, 3.6vw, 1.6rem);
-  line-height: 1.3; letter-spacing: -0.015em; font-weight: 600;
-  color: var(--white); max-width: 30rem;
-  margin: 1.8rem 0;
-  padding-left: 1.1rem; border-left: 2px solid var(--warm);
-}
-
-/* The three things a lookup table cannot do. */
+/* What the model works out, one cell each. */
 .points { display: grid; gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; margin-top: 1.8rem; }
 .point { background: var(--black); padding: 1.4rem 1.3rem; }
 .point .label { display: block; margin-bottom: 0.7rem; }
@@ -307,10 +355,14 @@ section p strong { color: var(--white); font-weight: 600; }
 .point span { display: block; color: var(--dim); font-size: 0.95rem; line-height: 1.55; }
 .point em { display: block; color: var(--faint); font-size: 0.88rem; font-style: normal; margin-top: 0.6rem; }
 
-.stocks { display: grid; gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; margin-top: 1.6rem; }
-.stock { background: var(--black); padding: 1.1rem 1.2rem; }
-.stock b { display: block; font-weight: 600; margin-bottom: 0.15rem; }
-.stock span { color: var(--dim); font-size: 0.94rem; }
+/* One scene on every film, so the difference between them is the only thing that changes. */
+.films { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1.6rem 12px; margin-top: 1.8rem; }
+.film img { width: 100%; height: auto; border-radius: 8px; }
+.film figcaption { margin-top: 0.7rem; color: var(--dim); font-size: 0.9rem; line-height: 1.5; }
+.film .label { display: block; margin-bottom: 0.5rem; }
+.film b { display: block; color: var(--white); font-weight: 600; font-size: 1rem; margin-bottom: 0.2rem; }
+.film span { display: block; }
+.film em { display: block; color: var(--faint); font-style: normal; margin-top: 0.3rem; }
 
 /* Numbered, because the order is the product. */
 .steps { list-style: none; margin: 1.8rem 0 0; padding: 0; counter-reset: step; }
@@ -328,13 +380,11 @@ section p strong { color: var(--white); font-weight: 600; }
 .shots {
   display: grid; grid-auto-flow: column; gap: 12px;
   overflow-x: auto; padding-bottom: 0.6rem; margin-top: 1.6rem;
-  scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+  grid-auto-columns: 210px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
 }
-.shots img { width: 210px; border-radius: 12px; scroll-snap-align: start; }
+.shots img { width: 210px; max-width: none; height: auto; border-radius: 12px; scroll-snap-align: start; }
 .shots::-webkit-scrollbar { height: 6px; }
 .shots::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
-
-.field { border-radius: 10px; margin-top: 1.4rem; }
 
 /* Closing call, so the page does not end on a caveat. */
 .close { text-align: left; }
@@ -375,22 +425,17 @@ justify-content:center}
   <header>
     <div class="mark">
       <img src="/frmt/assets/icon.png" width="62" height="62" alt="FRMT app icon">
-      <div>
-        <h1>FRMT</h1>
-        <p class="label">Film Simulation for iPhone</p>
-      </div>
+      <h1>FRMT<span class="label">Film simulation camera for iPhone</span></h1>
     </div>
 
-    <h2 class="claim">Not a filter. <br>A film.</h2>
+    <h2 class="claim">Seven films, developed on your iPhone.</h2>
     <p class="lede">
-      Every other film app on your phone is a colour filter. A list of what each colour should
-      become, applied to a photo that has already been taken.
+      FRMT is a film camera for iPhone. It develops each photo through a model of a real film
+      stock, on your phone.
     </p>
     <p class="lede">
-      <strong>FRMT simulates the film instead.</strong> The light scattering sideways through the
-      emulsion. The dye layers chemically holding each other back. The grain forming only where
-      light actually landed. Your iPhone runs the chemistry, one frame at a time, from a RAW
-      negative.
+      Slide, colour negative, cinema, and black and white. The films are built from the
+      manufacturers' published datasheets and from photographs of the real film.
     </p>
 
     <a class="buy" href="https://apps.apple.com/app/id6800928630" data-appstore>Download on the App Store <span class="price">$14.99 once</span></a>
@@ -399,252 +444,227 @@ justify-content:center}
 
   <figure>
     <div class="compare" style="--split:50%">
-      <img src="/frmt/assets/before.jpg" alt="A lit castle keep above a moat at dusk, as the iPhone renders it.">
-      <img class="top" src="/frmt/assets/after.jpg" alt="The same frame developed through the Cinnabar 50 profile: the lit walls and the towers bloom into the dark around them.">
+      <img src="/frmt/assets/ba-13-iphone.jpg" width="1134" height="756" fetchpriority="high" alt="A night street with neon signs and passing cars, as the iPhone renders it.">
+      <img class="top" src="/frmt/assets/ba-13-realgar.jpg" width="1134" height="756" fetchpriority="high" alt="The same photo developed on Realgar 500: warm whites, and a red glow round the lamps.">
       <span class="seam" aria-hidden="true"></span>
       <span class="tag label l">iPhone</span>
-      <span class="tag label r">Cinnabar 50</span>
+      <span class="tag label r">Realgar 500</span>
     </div>
-    <figcaption>Same frame, same exposure. Drag it.</figcaption>
+    <figcaption>One photo, as the iPhone renders it and on Realgar 500. Drag the line.</figcaption>
   </figure>
 
-  <section>
-    <p class="label">The difference</p>
-    <h3>A filter is a list. Film is a reaction.</h3>
+  <section id="films">
+    <p class="label">The films</p>
+    <h3>Seven films. One photo on each.</h3>
     <p>
-      A filter works by lookup. Somebody decided in advance what every colour should turn into, and
-      the app swaps them one pixel at a time. Feed it the same blue twice and you get the same
-      answer twice, whether that blue was an inch of evening sky or the highlight on a chrome
-      bumper.
+      You load one film at a time. To choose, tap the film's name above the viewfinder. FRMT shows
+      your last photo on all seven and you tap the one you want. There are no sliders.
     </p>
-    <p>
-      Film has no list to consult. It has chemistry, and chemistry pays attention to its
-      surroundings. Light that hits a bright edge keeps going, bounces off the back of the film and
-      comes back to expose the grains beside it. Dye forming in one layer releases a chemical that
-      stops the layer next to it forming as strongly. Grain appears where enough photons happened to
-      land, which is not the same place in the shadows as in the midtones.
-    </p>
-    <p class="pull">
-      None of that can be written down as a list, because the answer depends on what else is in
-      the frame.
-    </p>
-    <p>
-      That is the whole reason a neon sign on film glows into the dark around it, why reds stay
-      separate from greens instead of turning to mud, and why grain sits heaviest in the midtones
-      and vanishes in deep shadow. It is what people are pointing at when they say a photograph
-      looks like film. A lookup table cannot get there, no matter how carefully it was made.
-    </p>
+    <div class="films">
+      <figure class="film">
+        <img src="/frmt/assets/film-13-cinnabar.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Pink and orange flowers in long grass, developed on Cinnabar 50.">
+        <figcaption><span class="label">Slide film</span><b>Cinnabar 50</b><span>Punchy and saturated. Best in good light.</span><em>Landscape, foliage, flowers, sunsets.</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-galena.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Pink and orange flowers in long grass, developed on Galena 100.">
+        <figcaption><span class="label">Slide film</span><b>Galena 100</b><span>Neutral and even. The everyday roll.</span><em>Travel, streets, buildings, mixed light.</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-baryta.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Pink and orange flowers in long grass, developed on Baryta 100.">
+        <figcaption><span class="label">Slide film</span><b>Baryta 100</b><span>Soft and fine-grained. Kind to skin.</span><em>People, portraits, still life, overcast days.</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-flint.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Pink and orange flowers in long grass, developed on Flint 64.">
+        <figcaption><span class="label">Slide film</span><b>Flint 64</b><span>Grainy and warm, with cool shadows.</span><em>Street, documentary, hard light, neon. Reds and yellows especially.</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-orpiment.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Pink and orange flowers in long grass, developed on Orpiment 400.">
+        <figcaption><span class="label">Colour negative</span><b>Orpiment 400</b><span>Bright and open, with deep blacks. The lightest film here.</span><em>People, daylight, interiors.</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-realgar.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Pink and orange flowers in long grass, developed on Realgar 500.">
+        <figcaption><span class="label">Cinema negative</span><b>Realgar 500</b><span>Restrained cinema colour, with a red glow round lights.</span><em>Night, streets, lamps, neon, interiors.</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-stibnite.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Pink and orange flowers in long grass, developed on Stibnite 400.">
+        <figcaption><span class="label">Black and white</span><b>Stibnite 400</b><span>Black and white, with grain you can see.</span><em>Streets, faces, weather, hard light.</em></figcaption>
+      </figure>
+    </div>
   </section>
 
-  <section>
-    <p class="label">The proof</p>
-    <h3>We built the filter, then beat it.</h3>
+  <section id="model">
+    <p class="label">Film simulation</p>
+    <h3>Halation, colour and grain, worked out for every photo.</h3>
     <p>
-      One photograph, developed twice. On the left, the best possible colour filter of this exact
-      film stock, built from the same measurements we built the model from. On the right, the full
-      simulation. This is a 1:1 crop, so you are looking at real pixels rather than a resized
-      version of them.
-    </p>
-    <figure>
-      <div class="compare square" style="--split:50%">
-        <img src="/frmt/assets/crop-filter.jpg" alt="A 1:1 crop of bright sky seen through dark autumn branches, developed through a colour lookup table: clean, smooth, edges cut hard against the sky.">
-        <img class="top" src="/frmt/assets/crop-frmt.jpg" alt="The identical crop through the full FRMT simulation: grain across the sky, and the bright sky blooming into every dark branch and leaf.">
-        <span class="seam" aria-hidden="true"></span>
-        <span class="tag label l">Filter</span>
-        <span class="tag label r">FRMT</span>
-      </div>
-      <figcaption>
-        Drag it. The sky picks up grain, and every dark branch gets eaten into by the light behind
-        it. The filter cuts hard against the sky because a filter has no way to move light sideways.
-        Flint 64.
-      </figcaption>
-    </figure>
-    <p style="margin-top:2rem">
-      Zoom back out and it is everywhere. Here is every place the two versions disagree across the
-      whole frame, amplified and shown on its own. This is the light a filter cannot produce,
-      because producing it means moving light across the frame rather than recolouring it in place.
-    </p>
-    <figure>
-      <img class="field" src="/frmt/assets/difference.jpg" width="1000" alt="A dark field showing only the difference between the two versions: warm light tracing every lit leaf, branch and edge in the frame.">
-      <figcaption>The gap between a filter and a film, isolated. One real frame.</figcaption>
-    </figure>
-  </section>
-
-  <section>
-    <p class="label">Three things a filter cannot do</p>
-    <h3>What your phone is actually calculating.</h3>
-    <p>
-      Every photograph goes through these in order, the same order a negative goes through them,
-      on the graphics processor in your phone.
+      Most film apps are filters: one colour in, another colour out. Film is different. Light
+      spreads through the emulsion, each dye layer holds back the layers next to it, and dye forms
+      in grains. FRMT works through each of those steps for every photo.
     </p>
     <div class="points">
       <div class="point">
         <span class="label">01 · Halation</span>
-        <b>Light goes in, and comes back out beside itself.</b>
         <span>
-          Some light passes clean through the emulsion, reflects off the base underneath, and
-          exposes the film a second time next to where it entered. Bright things do not stop at
-          their edges. They bleed into what surrounds them.
+          Light passes through the film, bounces off the base, and exposes the film again a little
+          to the side. How much depends on the film: on Realgar 500, lamps carry a red glow.
         </span>
-        <em>You notice it in: neon, streetlights, windows, sun through leaves.</em>
       </div>
       <div class="point">
-        <span class="label">02 · Interimage effects</span>
-        <b>The colour layers argue with each other.</b>
+        <span class="label">02 · Colour</span>
         <span>
-          As dye develops in one layer it releases a chemical that drifts sideways and holds back
-          its neighbours. This is most of what gives a stock its colour signature, and it is why a
-          red stays red when it sits against a green instead of both sliding toward brown.
+          As dye forms in one layer it slows the layers next to it. Most of a film's colour comes
+          from this.
         </span>
-        <em>You notice it in: foliage, skin against colour, anything saturated.</em>
       </div>
       <div class="point">
         <span class="label">03 · Grain</span>
-        <b>Not a texture laid on top.</b>
-        <span>
-          Grain here is the actual variation in how much dye formed, spot by spot, so it follows
-          the tones instead of sitting over them. Strongest through the midtones, almost gone in
-          deep shadow, and it moves when your exposure moves.
-        </span>
-        <em>You notice it in: skies, skin, flat walls, anywhere a fake grain layer looks pasted on.</em>
+        <span>The grain is the dye itself, so it follows the tones of the picture.</span>
+      </div>
+      <div class="point">
+        <span class="label">04 · Light meter</span>
+        <span>Every photo is metered for the film before it develops.</span>
       </div>
     </div>
+    <figure>
+      <div class="compare square" style="--split:50%">
+        <img src="/frmt/assets/hal-13-off.jpg" width="640" height="640" loading="lazy" decoding="async" alt="Street lamps and a neon sign at night on Realgar 500, with halation switched off.">
+        <img class="top" src="/frmt/assets/hal-13-on.jpg" width="640" height="640" loading="lazy" decoding="async" alt="The same detail with halation on: the lamps and the sign carry a red glow.">
+        <span class="seam" aria-hidden="true"></span>
+        <span class="tag label l">Halation off</span>
+        <span class="tag label r">Realgar 500</span>
+      </div>
+      <figcaption>A detail of the same photo. On the left, halation is switched off. Drag the line.</figcaption>
+    </figure>
   </section>
 
-  <section>
-    <p class="label">Halation, on its own</p>
-    <h3>This is real, and it is in every frame.</h3>
-    <p>
-      The returning light from a single photograph, pulled out and amplified so you can see it.
-      Nothing here was painted on. It is what the model produced from the negative.
-    </p>
-    <img class="field" src="/frmt/assets/halation.jpg" width="900" alt="A false-colour field showing only the returning light in one photograph: warm outlines tracing every bright edge of a castle at night.">
-  </section>
-
-  <section>
-    <p class="label">Four stocks</p>
-    <h3>Measured, not styled.</h3>
-    <p>
-      The numbers behind each one come off its manufacturer's own published datasheet: the response
-      curves, the spectral sensitivity, the grain figures. Nobody sat down and eyeballed a preset
-      until it looked about right.
-    </p>
-    <p>
-      You load one at a time, the way you load a roll. There is no look picker on the capture screen
-      and there are no sliders, and none of the four is a variation on another.
-    </p>
-    <div class="stocks">
-      <div class="stock"><b>Cinnabar 50</b><span>Punchy and saturated. Landscape, foliage, sunsets.</span></div>
-      <div class="stock"><b>Galena 100</b><span>Neutral and even. Travel, streets, mixed light.</span></div>
-      <div class="stock"><b>Baryta 100</b><span>Soft and fine-grained. People, portraits, overcast days.</span></div>
-      <div class="stock"><b>Flint 64</b><span>Grainy and warm with cool shadows. Street, hard light, neon.</span></div>
-    </div>
-  </section>
-
-  <section>
+  <section id="how">
     <p class="label">How it works</p>
-    <h3>A camera, not a control panel.</h3>
+    <h3>From the shutter to a finished photo.</h3>
     <ol class="steps">
       <li>
         <b>Press the shutter.</b>
-        <span>A RAW negative is written immediately. The shutter never waits on processing, so the app stays as fast as the stock camera.</span>
-      </li>
-      <li>
-        <b>It goes on the roll.</b>
-        <span>Frames queue up exactly like exposures on a roll of film. Keep shooting. You can also set developing to hold until you are plugged in.</span>
+        <span>The photo is saved as a RAW negative. A proof on your film appears about a second later.</span>
       </li>
       <li>
         <b>It develops.</b>
-        <span>About a minute a frame, on your phone, running the full model from negative to print. You watch the timer, not a progress bar pretending to be one.</span>
+        <span>The full develop takes about a minute per photo, while the app is open. If you leave the app, it carries on from where it stopped when you come back. You can set developing to wait until the phone is charging.</span>
       </li>
       <li>
         <b>You get it back.</b>
-        <span>Finished photographs save to your photo library and stay in the app, so you can look through them without leaving. Shot something on another camera? Import the RAW and develop that too.</span>
+        <span>Finished photos stay in the app and can be saved to your photo library.</span>
+      </li>
+      <li>
+        <b>Or import.</b>
+        <span>You can also import RAW files from another camera and develop those.</span>
       </li>
     </ol>
     <div class="shots">
-      <img src="/frmt/assets/shot-1.jpg" width="560" alt="A developed photograph of a bird on a rock above turquoise water.">
-      <img src="/frmt/assets/shot-2.jpg" width="560" alt="A filter and film comparison of backlit leaves, magnified.">
-      <img src="/frmt/assets/shot-3.jpg" width="560" alt="One scene developed through all four film stocks.">
-      <img src="/frmt/assets/shot-4.jpg" width="560" alt="The capture screen: viewfinder, exposure and zoom wheels, shutter.">
-      <img src="/frmt/assets/shot-5.jpg" width="560" alt="The roll: frames waiting to develop above a grid of finished photographs.">
+      <img src="/frmt/assets/l10n/en/shot-13-1.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="Film, developed on your iPhone.">
+      <img src="/frmt/assets/l10n/en/shot-13-2.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="Your phone's photo. The same frame on film.">
+      <img src="/frmt/assets/l10n/en/shot-13-3.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="Seven films. One photo on each.">
+      <img src="/frmt/assets/l10n/en/shot-13-4.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="Black and white, with grain you can see.">
+      <img src="/frmt/assets/l10n/en/shot-13-5.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="The camera.">
+      <img src="/frmt/assets/l10n/en/shot-13-6.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="Your photos stay on your phone.">
     </div>
   </section>
 
-  <section>
-    <p class="label">Honestly</p>
-    <h3>It is slow, and that is the trade.</h3>
+  <section id="expect">
+    <p class="label">What to expect</p>
+    <h3>A viewfinder like a film camera's.</h3>
     <p>
-      A minute of your phone's graphics processor per photograph is an absurd amount of computation
-      to spend on one image, and it is the reason nobody else does this. A filter is one lookup per
-      pixel and it is done before you lift your thumb. We think the minute buys something a lookup
-      never will.
+      The viewfinder shows the scene, not the film, the way a film camera's does. The proof shows
+      the film a second after you shoot. The exposure dial makes a photo lighter or darker.
     </p>
     <p>
-      The viewfinder shows you the scene, not the film. Grading a live preview means guessing at the
-      answer before the work is done, and a preview that guesses wrong is worse than one that is
-      honest. Use the exposure dial to place your highlights.
-    </p>
-    <p>
-      This is slide film. There is not much room above the highlights. That is faithful rather than
-      accidental, and it is the part that will change how you shoot.
+      FRMT is most accurate from a ProRAW negative. On an iPhone without ProRAW it still works: it
+      develops the phone's own photos through the same film and marks them on the roll.
     </p>
   </section>
 
-  <section class="close">
-    <p class="label">One price, once</p>
-    <h3>$14.99. That is the whole business model.</h3>
+  <section class="close" id="price">
+    <p class="label">Price</p>
+    <h3>$14.99 once</h3>
     <p>
-      No subscription, no account, no cloud, no ads, no watermark, no in app purchases, no upsell to
-      unlock the good stocks. Your photographs never leave your phone, because the app has no
-      networking code in it at all.
+      Pay once. No account, no cloud, no ads, no watermark, no in app purchases. Your photos never
+      leave your phone.
     </p>
     <p style="margin-bottom:1.8rem">
-      Most accurate on an iPhone that can capture Apple ProRAW. Works on any iPhone running iOS 17.2 or later.
+      Works on any iPhone running iOS 17.2 or later. Most accurate on an iPhone that can capture ProRAW.
     </p>
     <a class="buy" href="https://apps.apple.com/app/id6800928630" data-appstore>Download on the App Store <span class="price">$14.99 once</span></a>
   </section>
 
-  <section>
+  <section id="questions">
     <p class="label">Questions</p>
-    <h3>The things people ask first.</h3>
+    <h3>Questions about FRMT.</h3>
 
     <div class="faq">
+      <h4>What is FRMT?</h4>
+      <p>
+        FRMT is a film camera for iPhone. It develops each photo through a model of a real
+        film stock, on your phone.
+      </p>
+
       <h4>How is FRMT different from a film filter or a LUT?</h4>
       <p>
-        A filter is a lookup table. Somebody decided in advance what every colour becomes, and the
-        same input always gives the same output. FRMT simulates the process instead, so what happens
-        to a pixel depends on what surrounds it: light spreads sideways into neighbouring areas, dye
-        layers hold each other back, and grain forms according to how much light actually landed.
+        Most film apps are filters: one colour in, another colour out. Film is different.
+        Light spreads through the emulsion, each dye layer holds back the layers next to it,
+        and dye forms in grains. FRMT works through each of those steps for every photo.
       </p>
 
       <h4>Which film stocks are included?</h4>
       <p>
-        Four, each built from its manufacturer's published characteristic curves and spectral
-        sensitivity data rather than eyeballed from somebody's scans.
+        Seven. Four slide films: Cinnabar 50, Galena 100, Baryta 100 and Flint 64. A colour
+        negative, Orpiment 400. A cinema negative, Realgar 500. A black and white negative,
+        Stibnite 400.
+      </p>
+
+      <h4>Is there a black and white film?</h4>
+      <p>
+        Yes. Stibnite 400 is a black and white negative printed on paper, with grain you can
+        see.
+      </p>
+
+      <h4>What is halation?</h4>
+      <p>
+        Light passes through the film, bounces off the base, and exposes the film again a
+        little to the side. How much depends on the film: on Realgar 500, lamps carry a red
+        glow.
       </p>
 
       <h4>Is it a subscription?</h4>
       <p>
-        No. One purchase of $14.99. No subscription, no account, no advertising, no in app purchases.
+        No. One purchase of $14.99. No subscription, no account, no advertising, no in app
+        purchases.
       </p>
 
       <h4>Do my photos leave my iPhone?</h4>
       <p>
-        No. Every frame is developed on the iPhone's own GPU. The app contains no networking code at
-        all, so there is nothing to upload and no server holding a copy.
+        No. Every frame is developed on the iPhone's own GPU. The app contains no networking
+        code at all, so there is nothing to upload and no server holding a copy.
       </p>
 
-      <h4>Why does developing take so long?</h4>
+      <h4>How long does developing take?</h4>
       <p>
-        Because it runs the chemistry rather than looking up an answer. Light transport through the
-        emulsion, the interaction between dye layers and grain formation are all computed for every
-        frame, and that costs real time on a phone.
+        The full develop takes about a minute per photo, while the app is open. If you leave
+        the app, it carries on from where it stopped when you come back.
+      </p>
+
+      <h4>Does the viewfinder show the film?</h4>
+      <p>
+        No. The viewfinder shows the scene, not the film, the way a film camera's does. The
+        proof shows the film a second after you shoot. The exposure dial makes a photo
+        lighter or darker.
+      </p>
+
+      <h4>Can I develop photos from another camera?</h4>
+      <p>
+        Yes. Import a RAW file and FRMT develops it on the film you have loaded.
       </p>
 
       <h4>Which iPhones does it work on?</h4>
       <p>
-        Any iPhone running iOS 17.2 or later. Most accurate on one that can capture Apple ProRAW.
+        Any iPhone running iOS 17.2 or later. Most accurate on one that can capture Apple
+        ProRAW.
       </p>
     </div>
   </section>
@@ -655,6 +675,7 @@ justify-content:center}
       <a href="https://apps.apple.com/app/id6800928630">App Store</a>
       <a href="/modul8/">MODUL8</a>
       <a href="/cyano/">CYANO</a>
+      <a href="/grnge/">GRNGE</a>
       <a href="/frmt/privacy/">Privacy</a>
       <a href="mailto:hello@redarrowmarketing.com">Support</a>
       <a rel="me" href="https://x.com/cybermynd">X</a>

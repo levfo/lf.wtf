@@ -5,9 +5,11 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-66ZSZNSB3X"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-66ZSZNSB3X');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FRMT｜iPhone 用フィルムシミュレーションアプリ</title>
-<meta name="description" content="FRMT は、カラーフィルターではなくフィルムそのものを再現する iPhone 用フィルムシミュレーションアプリです。ハレーション、インターイメージ効果、濃度に応じた粒子を、端末上で RAW から現像します。">
+<title>FRMT｜iPhone 用フィルムシミュレーションカメラアプリ、買い切り</title>
+<meta name="description" content="FRMT は iPhone の写真を七種のフィルムで現像します。リバーサル、カラーネガ、映画用、モノクロ。ハレーションと粒子も計算します。14.99 ドルの買い切りで、定額課金はありません。">
 <meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="apple-itunes-app" content="app-id=6800928630">
 <link rel="alternate" hreflang="en" href="https://lf.wtf/frmt/">
 <link rel="alternate" hreflang="de" href="https://lf.wtf/de/frmt/">
 <link rel="alternate" hreflang="es" href="https://lf.wtf/es/frmt/">
@@ -23,11 +25,14 @@
 <link rel="canonical" href="https://lf.wtf/ja/frmt/">
 <link rel="icon" href="/frmt/assets/icon.png">
 <link rel="apple-touch-icon" href="/frmt/assets/icon.png">
+<link rel="preload" as="image" href="/frmt/assets/ba-13-realgar.jpg" fetchpriority="high">
 
-<meta property="og:title" content="FRMT｜iPhone 用フィルムシミュレーションアプリ">
-<meta property="og:description" content="ほかのフィルムアプリはどれもカラーフィルターです。FRMT はフィルムそのものを再現します。ハレーション、インターイメージ効果、濃度に応じた粒子を、あなたの iPhone の上で RAW から現像します。">
-<meta property="og:image" content="https://lf.wtf/frmt/assets/hero.jpg">
-<meta property="og:image:alt" content="夕暮れの天守を FRMT のフィルムシミュレーションで現像した一枚。">
+<meta property="og:title" content="FRMT｜iPhone 用フィルムシミュレーションカメラ">
+<meta property="og:description" content="七種のフィルムを iPhone の中で現像。リバーサル、カラーネガ、映画用、モノクロ。ハレーション、色、粒子を一枚ごとに計算します。">
+<meta property="og:image" content="https://lf.wtf/frmt/assets/og-13.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ネオンの灯る夜の街。Realgar 500 で現像。">
 <meta property="og:url" content="https://lf.wtf/ja/frmt/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Levi Foster">
@@ -57,7 +62,7 @@
       "alternateName": "FRMT - Film Simulation",
       "url": "https://lf.wtf/frmt/",
       "image": "https://lf.wtf/frmt/assets/icon.png",
-      "description": "カラーフィルターをかけるのではなく、写真という工程そのものを再現する iPhone 用フィルムシミュレーションカメラ。ハレーション、インターイメージのカプラー効果、濃度に応じた粒子を、端末上で RAW ネガから現像します。",
+      "description": "FRMT は iPhone のためのフィルムカメラです。撮った一枚ごとに、実在のフィルムのモデルを通して、端末の中で現像します。",
       "applicationCategory": "PhotoApplication",
       "applicationSubCategory": "Camera",
       "operatingSystem": "iOS 17.2 or later",
@@ -69,20 +74,29 @@
       "mainEntityOfPage": {
         "@id": "https://lf.wtf/frmt/#webpage"
       },
+      "screenshot": [
+        "https://lf.wtf/frmt/assets/l10n/ja/shot-13-1.jpg",
+        "https://lf.wtf/frmt/assets/l10n/ja/shot-13-2.jpg",
+        "https://lf.wtf/frmt/assets/l10n/ja/shot-13-3.jpg",
+        "https://lf.wtf/frmt/assets/l10n/ja/shot-13-4.jpg",
+        "https://lf.wtf/frmt/assets/l10n/ja/shot-13-5.jpg",
+        "https://lf.wtf/frmt/assets/l10n/ja/shot-13-6.jpg"
+      ],
       "featureList": [
-        "乳剤のなかを散乱する光から再現したハレーション",
-        "色素層のあいだのインターイメージ・カプラー効果",
-        "光が実際に落ちた場所に生まれる、濃度に応じた粒子",
-        "メーカー公開の実測値から組み上げた四種のフィルム",
-        "端末上で現像される ProRAW 撮影",
-        "アカウントなし、サーバーなし、定額課金なし"
+        "フィルム七種：リバーサル、カラーネガ、映画用、モノクロ",
+        "フィルムごとに計算したハレーション",
+        "写真の階調に従う粒子",
+        "シャッターからおよそ一秒後に、そのフィルムでの試し焼き",
+        "ProRAW での撮影と、ほかのカメラの RAW の読み込み",
+        "定額課金なし · アカウント不要 · 端末の外には出ない"
       ],
       "offers": {
         "@type": "Offer",
         "price": "14.99",
         "priceCurrency": "USD",
         "category": "One-time purchase",
-        "availability": "https://schema.org/InStock"
+        "availability": "https://schema.org/InStock",
+        "url": "https://apps.apple.com/app/id6800928630"
       },
       "author": {
         "@id": "https://lf.wtf/#levifoster"
@@ -96,14 +110,16 @@
       "@type": "WebPage",
       "@id": "https://lf.wtf/frmt/#webpage",
       "url": "https://lf.wtf/frmt/",
-      "name": "FRMT｜iPhone 用フィルムシミュレーションアプリ",
+      "name": "FRMT｜iPhone 用フィルムシミュレーションカメラアプリ、買い切り",
+      "description": "FRMT は iPhone の写真を七種のフィルムで現像します。リバーサル、カラーネガ、映画用、モノクロ。ハレーションと粒子も計算します。14.99 ドルの買い切りで、定額課金はありません。",
       "isPartOf": {
         "@id": "https://lf.wtf/#website"
       },
       "about": {
         "@id": "https://lf.wtf/frmt/#app"
       },
-      "primaryImageOfPage": "https://lf.wtf/frmt/assets/hero.jpg",
+      "primaryImageOfPage": "https://lf.wtf/frmt/assets/og-13.jpg",
+      "dateModified": "2026-11-16",
       "inLanguage": "ja",
       "breadcrumb": {
         "@id": "https://lf.wtf/frmt/#breadcrumb"
@@ -132,10 +148,18 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "FRMT とは何ですか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FRMT は iPhone のためのフィルムカメラです。撮った一枚ごとに、実在のフィルムのモデルを通して、端末の中で現像します。"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "FRMT はフィルム風フィルターや LUT と何が違うのですか。",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "フィルターはルックアップテーブルです。どの色が何になるかを誰かが前もって決めていて、同じ入力からは必ず同じ出力が出ます。FRMT はその代わりに工程そのものを再現するので、ある画素に何が起きるかは、そのまわりに何があるかで決まります。光は隣接する領域へ横に広がり、色素層は互いを抑え合い、粒子は実際に落ちた光の量に応じて生まれます。"
+            "text": "フィルムを名乗るアプリのほとんどはフィルターです。ある色を入れると、別の色が出てくる。フィルムは違います。光は乳剤の中で広がり、各色素層は隣の層を抑え、色素は粒になって生じます。FRMT は一枚ごとに、その一つひとつを計算します。"
           }
         },
         {
@@ -143,7 +167,23 @@
           "name": "どのフィルムが入っていますか。",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "四種です。いずれも、そのメーカーが公開した特性曲線と分光感度のデータから組み上げています。誰かのスキャンを見ながら目分量で合わせたものではありません。"
+            "text": "七種です。リバーサルが四種で、Cinnabar 50、Galena 100、Baryta 100、Flint 64。カラーネガの Orpiment 400。映画用ネガの Realgar 500。モノクロネガの Stibnite 400。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "モノクロフィルムはありますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。Stibnite 400 は印画紙に焼いたモノクロネガで、粒子がはっきり見えます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ハレーションとは何ですか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "光はフィルムを通り抜け、ベースで跳ね返り、少しずれた位置でもう一度フィルムを感光させます。強さはフィルムによって違い、Realgar 500 ではランプに赤いにじみが出ます。"
           }
         },
         {
@@ -164,10 +204,26 @@
         },
         {
           "@type": "Question",
-          "name": "現像にどうしてそんなに時間がかかるのですか。",
+          "name": "現像にはどのくらいかかりますか。",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "答えを調べるのではなく、化学を計算しているからです。乳剤のなかの光の伝わり方、色素層どうしの相互作用、粒子の生成が、どの一枚についても計算されます。端末の上でそれをやれば、実際に時間がかかります。"
+            "text": "本番の現像は一枚につきおよそ一分で、アプリを開いているあいだに進みます。アプリを離れても、戻れば止まったところから続きます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ファインダーにフィルムの仕上がりは映りますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。ファインダーに映るのは被写体であって、フィルムではありません。フィルムカメラと同じです。撮って一秒後の試し焼きが、フィルムでの仕上がりを見せます。露出ダイヤルで一枚を明るくも暗くもできます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ほかのカメラの写真も現像できますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。RAW ファイルを読み込めば、装填中のフィルムで現像します。"
           }
         },
         {
@@ -228,7 +284,7 @@ header { padding: 3.2rem 0 2.6rem; }
 .mark { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.8rem; }
 .mark img { width: 62px; height: 62px; border-radius: 14px; }
 .mark h1 { font-size: 1.35rem; font-weight: 600; margin: 0; letter-spacing: -0.01em; }
-.mark p { margin: 0.15rem 0 0; }
+.mark h1 .label { display: block; margin-top: 0.5rem; }
 
 h2.claim {
   font-size: clamp(2.1rem, 7vw, 3.2rem);
@@ -259,7 +315,7 @@ figure { margin: 0; }
   background: #000;
 }
 .compare.square { aspect-ratio: 1 / 1; }
-.compare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.compare img { position: absolute; max-width: none; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .compare .top { clip-path: inset(0 0 0 var(--split, 50%)); }
 .compare .seam {
   position: absolute; top: 0; bottom: 0; left: var(--split, 50%);
@@ -289,17 +345,9 @@ section h3 {
 section p { color: var(--dim); margin: 0 0 1rem; max-width: 34rem; }
 section p:last-child { margin-bottom: 0; }
 section p strong { color: var(--white); font-weight: 600; }
+section figure { margin-top: 1.8rem; }
 
-/* A line that is the argument, not a decoration around it. */
-.pull {
-  font-size: clamp(1.25rem, 3.6vw, 1.6rem);
-  line-height: 1.3; letter-spacing: -0.015em; font-weight: 600;
-  color: var(--white); max-width: 30rem;
-  margin: 1.8rem 0;
-  padding-left: 1.1rem; border-left: 2px solid var(--warm);
-}
-
-/* The three things a lookup table cannot do. */
+/* What the model works out, one cell each. */
 .points { display: grid; gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; margin-top: 1.8rem; }
 .point { background: var(--black); padding: 1.4rem 1.3rem; }
 .point .label { display: block; margin-bottom: 0.7rem; }
@@ -307,10 +355,14 @@ section p strong { color: var(--white); font-weight: 600; }
 .point span { display: block; color: var(--dim); font-size: 0.95rem; line-height: 1.55; }
 .point em { display: block; color: var(--faint); font-size: 0.88rem; font-style: normal; margin-top: 0.6rem; }
 
-.stocks { display: grid; gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; margin-top: 1.6rem; }
-.stock { background: var(--black); padding: 1.1rem 1.2rem; }
-.stock b { display: block; font-weight: 600; margin-bottom: 0.15rem; }
-.stock span { color: var(--dim); font-size: 0.94rem; }
+/* One scene on every film, so the difference between them is the only thing that changes. */
+.films { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1.6rem 12px; margin-top: 1.8rem; }
+.film img { width: 100%; height: auto; border-radius: 8px; }
+.film figcaption { margin-top: 0.7rem; color: var(--dim); font-size: 0.9rem; line-height: 1.5; }
+.film .label { display: block; margin-bottom: 0.5rem; }
+.film b { display: block; color: var(--white); font-weight: 600; font-size: 1rem; margin-bottom: 0.2rem; }
+.film span { display: block; }
+.film em { display: block; color: var(--faint); font-style: normal; margin-top: 0.3rem; }
 
 /* Numbered, because the order is the product. */
 .steps { list-style: none; margin: 1.8rem 0 0; padding: 0; counter-reset: step; }
@@ -328,13 +380,11 @@ section p strong { color: var(--white); font-weight: 600; }
 .shots {
   display: grid; grid-auto-flow: column; gap: 12px;
   overflow-x: auto; padding-bottom: 0.6rem; margin-top: 1.6rem;
-  scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+  grid-auto-columns: 210px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
 }
-.shots img { width: 210px; border-radius: 12px; scroll-snap-align: start; }
+.shots img { width: 210px; max-width: none; height: auto; border-radius: 12px; scroll-snap-align: start; }
 .shots::-webkit-scrollbar { height: 6px; }
 .shots::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
-
-.field { border-radius: 10px; margin-top: 1.4rem; }
 
 /* Closing call, so the page does not end on a caveat. */
 .close { text-align: left; }
@@ -377,18 +427,15 @@ html[lang="ja"] *, html[lang="ko"] *, html[lang="zh-Hans"] * { letter-spacing: n
   <header>
     <div class="mark">
       <img src="/frmt/assets/icon.png" width="62" height="62" alt="FRMT のアプリアイコン">
-      <div>
-        <h1>FRMT</h1>
-        <p class="label">iPhone のためのフィルムシミュレーション</p>
-      </div>
+      <h1>FRMT<span class="label">iPhone 用フィルムシミュレーションカメラ</span></h1>
     </div>
 
-    <h2 class="claim">フィルターではない。 <br>フィルムだ。</h2>
+    <h2 class="claim">七種のフィルムを、iPhone の中で現像。</h2>
     <p class="lede">
-      スマートフォンに入っているほかのフィルムアプリは、どれもカラーフィルターです。どの色を何に変えるかを並べた一覧を、撮り終わった写真にあてているだけです。
+      FRMT は iPhone のためのフィルムカメラです。撮った一枚ごとに、実在のフィルムのモデルを通して、端末の中で現像します。
     </p>
     <p class="lede">
-      <strong>FRMT はその代わりにフィルムを再現します。</strong> 乳剤の中を横へ散乱していく光。互いを化学的に抑え合う色素層。光が実際に落ちた場所にだけ生まれる粒子。あなたの iPhone が、RAW ネガから一枚ずつ、この化学を計算します。
+      リバーサル、カラーネガ、映画用、モノクロ。フィルムは、メーカーが公開したデータシートと、実際のフィルムで撮られた写真から組み立てています。
     </p>
 
     <a class="buy" href="https://apps.apple.com/app/id6800928630" data-appstore>App Store でダウンロード <span class="price">14.99 ドル買い切り</span></a>
@@ -397,188 +444,175 @@ html[lang="ja"] *, html[lang="ko"] *, html[lang="zh-Hans"] * { letter-spacing: n
 
   <figure>
     <div class="compare" style="--split:50%">
-      <img src="/frmt/assets/before.jpg" alt="夕暮れの堀の上に浮かぶ、ライトアップされた天守。iPhone が描いたそのまま。">
-      <img class="top" src="/frmt/assets/after.jpg" alt="同じ一枚を Cinnabar 50 のプロファイルで現像したもの。光が当たった壁と櫓が、まわりの闇へにじんでいく。">
+      <img src="/frmt/assets/ba-13-iphone.jpg" width="1134" height="756" fetchpriority="high" alt="ネオンの灯る夜の街と、走り抜ける車。iPhone が仕上げたままの一枚。">
+      <img class="top" src="/frmt/assets/ba-13-realgar.jpg" width="1134" height="756" fetchpriority="high" alt="同じ一枚を Realgar 500 で現像。白は暖かく、ランプのまわりに赤いにじみ。">
       <span class="seam" aria-hidden="true"></span>
       <span class="tag label l">iPhone</span>
-      <span class="tag label r">Cinnabar 50</span>
+      <span class="tag label r">Realgar 500</span>
     </div>
-    <figcaption>同じ一枚、同じ露出。ドラッグしてみてください。</figcaption>
+    <figcaption>同じ一枚。iPhone の仕上がりと、Realgar 500。線をドラッグしてください。</figcaption>
   </figure>
 
-  <section>
-    <p class="label">違い</p>
-    <h3>フィルターは一覧表。フィルムは反応。</h3>
+  <section id="films">
+    <p class="label">フィルム</p>
+    <h3>フィルムは七種。一枚を、それぞれで。</h3>
     <p>
-      フィルターは参照表で動きます。どの色が何になるかを誰かが前もって決めていて、アプリはそれを一画素ずつ置き換えるだけ。同じ青を二度入れれば、答えも二度とも同じです。その青が夕空の一片であっても、クロームのバンパーのハイライトであっても。
+      装填するのは一度に一本です。選ぶときは、ファインダーの上のフィルム名をタップします。最後に撮った一枚が七種すべてで表示されるので、使いたいものをタップしてください。スライダーはありません。
     </p>
-    <p>
-      フィルムには参照する表がありません。あるのは化学で、化学はまわりの様子に反応します。明るい輪郭に当たった光はそのまま進み、フィルムの裏面で跳ね返って、隣の粒子を感光させに戻ってきます。ある層で色素ができると化学物質が放たれ、隣の層が同じだけ濃くなるのを妨げます。粒子は十分な光子が落ちた場所に現れますが、その場所は影と中間調とでは同じではありません。
-    </p>
-    <p class="pull">
-      こうしたことはどれも一覧表には書き下せません。答えが、その画面のほかに何が写っているかに左右されるからです。
-    </p>
-    <p>
-      フィルムのネオンサインがまわりの闇へにじんで光るのも、赤が緑と混ざって濁らずに別々のままでいるのも、粒子が中間調で最も重く、深い影ではほとんど消えるのも、理由はすべてここにあります。「フィルムっぽい写真」と言うとき、人が指しているのはこれです。参照表がどれほど丁寧につくられていても、そこには届きません。
-    </p>
+    <div class="films">
+      <figure class="film">
+        <img src="/frmt/assets/film-13-cinnabar.jpg" width="660" height="880" loading="lazy" decoding="async" alt="背の高い草の中に咲く、ピンクとオレンジの花。Cinnabar 50 で現像。">
+        <figcaption><span class="label">リバーサル</span><b>Cinnabar 50</b><span>力強く、彩度が高い。良い光の下で本領を発揮。</span><em>風景、木々、花、夕景。</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-galena.jpg" width="660" height="880" loading="lazy" decoding="async" alt="背の高い草の中に咲く、ピンクとオレンジの花。Galena 100 で現像。">
+        <figcaption><span class="label">リバーサル</span><b>Galena 100</b><span>ニュートラルで素直。日常用の一本。</span><em>旅、街、建物、混合光。</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-baryta.jpg" width="660" height="880" loading="lazy" decoding="async" alt="背の高い草の中に咲く、ピンクとオレンジの花。Baryta 100 で現像。">
+        <figcaption><span class="label">リバーサル</span><b>Baryta 100</b><span>軟らかく粒子が細かい。肌にやさしい。</span><em>人、ポートレート、静物、曇りの日。</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-flint.jpg" width="660" height="880" loading="lazy" decoding="async" alt="背の高い草の中に咲く、ピンクとオレンジの花。Flint 64 で現像。">
+        <figcaption><span class="label">リバーサル</span><b>Flint 64</b><span>粒子が粗く、暖かい。影は冷たい。</span><em>街、ドキュメンタリー、硬い光、ネオン。とくに赤と黄。</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-orpiment.jpg" width="660" height="880" loading="lazy" decoding="async" alt="背の高い草の中に咲く、ピンクとオレンジの花。Orpiment 400 で現像。">
+        <figcaption><span class="label">カラーネガ</span><b>Orpiment 400</b><span>明るく抜けがよく、黒は深い。ここで最も明るいフィルム。</span><em>人物、日中の光、室内。</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-realgar.jpg" width="660" height="880" loading="lazy" decoding="async" alt="背の高い草の中に咲く、ピンクとオレンジの花。Realgar 500 で現像。">
+        <figcaption><span class="label">映画用ネガ</span><b>Realgar 500</b><span>控えめな映画の色。光源のまわりに赤いにじみ。</span><em>夜、街、ランプ、ネオン、室内。</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-stibnite.jpg" width="660" height="880" loading="lazy" decoding="async" alt="背の高い草の中に咲く、ピンクとオレンジの花。Stibnite 400 で現像。">
+        <figcaption><span class="label">モノクロ</span><b>Stibnite 400</b><span>モノクロ。粒子がはっきり見える。</span><em>街、顔、天気、硬い光。</em></figcaption>
+      </figure>
+    </div>
   </section>
 
-  <section>
-    <p class="label">証拠</p>
-    <h3>そのフィルターを自分たちでつくり、そのうえで超えました。</h3>
+  <section id="model">
+    <p class="label">フィルムシミュレーション</p>
+    <h3>ハレーション、色、粒子。一枚ごとに計算します。</h3>
     <p>
-      一枚の写真を、二通りに現像しました。左は、この同じフィルムから作れる最良のカラーフィルター。モデルを組んだのと同じ実測値から作っています。右は完全なシミュレーション。これは 1:1 の切り出しなので、縮小された画像ではなく実際の画素を見ていることになります。
-    </p>
-    <figure>
-      <div class="compare square" style="--split:50%">
-        <img src="/frmt/assets/crop-filter.jpg" alt="暗い秋の枝越しに見える明るい空の 1:1 切り出し。カラー参照表で現像したもので、清潔で、滑らかで、輪郭は空に対してくっきり切れている。">
-        <img class="top" src="/frmt/assets/crop-frmt.jpg" alt="同じ切り出しを FRMT の完全なシミュレーションで現像したもの。空一面に粒子が乗り、明るい空が暗い枝と葉のひとつひとつへにじんでいく。">
-        <span class="seam" aria-hidden="true"></span>
-        <span class="tag label l">フィルター</span>
-        <span class="tag label r">FRMT</span>
-      </div>
-      <figcaption>
-        ドラッグしてみてください。空に粒子が乗り、暗い枝は背後の光に食い込まれていきます。フィルターが空に対してくっきり切れてしまうのは、光を横へ動かす手段を持たないからです。Flint 64。
-      </figcaption>
-    </figure>
-    <p style="margin-top:2rem">
-      引きで見ると、それは画面じゅうにあります。ここに出しているのは、二つの版が食い違っている場所を一枚ぶんすべて拾い、強調して単独で示したものです。これは、フィルターにはつくれない光です。つくるには、その場で色を塗り替えるのではなく、光を画面の上で動かさなければならないからです。
-    </p>
-    <figure>
-      <img class="field" src="/frmt/assets/difference.jpg" width="1000" alt="二つの版の差だけを示した暗い画面。画面のなかで光を受けた葉、枝、輪郭のひとつひとつを、暖かい光がなぞっている。">
-      <figcaption>フィルターとフィルムのあいだの隔たりだけを取り出したもの。実際の一枚から。</figcaption>
-    </figure>
-  </section>
-
-  <section>
-    <p class="label">フィルターにできない三つのこと</p>
-    <h3>あなたの端末が実際に計算していること。</h3>
-    <p>
-      どの写真も、ネガがたどるのと同じ順番でこれらを通っていきます。あなたの端末のグラフィックスプロセッサの上で。
+      フィルムを名乗るアプリのほとんどはフィルターです。ある色を入れると、別の色が出てくる。フィルムは違います。光は乳剤の中で広がり、各色素層は隣の層を抑え、色素は粒になって生じます。FRMT は一枚ごとに、その一つひとつを計算します。
     </p>
     <div class="points">
       <div class="point">
         <span class="label">01 · ハレーション</span>
-        <b>光は入っていき、自分のすぐ隣から出てくる。</b>
         <span>
-          光の一部は乳剤をまっすぐ通り抜け、その下のベースで反射して、入ってきた場所のすぐ隣でフィルムをもう一度感光させます。明るいものは自分の輪郭で止まりません。まわりのものへにじみ出します。
+          光はフィルムを通り抜け、ベースで跳ね返り、少しずれた位置でもう一度フィルムを感光させます。強さはフィルムによって違い、Realgar 500 ではランプに赤いにじみが出ます。
         </span>
-        <em>気づきやすいのは、ネオン、街灯、窓、木漏れ日。</em>
       </div>
       <div class="point">
-        <span class="label">02 · インターイメージ効果</span>
-        <b>色の層どうしが言い合いをする。</b>
+        <span class="label">02 · 色</span>
         <span>
-          ある層で色素が現像されるとき、化学物質が放たれ、それが横へ拡がって隣の層を抑えます。フィルムの色の個性の大半はここで決まり、赤が緑と隣り合っても両方が茶色へ寄っていかず、赤のままでいられるのもこのためです。
+          ある層で色素ができると、隣の層の反応が抑えられます。フィルムの色の大部分はここから生まれます。
         </span>
-        <em>気づきやすいのは、木々、色と隣り合う肌、彩度の高いものすべて。</em>
       </div>
       <div class="point">
         <span class="label">03 · 粒子</span>
-        <b>上に乗せたテクスチャではない。</b>
-        <span>
-          ここでの粒子は、色素が実際にどれだけできたかの場所ごとのばらつきそのものです。だから階調の上に乗るのではなく、階調に従います。中間調で最も強く、深い影ではほとんど消え、露出を動かせば粒子も動きます。
-        </span>
-        <em>気づきやすいのは、空、肌、平らな壁。偽の粒子レイヤーが貼りつけたように見える場所すべて。</em>
+        <span>粒子は色素そのものなので、写真の階調に従います。</span>
+      </div>
+      <div class="point">
+        <span class="label">04 · 露出計</span>
+        <span>一枚ごとに、現像の前にフィルムに合わせて測光します。</span>
       </div>
     </div>
+    <figure>
+      <div class="compare square" style="--split:50%">
+        <img src="/frmt/assets/hal-13-off.jpg" width="640" height="640" loading="lazy" decoding="async" alt="夜の街灯とネオン看板。Realgar 500、ハレーションを切った状態。">
+        <img class="top" src="/frmt/assets/hal-13-on.jpg" width="640" height="640" loading="lazy" decoding="async" alt="同じ部分、ハレーションあり。ランプと看板に赤いにじみが出ます。">
+        <span class="seam" aria-hidden="true"></span>
+        <span class="tag label l">ハレーションなし</span>
+        <span class="tag label r">Realgar 500</span>
+      </div>
+      <figcaption>同じ写真の一部。左はハレーションを切った状態です。線をドラッグしてください。</figcaption>
+    </figure>
   </section>
 
-  <section>
-    <p class="label">ハレーションだけを取り出して</p>
-    <h3>これは実在していて、どの一枚にも入っています。</h3>
-    <p>
-      一枚の写真から戻ってきた光だけを取り出し、見えるように強調したものです。描き足したものは何もありません。モデルがネガから生み出したそのままです。
-    </p>
-    <img class="field" src="/frmt/assets/halation.jpg" width="900" alt="一枚の写真のなかの戻ってきた光だけを疑似カラーで示した画面。夜の城の明るい輪郭を、暖かい線がひとつひとつなぞっている。">
-  </section>
-
-  <section>
-    <p class="label">フィルム四種</p>
-    <h3>演出ではなく、実測。</h3>
-    <p>
-      それぞれの背後にある数値は、そのメーカー自身が公開したデータシートから取っています。応答曲線、分光感度、粒状性の数値。誰かが座って、それらしく見えるまで目分量でプリセットをいじった、ということはありません。
-    </p>
-    <p>
-      ロールと同じで、一度に一本だけ装填します。撮影画面にはルックの一覧もスライダーもなく、四種のどれかがほかの派生ということもありません。
-    </p>
-    <div class="stocks">
-      <div class="stock"><b>Cinnabar 50</b><span>力強く彩度が高い。風景、木々、夕景。</span></div>
-      <div class="stock"><b>Galena 100</b><span>ニュートラルで素直。旅、街、混合光。</span></div>
-      <div class="stock"><b>Baryta 100</b><span>軟らかく粒子が細かい。人、ポートレート、曇りの日。</span></div>
-      <div class="stock"><b>Flint 64</b><span>粒子が粗く暖かい、影は冷たい。街、硬い光、ネオン。</span></div>
-    </div>
-  </section>
-
-  <section>
+  <section id="how">
     <p class="label">使い方</p>
-    <h3>カメラであって、操作パネルではない。</h3>
+    <h3>シャッターから、仕上がった一枚まで。</h3>
     <ol class="steps">
       <li>
         <b>シャッターを押す。</b>
-        <span>RAW ネガがその場で書き込まれます。シャッターが処理を待つことはないので、標準カメラと同じ速さのまま使えます。</span>
-      </li>
-      <li>
-        <b>フィルムの上に並ぶ。</b>
-        <span>一枚ずつが、フィルムのコマとまったく同じように並んで待ちます。そのまま撮り続けてください。電源につないでいるときだけ現像するように設定することもできます。</span>
+        <span>写真は RAW ネガとして保存されます。およそ一秒後に、そのフィルムでの試し焼きが現れます。</span>
       </li>
       <li>
         <b>現像される。</b>
-        <span>一枚におよそ一分。あなたの端末の上で、ネガからプリントまでモデルを丸ごと走らせます。表示されるのは本物の時計で、それらしく見せかけた進捗バーではありません。</span>
+        <span>本番の現像は一枚につきおよそ一分で、アプリを開いているあいだに進みます。アプリを離れても、戻れば止まったところから続きます。充電中だけ現像するように設定もできます。</span>
       </li>
       <li>
         <b>受け取る。</b>
-        <span>仕上がった写真は写真ライブラリに保存され、アプリのなかにも残るので、外に出ずに見返せます。ほかのカメラで撮ったものがありますか。その RAW を読み込めば、同じように現像できます。</span>
+        <span>仕上がった写真はアプリ内に残り、写真ライブラリに保存できます。</span>
+      </li>
+      <li>
+        <b>読み込みもできます。</b>
+        <span>ほかのカメラで撮った RAW ファイルを読み込んで現像することもできます。</span>
       </li>
     </ol>
     <div class="shots">
-      <img src="/frmt/assets/shot-1.jpg" width="560" alt="ターコイズ色の水の上、岩にとまる鳥を現像した写真。">
-      <img src="/frmt/assets/shot-2.jpg" width="560" alt="逆光の葉における、フィルターとフィルムの比較を拡大したもの。">
-      <img src="/frmt/assets/shot-3.jpg" width="560" alt="ひとつの場面を四種すべてのフィルムで現像したもの。">
-      <img src="/frmt/assets/shot-4.jpg" width="560" alt="撮影画面。ファインダー、露出とズームのダイヤル、シャッター。">
-      <img src="/frmt/assets/shot-5.jpg" width="560" alt="フィルムロール。現像を待つ一枚たちと、その下に仕上がった写真のグリッド。">
+      <img src="/frmt/assets/l10n/ja/shot-13-1.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="フィルムで現像する。iPhone の中で。">
+      <img src="/frmt/assets/l10n/ja/shot-13-2.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="iPhone で撮った一枚。同じ一枚を、フィルムで。">
+      <img src="/frmt/assets/l10n/ja/shot-13-3.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="フィルムは七種。一枚を、それぞれで。">
+      <img src="/frmt/assets/l10n/ja/shot-13-4.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="モノクロ。粒子がはっきり見える。">
+      <img src="/frmt/assets/l10n/ja/shot-13-5.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="カメラ。">
+      <img src="/frmt/assets/l10n/ja/shot-13-6.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="写真は端末の中に残る。">
     </div>
   </section>
 
-  <section>
-    <p class="label">正直なところ</p>
-    <h3>遅い。それが引き換えです。</h3>
+  <section id="expect">
+    <p class="label">知っておきたいこと</p>
+    <h3>フィルムカメラと同じファインダー。</h3>
     <p>
-      写真一枚につき端末のグラフィックスプロセッサを一分使うというのは、一枚の画像に費やす計算量としてはばかげています。ほかの誰もやらないのはそのためです。フィルターなら一画素あたり一回の参照で、あなたが親指を離す前に終わっています。それでもこの一分は、参照では決して買えないものを買っていると考えています。
+      ファインダーに映るのは被写体であって、フィルムではありません。フィルムカメラと同じです。撮って一秒後の試し焼きが、フィルムでの仕上がりを見せます。露出ダイヤルで一枚を明るくも暗くもできます。
     </p>
     <p>
-      ファインダーに映るのは被写体であって、フィルムではありません。ライブプレビューに色を当てることは、作業が終わる前に答えを推測することであり、外れる推測をするプレビューは、正直なプレビューより質が悪い。露出ダイヤルでハイライトを置いてください。
-    </p>
-    <p>
-      これはリバーサルフィルムです。ハイライトの上に残された余裕は多くありません。それは偶然ではなく忠実さであり、あなたの撮り方を変えることになる部分です。
+      FRMT は ProRAW ネガから現像したときに最も正確です。ProRAW のない iPhone でも動作します。iPhone 自身の写真を同じフィルムで現像し、ロール上に印を付けます。
     </p>
   </section>
 
-  <section class="close">
-    <p class="label">価格はひとつ、一度きり</p>
-    <h3>14.99 ドル。ビジネスモデルはこれだけです。</h3>
+  <section class="close" id="price">
+    <p class="label">価格</p>
+    <h3>14.99 ドル買い切り</h3>
     <p>
-      定額課金なし、アカウントなし、クラウドなし、広告なし、透かしなし、アプリ内課金なし、「良いフィルム」を解放するための追加料金もなし。あなたの写真が端末の外に出ることはありません。アプリには通信のコードそのものが入っていないからです。
+      買い切りです。アカウントなし、クラウドなし、広告なし、透かしなし、アプリ内課金なし。写真が端末の外に出ることはありません。
     </p>
     <p style="margin-bottom:1.8rem">
-      Apple ProRAW で撮影できる iPhone で最も正確に動作します。iOS 17.2 以降のすべての iPhone で使えます。
+      iOS 17.2 以降のすべての iPhone で使えます。ProRAW で撮影できる iPhone で最も正確です。
     </p>
     <a class="buy" href="https://apps.apple.com/app/id6800928630" data-appstore>App Store でダウンロード <span class="price">14.99 ドル買い切り</span></a>
   </section>
 
-  <section>
+  <section id="questions">
     <p class="label">よくある質問</p>
-    <h3>最初に聞かれること。</h3>
+    <h3>FRMT についてのよくある質問</h3>
 
     <div class="faq">
+      <h4>FRMT とは何ですか。</h4>
+      <p>
+        FRMT は iPhone のためのフィルムカメラです。撮った一枚ごとに、実在のフィルムのモデルを通して、端末の中で現像します。
+      </p>
+
       <h4>FRMT はフィルム風フィルターや LUT と何が違うのですか。</h4>
       <p>
-        フィルターはルックアップテーブルです。どの色が何になるかを誰かが前もって決めていて、同じ入力からは必ず同じ出力が出ます。FRMT はその代わりに工程そのものを再現するので、ある画素に何が起きるかは、そのまわりに何があるかで決まります。光は隣接する領域へ横に広がり、色素層は互いを抑え合い、粒子は実際に落ちた光の量に応じて生まれます。
+        フィルムを名乗るアプリのほとんどはフィルターです。ある色を入れると、別の色が出てくる。フィルムは違います。光は乳剤の中で広がり、各色素層は隣の層を抑え、色素は粒になって生じます。FRMT は一枚ごとに、その一つひとつを計算します。
       </p>
 
       <h4>どのフィルムが入っていますか。</h4>
       <p>
-        四種です。いずれも、そのメーカーが公開した特性曲線と分光感度のデータから組み上げています。誰かのスキャンを見ながら目分量で合わせたものではありません。
+        七種です。リバーサルが四種で、Cinnabar 50、Galena 100、Baryta 100、Flint 64。カラーネガの Orpiment 400。映画用ネガの Realgar 500。モノクロネガの Stibnite 400。
+      </p>
+
+      <h4>モノクロフィルムはありますか。</h4>
+      <p>
+        はい。Stibnite 400 は印画紙に焼いたモノクロネガで、粒子がはっきり見えます。
+      </p>
+
+      <h4>ハレーションとは何ですか。</h4>
+      <p>
+        光はフィルムを通り抜け、ベースで跳ね返り、少しずれた位置でもう一度フィルムを感光させます。強さはフィルムによって違い、Realgar 500 ではランプに赤いにじみが出ます。
       </p>
 
       <h4>定額課金ですか。</h4>
@@ -591,9 +625,19 @@ html[lang="ja"] *, html[lang="ko"] *, html[lang="zh-Hans"] * { letter-spacing: n
         いいえ。どの一枚も iPhone 自身の GPU で現像されます。アプリには通信のコードそのものが入っていないので、送るものも、控えを持つサーバーもありません。
       </p>
 
-      <h4>現像にどうしてそんなに時間がかかるのですか。</h4>
+      <h4>現像にはどのくらいかかりますか。</h4>
       <p>
-        答えを調べるのではなく、化学を計算しているからです。乳剤のなかの光の伝わり方、色素層どうしの相互作用、粒子の生成が、どの一枚についても計算されます。端末の上でそれをやれば、実際に時間がかかります。
+        本番の現像は一枚につきおよそ一分で、アプリを開いているあいだに進みます。アプリを離れても、戻れば止まったところから続きます。
+      </p>
+
+      <h4>ファインダーにフィルムの仕上がりは映りますか。</h4>
+      <p>
+        いいえ。ファインダーに映るのは被写体であって、フィルムではありません。フィルムカメラと同じです。撮って一秒後の試し焼きが、フィルムでの仕上がりを見せます。露出ダイヤルで一枚を明るくも暗くもできます。
+      </p>
+
+      <h4>ほかのカメラの写真も現像できますか。</h4>
+      <p>
+        はい。RAW ファイルを読み込めば、装填中のフィルムで現像します。
       </p>
 
       <h4>どの iPhone で使えますか。</h4>
@@ -609,6 +653,7 @@ html[lang="ja"] *, html[lang="ko"] *, html[lang="zh-Hans"] * { letter-spacing: n
       <a href="https://apps.apple.com/app/id6800928630">App Store</a>
       <a href="/modul8/">MODUL8</a>
       <a href="/cyano/">CYANO</a>
+      <a href="/grnge/">GRNGE</a>
       <a href="/frmt/privacy/">プライバシー</a>
       <a href="mailto:hello@redarrowmarketing.com">サポート</a>
       <a rel="me" href="https://x.com/cybermynd">X</a>

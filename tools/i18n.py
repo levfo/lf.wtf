@@ -423,6 +423,13 @@ def build_page(source, locale, page_url, table):
         out = out.replace('href="/teleframe/thanks/"', f'href="{prefix}/teleframe/thanks/"')
         out = out.replace('href="/teleframe/"', f'href="{prefix}/teleframe/"')
 
+    if locale != "en":
+        # Pictures with words in them. A page keeps those under `assets/l10n/en/`, and each
+        # language is served its own from `assets/l10n/<prefix>/`: the FRMT page's app screens are
+        # the store slides, which exist in all eleven languages. Every other asset path is left
+        # exactly as written.
+        out = out.replace("/assets/l10n/en/", f"/assets/l10n/{LOCALES[locale][0]}/")
+
     out = re.sub(r'<html lang="[^"]*"', f'<html lang="{hreflang}"', out, count=1)
     out = re.sub(r'<link rel="canonical" href="[^"]*">',
                  f'<link rel="canonical" href="{_canonical(locale, page_url)}">', out, count=1)

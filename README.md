@@ -59,6 +59,14 @@ profiles that genuinely belong to Levi — a wrong one weakens the whole set.
 Images are committed at their final display size. There is no image pipeline, so resize
 before adding rather than relying on CSS to scale a large file down.
 
+## Pictures with words in them
+
+A page keeps those under `assets/l10n/en/` and each language is served its own from
+`assets/l10n/<prefix>/` (`de`, `es-mx`, `zh-hans` and so on): `i18n.py build` rewrites that one path
+segment and no other. The FRMT page's app screens are the first to use it. They are the six store
+slides at 560 px wide, cut from `design-preview/<locale>/` in the FRMT repo. A page that adds a
+picture there needs the file in all eleven folders.
+
 ## The home page
 
 The home page draws Levi as element Lf in a periodic table of twelve works. The table tiles are

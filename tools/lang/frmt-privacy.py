@@ -412,3 +412,57 @@ T["FRMT Privacy Policy"] = (
 T['Last updated: 4 August 2026'] = ('Zuletzt aktualisiert am 4. August 2026', 'Última actualización: 4 de agosto de 2026', 'Última actualización: 4 de agosto de 2026', 'Dernière mise à jour : 4 août 2026', 'Ultimo aggiornamento: 4 agosto 2026', '最終更新：2026年8月4日', '최종 업데이트: 2026년 8월 4일', 'Laatst bijgewerkt: 4 augustus 2026', 'Última atualização: 4 de agosto de 2026', '最后更新：2026年8月4日')
 
 KEEP |= {"Discord", "X", "Instagram"}  # names, the same in every language
+
+
+# 16 November 2026: the Save to Photos setting and the one notification, both of which the app has
+# had since 1.2.1 and the policy had not said.
+T.update({
+    'When you press the shutter, a RAW negative is written to a working folder inside the app. When it finishes developing, the photograph is saved to your photo library and a copy is kept in the app so you can look at it without leaving. You can turn Save to Photos off in Settings, and the photo then stays in the app until you save it yourself. The negative is then deleted. You can delete photographs from the app at any time, and deleting one there does not touch the copy in your photo library.': (
+        'Wenn du den Auslöser drückst, wird ein RAW-Negativ in einen Arbeitsordner innerhalb der App geschrieben. Ist das Entwickeln fertig, wird das Foto in deiner Mediathek gesichert und eine Kopie bleibt in der App, damit du es ansehen kannst, ohne sie zu verlassen. Du kannst „In Fotos sichern“ in den Einstellungen ausschalten; dann bleibt das Foto in der App, bis du es selbst sicherst. Das Negativ wird danach gelöscht. Du kannst Fotos jederzeit aus der App löschen, und das berührt die Kopie in deiner Mediathek nicht.',
+        'Cuando pulsas el disparador, se escribe un negativo RAW en una carpeta de trabajo dentro de la app. Cuando termina de revelarse, la fotografía se guarda en tu fototeca y se conserva una copia en la app para que puedas verla sin salir. Puedes desactivar «Guardar en Fotos» en Ajustes; entonces la foto se queda en la app hasta que la guardes tú. El negativo se elimina después. Puedes borrar fotografías de la app en cualquier momento, y hacerlo no toca la copia de tu fototeca.',
+        'Cuando presionas el disparador, se escribe un negativo RAW en una carpeta de trabajo dentro de la app. Cuando termina de revelarse, la fotografía se guarda en tu fototeca y se conserva una copia en la app para que puedas verla sin salir. Puedes desactivar «Guardar en Fotos» en Ajustes; entonces la foto se queda en la app hasta que la guardes tú. El negativo se elimina después. Puedes borrar fotografías de la app en cualquier momento, y hacerlo no toca la copia de tu fototeca.',
+        "Quand vous appuyez sur le déclencheur, un négatif RAW est écrit dans un dossier de travail à l'intérieur de l'app. Une fois le développement terminé, la photographie est enregistrée dans votre photothèque et une copie reste dans l'app pour que vous puissiez la regarder sans en sortir. Vous pouvez désactiver « Enregistrer dans Photos » dans les réglages ; la photo reste alors dans l'app jusqu'à ce que vous l'enregistriez vous-même. Le négatif est ensuite supprimé. Vous pouvez supprimer des photographies de l'app à tout moment, et cela ne touche pas la copie de votre photothèque.",
+        "Quando premi lo scatto, un negativo RAW viene scritto in una cartella di lavoro dentro l'app. Quando lo sviluppo finisce, la fotografia viene salvata nella tua libreria e una copia resta nell'app così puoi guardarla senza uscire. Puoi disattivare «Salva in Foto» nelle impostazioni; la foto resta allora nell'app finché non la salvi tu. Il negativo viene poi eliminato. Puoi eliminare fotografie dall'app in qualsiasi momento, e farlo non tocca la copia nella tua libreria.",
+        'シャッターを押すと、RAW ネガがアプリ内の作業用フォルダに書き込まれます。現像が終わると、写真は写真ライブラリに保存され、アプリの中にも控えが残るので、外に出ずに見返せます。設定で「写真に保存」を切ることもでき、その場合、写真は自分で保存するまでアプリの中に残ります。ネガはそのあと削除されます。アプリ内の写真はいつでも削除でき、そこで削除しても写真ライブラリ側の控えには手を触れません。',
+        "셔터를 누르면 RAW 네거티브가 앱 안의 작업 폴더에 기록됩니다. 현상이 끝나면 사진은 사진 보관함에 저장되고, 앱 안에도 사본이 남아 앱을 나가지 않고 볼 수 있습니다. 설정에서 '사진에 저장'을 끌 수 있으며, 그러면 직접 저장하기 전까지 사진은 앱 안에 남습니다. 네거티브는 그 뒤에 삭제됩니다. 앱 안의 사진은 언제든 지울 수 있고, 그렇게 지워도 사진 보관함의 사본은 건드리지 않습니다.",
+        "Als je afdrukt, wordt er een RAW-negatief weggeschreven naar een werkmap binnen de app. Zodra het ontwikkelen klaar is, wordt de foto in je fotobibliotheek bewaard en blijft er een kopie in de app zodat je hem kunt bekijken zonder hem te verlaten. Je kunt 'Bewaar in Foto's' uitzetten in de instellingen; de foto blijft dan in de app tot je hem zelf bewaart. Het negatief wordt daarna verwijderd. Je kunt foto's op elk moment uit de app verwijderen, en dat raakt de kopie in je fotobibliotheek niet.",
+        'Quando você aperta o disparador, um negativo RAW é gravado numa pasta de trabalho dentro do app. Quando termina de revelar, a fotografia é salva na sua fototeca e uma cópia fica no app para você poder olhar sem sair. Você pode desativar "Salvar em Fotos" nos ajustes; a foto fica então no app até você salvá-la. O negativo é apagado em seguida. Você pode apagar fotografias do app a qualquer momento, e isso não mexe na cópia da sua fototeca.',
+        '当你按下快门，一张 RAW 底片会写入应用内部的工作文件夹。显影完成后，照片会保存到你的照片图库，应用内也会留一份副本，方便你不离开就能查看。你可以在设置里关闭“存储到照片”，这样照片会留在应用内，直到你自己保存。底片随后会被删除。你可以随时从应用里删除照片，这样做不会影响你照片图库里的那一份。',
+    ),
+    'Notifications.': (
+        'Mitteilungen.',
+        'Notificaciones.',
+        'Notificaciones.',
+        'Notifications.',
+        'Notifiche.',
+        '通知。',
+        '알림.',
+        'Meldingen.',
+        'Notificações.',
+        '通知。',
+    ),
+    'To tell you when a roll has finished developing. The notification is made on your iPhone and nothing is sent to deliver it. Refusing it changes nothing else.': (
+        'Um dir zu sagen, wann ein Film fertig entwickelt ist. Die Mitteilung entsteht auf deinem iPhone, und für sie wird nichts gesendet. Sie abzulehnen ändert sonst nichts.',
+        'Para avisarte cuando un carrete ha terminado de revelarse. La notificación se crea en tu iPhone y no se envía nada para entregarla. Rechazarla no cambia nada más.',
+        'Para avisarte cuando un rollo ha terminado de revelarse. La notificación se crea en tu iPhone y no se envía nada para entregarla. Rechazarla no cambia nada más.',
+        "Pour vous prévenir quand une pellicule a fini de se développer. La notification est créée sur votre iPhone et rien n'est envoyé pour la délivrer. La refuser ne change rien d'autre.",
+        "Per avvisarti quando un rullino ha finito di svilupparsi. La notifica nasce sul tuo iPhone e nulla viene inviato per recapitarla. Rifiutarla non cambia nient'altro.",
+        'ロールの現像が終わったことを知らせるためです。通知は iPhone の中で作られ、届けるために何かが送信されることはありません。拒否しても、ほかは何も変わりません。',
+        '롤의 현상이 끝났을 때 알려 드리기 위해서입니다. 알림은 iPhone 안에서 만들어지며, 전달을 위해 아무것도 전송되지 않습니다. 거부해도 다른 것은 달라지지 않습니다.',
+        'Om je te laten weten wanneer een rolletje klaar is met ontwikkelen. De melding wordt op je iPhone gemaakt en er wordt niets verstuurd om hem af te leveren. Weigeren verandert verder niets.',
+        'Para avisar quando um rolo terminou de revelar. A notificação é criada no seu iPhone e nada é enviado para entregá-la. Recusar não muda mais nada.',
+        '用来在一卷显影完成时告诉你。通知在你的 iPhone 上生成，送达它不需要发送任何数据。拒绝也不会影响其他功能。',
+    ),
+    'Last updated: 16 November 2026': (
+        'Zuletzt aktualisiert am 16. November 2026',
+        'Última actualización: 16 de noviembre de 2026',
+        'Última actualización: 16 de noviembre de 2026',
+        'Dernière mise à jour : 16 novembre 2026',
+        'Ultimo aggiornamento: 16 novembre 2026',
+        '最終更新：2026年11月16日',
+        '최종 업데이트: 2026년 11월 16일',
+        'Laatst bijgewerkt: 16 november 2026',
+        'Última atualização: 16 de novembro de 2026',
+        '最后更新：2026年11月16日',
+    ),
+})

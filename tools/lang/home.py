@@ -424,28 +424,28 @@ T = {
         "CSS, Tailwind, SVG ou PDF.",
         "一款配色与调色板工具。RGB 与 RYB 色轮、8 种配色关系、精选的 160 套调色板、WCAG 对比度"
         "检查器，并可导出为 SwiftUI、CSS、Tailwind、SVG 或 PDF。"),
-    "A film simulation camera. Four film stocks built from published manufacturer data, "
+    "A film simulation camera. Seven films built from published manufacturer data, "
     "developed from a RAW negative on the phone.": (
-        "Eine Filmsimulationskamera. Vier Filme, gebaut aus veröffentlichten Herstellerdaten, "
+        "Eine Filmsimulationskamera. Sieben Filme, gebaut aus veröffentlichten Herstellerdaten, "
         "auf dem Handy aus einem RAW-Negativ entwickelt.",
-        "Una cámara de simulación de película. Cuatro películas construidas a partir de datos "
+        "Una cámara de simulación de película. Siete películas construidas a partir de datos "
         "publicados por los fabricantes, reveladas desde un negativo RAW en el teléfono.",
-        "Una cámara de simulación de película. Cuatro películas construidas a partir de datos "
+        "Una cámara de simulación de película. Siete películas construidas a partir de datos "
         "publicados por los fabricantes, reveladas desde un negativo RAW en el celular.",
-        "Un appareil photo à simulation argentique. Quatre pellicules construites à partir des "
+        "Un appareil photo à simulation argentique. Sept pellicules construites à partir des "
         "données publiées par les fabricants, développées depuis un négatif RAW sur le "
         "téléphone.",
-        "Una fotocamera a simulazione di pellicola. Quattro pellicole costruite dai dati "
+        "Una fotocamera a simulazione di pellicola. Sette pellicole costruite dai dati "
         "pubblicati dai produttori, sviluppate da un negativo RAW sul telefono.",
-        "フィルムシミュレーションカメラ。メーカー公開のデータから組み上げた 4 種のフィルムを、"
+        "フィルムシミュレーションカメラ。メーカー公開のデータから組み上げた 7 種のフィルムを、"
         "端末上で RAW ネガから現像します。",
-        "필름 시뮬레이션 카메라. 제조사가 공개한 데이터로 만든 네 가지 필름을, 휴대폰 안에서 "
+        "필름 시뮬레이션 카메라. 제조사가 공개한 데이터로 만든 일곱 가지 필름을, 휴대폰 안에서 "
         "RAW 네거티브로부터 현상합니다.",
-        "Een filmsimulatiecamera. Vier films, gebouwd op gepubliceerde gegevens van de "
+        "Een filmsimulatiecamera. Zeven films, gebouwd op gepubliceerde gegevens van de "
         "fabrikanten, op de telefoon ontwikkeld vanuit een RAW-negatief.",
-        "Uma câmera de simulação de filme. Quatro filmes construídos a partir de dados "
+        "Uma câmera de simulação de filme. Sete filmes construídos a partir de dados "
         "publicados pelos fabricantes, revelados de um negativo RAW no celular.",
-        "一款胶片模拟相机。四款胶片依据厂商公开的数据构建，在手机上从 RAW 底片完成显影。"),
+        "一款胶片模拟相机。七款胶片依据厂商公开的数据构建，在手机上从 RAW 底片完成显影。"),
     "Glitch art for photos and video. 29 effects modeled on the ways real hardware failed, from "
     "VHS tracking loss to a satellite feed losing lock, saved up to 4K.": (
         "Glitch Art für Fotos und Video. 29 Effekte, nachgebildet nach den Arten, auf die echte "

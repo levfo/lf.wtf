@@ -60,7 +60,7 @@ Fr
 App
 Role Developer
 Format iPhone, $14.99 once
-A film simulation camera. Four film stocks built from published manufacturer data, developed from a RAW negative on the phone.
+A film simulation camera. Seven films built from published manufacturer data, developed from a RAW negative on the phone.
 lf.wtf/frmt
 App Store
 M8
@@ -145,68 +145,70 @@ GitHub
 
 ---
 
-# FRMT: Film Simulation App for iPhone
+# FRMT: Film Simulation Camera App for iPhone, No Subscription
 Source: https://lf.wtf/frmt/
 
 ## FRMT
-Film Simulation for iPhone
+Film simulation camera for iPhone
 
-### Not a filter. A film.
-Every other film app on your phone is a colour filter. A list of what each colour should become, applied to a photo that has already been taken.
-FRMT simulates the film instead. The light scattering sideways through the emulsion. The dye layers chemically holding each other back. The grain forming only where light actually landed. Your iPhone runs the chemistry, one frame at a time, from a RAW negative.
+### Seven films, developed on your iPhone.
+FRMT is a film camera for iPhone. It develops each photo through a model of a real film stock, on your phone.
+Slide, colour negative, cinema, and black and white. The films are built from the manufacturers' published datasheets and from photographs of the real film.
 No subscription · No account · Nothing leaves your phone
-The difference
+The films
 
-### A filter is a list. Film is a reaction.
-A filter works by lookup. Somebody decided in advance what every colour should turn into, and the app swaps them one pixel at a time. Feed it the same blue twice and you get the same answer twice, whether that blue was an inch of evening sky or the highlight on a chrome bumper.
-Film has no list to consult. It has chemistry, and chemistry pays attention to its surroundings. Light that hits a bright edge keeps going, bounces off the back of the film and comes back to expose the grains beside it. Dye forming in one layer releases a chemical that stops the layer next to it forming as strongly. Grain appears where enough photons happened to land, which is not the same place in the shadows as in the midtones.
-None of that can be written down as a list, because the answer depends on what else is in the frame.
-That is the whole reason a neon sign on film glows into the dark around it, why reds stay separate from greens instead of turning to mud, and why grain sits heaviest in the midtones and vanishes in deep shadow. It is what people are pointing at when they say a photograph looks like film. A lookup table cannot get there, no matter how carefully it was made.
-The proof
+### Seven films. One photo on each.
+You load one film at a time. To choose, tap the film's name above the viewfinder. FRMT shows your last photo on all seven and you tap the one you want. There are no sliders.
+- Cinnabar 50. Slide film. Punchy and saturated. Best in good light. Landscape, foliage, flowers, sunsets.
+- Galena 100. Slide film. Neutral and even. The everyday roll. Travel, streets, buildings, mixed light.
+- Baryta 100. Slide film. Soft and fine-grained. Kind to skin. People, portraits, still life, overcast days.
+- Flint 64. Slide film. Grainy and warm, with cool shadows. Street, documentary, hard light, neon. Reds and yellows especially.
+- Orpiment 400. Colour negative. Bright and open, with deep blacks. The lightest film here. People, daylight, interiors.
+- Realgar 500. Cinema negative. Restrained cinema colour, with a red glow round lights. Night, streets, lamps, neon, interiors.
+- Stibnite 400. Black and white. Black and white, with grain you can see. Streets, faces, weather, hard light.
+Film simulation
 
-### We built the filter, then beat it.
-One photograph, developed twice. On the left, the best possible colour filter of this exact film stock, built from the same measurements we built the model from. On the right, the full simulation. This is a 1:1 crop, so you are looking at real pixels rather than a resized version of them.
-Zoom back out and it is everywhere. Here is every place the two versions disagree across the whole frame, amplified and shown on its own. This is the light a filter cannot produce, because producing it means moving light across the frame rather than recolouring it in place.
-Three things a filter cannot do
-
-### What your phone is actually calculating.
-Every photograph goes through these in order, the same order a negative goes through them, on the graphics processor in your phone.
-Halation, on its own
-
-### This is real, and it is in every frame.
-The returning light from a single photograph, pulled out and amplified so you can see it. Nothing here was painted on. It is what the model produced from the negative.
-Four stocks
-
-### Measured, not styled.
-The numbers behind each one come off its manufacturer's own published datasheet: the response curves, the spectral sensitivity, the grain figures. Nobody sat down and eyeballed a preset until it looked about right.
-You load one at a time, the way you load a roll. There is no look picker on the capture screen and there are no sliders, and none of the four is a variation on another.
+### Halation, colour and grain, worked out for every photo.
+Most film apps are filters: one colour in, another colour out. Film is different. Light spreads through the emulsion, each dye layer holds back the layers next to it, and dye forms in grains. FRMT works through each of those steps for every photo.
+- Halation. Light passes through the film, bounces off the base, and exposes the film again a little to the side. How much depends on the film: on Realgar 500, lamps carry a red glow.
+- Colour. As dye forms in one layer it slows the layers next to it. Most of a film's colour comes from this.
+- Grain. The grain is the dye itself, so it follows the tones of the picture.
+- Light meter. Every photo is metered for the film before it develops.
 How it works
 
-### A camera, not a control panel.
-- Press the shutter. A RAW negative is written immediately. The shutter never waits on processing, so the app stays as fast as the stock camera.
-- It goes on the roll. Frames queue up exactly like exposures on a roll of film. Keep shooting. You can also set developing to hold until you are plugged in.
-- It develops. About a minute a frame, on your phone, running the full model from negative to print. You watch the timer, not a progress bar pretending to be one.
-- You get it back. Finished photographs save to your photo library and stay in the app, so you can look through them without leaving. Shot something on another camera? Import the RAW and develop that too.
-Honestly
+### From the shutter to a finished photo.
+- Press the shutter. The photo is saved as a RAW negative. A proof on your film appears about a second later.
+- It develops. The full develop takes about a minute per photo, while the app is open. If you leave the app, it carries on from where it stopped when you come back. You can set developing to wait until the phone is charging.
+- You get it back. Finished photos stay in the app and can be saved to your photo library.
+- Or import. You can also import RAW files from another camera and develop those.
+What to expect
 
-### It is slow, and that is the trade.
-A minute of your phone's graphics processor per photograph is an absurd amount of computation to spend on one image, and it is the reason nobody else does this. A filter is one lookup per pixel and it is done before you lift your thumb. We think the minute buys something a lookup never will.
-The viewfinder shows you the scene, not the film. Grading a live preview means guessing at the answer before the work is done, and a preview that guesses wrong is worse than one that is honest. Use the exposure dial to place your highlights.
-This is slide film. There is not much room above the highlights. That is faithful rather than accidental, and it is the part that will change how you shoot.
-One price, once
+### A viewfinder like a film camera's.
+The viewfinder shows the scene, not the film, the way a film camera's does. The proof shows the film a second after you shoot. The exposure dial makes a photo lighter or darker.
+FRMT is most accurate from a ProRAW negative. On an iPhone without ProRAW it still works: it develops the phone's own photos through the same film and marks them on the roll.
+Price
 
-### $14.99. That is the whole business model.
-No subscription, no account, no cloud, no ads, no watermark, no in app purchases, no upsell to unlock the good stocks. Your photographs never leave your phone, because the app has no networking code in it at all.
-Most accurate on an iPhone that can capture Apple ProRAW. Works on any iPhone running iOS 17.2 or later.
+### $14.99 once
+Pay once. No account, no cloud, no ads, no watermark, no in app purchases. Your photos never leave your phone.
+Works on any iPhone running iOS 17.2 or later. Most accurate on an iPhone that can capture ProRAW.
 Questions
 
-### The things people ask first.
+### Questions about FRMT.
+
+**What is FRMT?**
+FRMT is a film camera for iPhone. It develops each photo through a model of a real film stock, on your phone.
 
 **How is FRMT different from a film filter or a LUT?**
-A filter is a lookup table. Somebody decided in advance what every colour becomes, and the same input always gives the same output. FRMT simulates the process instead, so what happens to a pixel depends on what surrounds it: light spreads sideways into neighbouring areas, dye layers hold each other back, and grain forms according to how much light actually landed.
+Most film apps are filters: one colour in, another colour out. Film is different. Light spreads through the emulsion, each dye layer holds back the layers next to it, and dye forms in grains. FRMT works through each of those steps for every photo.
 
 **Which film stocks are included?**
-Four, each built from its manufacturer's published characteristic curves and spectral sensitivity data rather than eyeballed from somebody's scans.
+Seven. Four slide films: Cinnabar 50, Galena 100, Baryta 100 and Flint 64. A colour negative, Orpiment 400. A cinema negative, Realgar 500. A black and white negative, Stibnite 400.
+
+**Is there a black and white film?**
+Yes. Stibnite 400 is a black and white negative printed on paper, with grain you can see.
+
+**What is halation?**
+Light passes through the film, bounces off the base, and exposes the film again a little to the side. How much depends on the film: on Realgar 500, lamps carry a red glow.
 
 **Is it a subscription?**
 No. One purchase of $14.99. No subscription, no account, no advertising, no in app purchases.
@@ -214,8 +216,14 @@ No. One purchase of $14.99. No subscription, no account, no advertising, no in a
 **Do my photos leave my iPhone?**
 No. Every frame is developed on the iPhone's own GPU. The app contains no networking code at all, so there is nothing to upload and no server holding a copy.
 
-**Why does developing take so long?**
-Because it runs the chemistry rather than looking up an answer. Light transport through the emulsion, the interaction between dye layers and grain formation are all computed for every frame, and that costs real time on a phone.
+**How long does developing take?**
+The full develop takes about a minute per photo, while the app is open. If you leave the app, it carries on from where it stopped when you come back.
+
+**Does the viewfinder show the film?**
+No. The viewfinder shows the scene, not the film, the way a film camera's does. The proof shows the film a second after you shoot. The exposure dial makes a photo lighter or darker.
+
+**Can I develop photos from another camera?**
+Yes. Import a RAW file and FRMT develops it on the film you have loaded.
 
 **Which iPhones does it work on?**
 Any iPhone running iOS 17.2 or later. Most accurate on one that can capture Apple ProRAW.
@@ -642,20 +650,21 @@ Built in Fort Worth, Texas.
 Source: https://lf.wtf/frmt/privacy/
 
 ## Privacy Policy
-Last updated: 4 August 2026
+Last updated: 16 November 2026
 
 ### The short version
 FRMT does not collect anything about you, and it has no way to. There is no account, no analytics, no advertising and no server. The app contains no networking code at all.
 
 ### What the app stores, and where
 Everything stays on your iPhone.
-Photographs. When you press the shutter, a RAW negative is written to a working folder inside the app. When it finishes developing, the photograph is saved to your photo library and a copy is kept in the app so you can look at it without leaving. The negative is then deleted. You can delete photographs from the app at any time, and deleting one there does not touch the copy in your photo library.
+Photographs. When you press the shutter, a RAW negative is written to a working folder inside the app. When it finishes developing, the photograph is saved to your photo library and a copy is kept in the app so you can look at it without leaving. You can turn Save to Photos off in Settings, and the photo then stays in the app until you save it yourself. The negative is then deleted. You can delete photographs from the app at any time, and deleting one there does not touch the copy in your photo library.
 Settings. Which film is loaded, capture size, when developing runs, and whether you have seen the introduction. These live in the app's own preferences and are read by nothing else.
 None of this is backed up to iCloud: both folders are marked excluded, because they are a working copy of pictures that are already in your photo library.
 
 ### Permissions the app asks for
 Camera. To take photographs. Refusing it leaves the rest of the app working, including developing anything already on the roll.
 Adding to your photo library. To save finished photographs. This is add-only access: the app can put photographs into your library and cannot read what is already there. That is also why it keeps its own copy. A gallery built on your library would have to ask for the whole library in order to show you a corner of it.
+Notifications. To tell you when a roll has finished developing. The notification is made on your iPhone and nothing is sent to deliver it. Refusing it changes nothing else.
 Importing. The Import button uses Apple's system photo picker, which runs outside the app. FRMT receives only the files you choose and never gains access to the rest.
 
 ### What is sent off the device

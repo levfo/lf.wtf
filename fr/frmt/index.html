@@ -5,9 +5,11 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-66ZSZNSB3X"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-66ZSZNSB3X');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FRMT : app de simulation argentique pour iPhone</title>
-<meta name="description" content="FRMT est une app de simulation argentique pour iPhone qui modélise la pellicule elle-même, pas un filtre coloré : halo, effets inter-image et grain lié à la densité, développés depuis le RAW sur l'appareil.">
+<title>FRMT : app de simulation argentique pour iPhone, sans abonnement</title>
+<meta name="description" content="FRMT développe les photos de l'iPhone sur sept pellicules : diapo, négatif couleur, cinéma et noir et blanc, avec halo et grain. 14,99 $ une fois, sans abonnement.">
 <meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="apple-itunes-app" content="app-id=6800928630">
 <link rel="alternate" hreflang="en" href="https://lf.wtf/frmt/">
 <link rel="alternate" hreflang="de" href="https://lf.wtf/de/frmt/">
 <link rel="alternate" hreflang="es" href="https://lf.wtf/es/frmt/">
@@ -23,11 +25,14 @@
 <link rel="canonical" href="https://lf.wtf/fr/frmt/">
 <link rel="icon" href="/frmt/assets/icon.png">
 <link rel="apple-touch-icon" href="/frmt/assets/icon.png">
+<link rel="preload" as="image" href="/frmt/assets/ba-13-realgar.jpg" fetchpriority="high">
 
-<meta property="og:title" content="FRMT : app de simulation argentique pour iPhone">
-<meta property="og:description" content="Toutes les autres apps de film sont des filtres colorés. FRMT simule la pellicule elle-même : halo, effets inter-image et grain lié à la densité, développés depuis le RAW sur votre iPhone.">
-<meta property="og:image" content="https://lf.wtf/frmt/assets/hero.jpg">
-<meta property="og:image:alt" content="Un donjon au crépuscule, développé par la simulation argentique de FRMT.">
+<meta property="og:title" content="FRMT : simulation argentique pour iPhone">
+<meta property="og:description" content="Sept pellicules, développées sur votre iPhone : diapo, négatif couleur, cinéma et noir et blanc. Le halo, la couleur et le grain sont calculés pour chaque photo.">
+<meta property="og:image" content="https://lf.wtf/frmt/assets/og-13.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Une rue de nuit avec des enseignes au néon, développée sur Realgar 500.">
 <meta property="og:url" content="https://lf.wtf/fr/frmt/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Levi Foster">
@@ -57,7 +62,7 @@
       "alternateName": "FRMT - Film Simulation",
       "url": "https://lf.wtf/frmt/",
       "image": "https://lf.wtf/frmt/assets/icon.png",
-      "description": "Un appareil photo à simulation argentique pour iPhone qui modélise le procédé photographique lui-même au lieu d'appliquer un filtre coloré : halo, effets de coupleurs inter-image et grain lié à la densité, développés sur l'appareil depuis un négatif RAW.",
+      "description": "FRMT est un appareil argentique pour iPhone. Il développe chaque photo à travers le modèle d'une vraie pellicule, sur votre téléphone.",
       "applicationCategory": "PhotoApplication",
       "applicationSubCategory": "Camera",
       "operatingSystem": "iOS 17.2 or later",
@@ -69,20 +74,29 @@
       "mainEntityOfPage": {
         "@id": "https://lf.wtf/frmt/#webpage"
       },
+      "screenshot": [
+        "https://lf.wtf/frmt/assets/l10n/fr/shot-13-1.jpg",
+        "https://lf.wtf/frmt/assets/l10n/fr/shot-13-2.jpg",
+        "https://lf.wtf/frmt/assets/l10n/fr/shot-13-3.jpg",
+        "https://lf.wtf/frmt/assets/l10n/fr/shot-13-4.jpg",
+        "https://lf.wtf/frmt/assets/l10n/fr/shot-13-5.jpg",
+        "https://lf.wtf/frmt/assets/l10n/fr/shot-13-6.jpg"
+      ],
       "featureList": [
-        "Halo modélisé à partir de la lumière qui diffuse dans l'émulsion",
-        "Effets de coupleurs inter-image entre couches de colorant",
-        "Grain lié à la densité, qui se forme là où la lumière est réellement tombée",
-        "Quatre pellicules construites à partir de mesures publiées par les fabricants",
-        "Prise de vue ProRAW développée sur l'appareil",
-        "Sans compte, sans serveur, sans abonnement"
+        "Sept pellicules : diapo, négatif couleur, cinéma et noir et blanc",
+        "Un halo calculé pour chaque pellicule",
+        "Un grain qui suit les tons de l'image",
+        "Une épreuve sur votre pellicule environ une seconde après le déclenchement",
+        "Capture en ProRAW et import de RAW d'autres appareils",
+        "Sans abonnement · Sans compte · Rien ne quitte votre téléphone"
       ],
       "offers": {
         "@type": "Offer",
         "price": "14.99",
         "priceCurrency": "USD",
         "category": "One-time purchase",
-        "availability": "https://schema.org/InStock"
+        "availability": "https://schema.org/InStock",
+        "url": "https://apps.apple.com/app/id6800928630"
       },
       "author": {
         "@id": "https://lf.wtf/#levifoster"
@@ -96,14 +110,16 @@
       "@type": "WebPage",
       "@id": "https://lf.wtf/frmt/#webpage",
       "url": "https://lf.wtf/frmt/",
-      "name": "FRMT : app de simulation argentique pour iPhone",
+      "name": "FRMT : app de simulation argentique pour iPhone, sans abonnement",
+      "description": "FRMT développe les photos de l'iPhone sur sept pellicules : diapo, négatif couleur, cinéma et noir et blanc, avec halo et grain. 14,99 $ une fois, sans abonnement.",
       "isPartOf": {
         "@id": "https://lf.wtf/#website"
       },
       "about": {
         "@id": "https://lf.wtf/frmt/#app"
       },
-      "primaryImageOfPage": "https://lf.wtf/frmt/assets/hero.jpg",
+      "primaryImageOfPage": "https://lf.wtf/frmt/assets/og-13.jpg",
+      "dateModified": "2026-11-16",
       "inLanguage": "fr",
       "breadcrumb": {
         "@id": "https://lf.wtf/frmt/#breadcrumb"
@@ -132,10 +148,18 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "Qu'est-ce que FRMT ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FRMT est un appareil argentique pour iPhone. Il développe chaque photo à travers le modèle d'une vraie pellicule, sur votre téléphone."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "En quoi FRMT diffère-t-il d'un filtre argentique ou d'une LUT ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Un filtre est une table de conversion. Quelqu'un a décidé à l'avance ce que devient chaque couleur, et la même entrée donne toujours la même sortie. FRMT simule le procédé à la place, si bien que ce qui arrive à un pixel dépend de ce qui l'entoure : la lumière s'étend latéralement vers les zones voisines, les couches de colorant se retiennent, et le grain se forme selon la quantité de lumière réellement tombée."
+            "text": "La plupart des apps de pellicule sont des filtres : une couleur entre, une autre sort. La pellicule est différente. La lumière se diffuse dans l'émulsion, chaque couche de colorant retient les couches voisines, et le colorant se forme en grains. FRMT calcule chacune de ces étapes pour chaque photo."
           }
         },
         {
@@ -143,7 +167,23 @@
           "name": "Quelles pellicules sont incluses ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Quatre, chacune construite à partir des courbes caractéristiques et des données de sensibilité spectrale publiées par son fabricant, et non estimée à l'oeil depuis les scans de quelqu'un."
+            "text": "Sept. Quatre pellicules diapo : Cinnabar 50, Galena 100, Baryta 100 et Flint 64. Un négatif couleur, Orpiment 400. Un négatif de cinéma, Realgar 500. Un négatif noir et blanc, Stibnite 400."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Y a-t-il une pellicule noir et blanc ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Stibnite 400 est un négatif noir et blanc tiré sur papier, avec un grain qui se voit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qu'est-ce que le halo (halation) ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La lumière traverse la pellicule, rebondit sur le support et expose la pellicule une seconde fois, un peu à côté. Son intensité dépend de la pellicule : sur Realgar 500, les lampes portent un halo rouge."
           }
         },
         {
@@ -164,10 +204,26 @@
         },
         {
           "@type": "Question",
-          "name": "Pourquoi le développement est-il si long ?",
+          "name": "Combien de temps prend le développement ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Parce qu'il calcule la chimie au lieu de consulter une réponse. Le transport de la lumière dans l'émulsion, l'interaction entre les couches de colorant et la formation du grain sont calculés pour chaque image, et cela coûte du temps réel sur un téléphone."
+            "text": "Le développement complet prend environ une minute par photo, tant que l'app est ouverte. Si vous quittez l'app, il reprend à votre retour là où il s'était arrêté."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le viseur montre-t-il la pellicule ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Le viseur montre la scène, pas la pellicule, comme celui d'un appareil argentique. L'épreuve montre la pellicule une seconde après la prise de vue. La molette d'exposition éclaircit ou assombrit une photo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je développer les photos d'un autre appareil ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Importez un fichier RAW et FRMT le développe sur la pellicule chargée."
           }
         },
         {
@@ -228,7 +284,7 @@ header { padding: 3.2rem 0 2.6rem; }
 .mark { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.8rem; }
 .mark img { width: 62px; height: 62px; border-radius: 14px; }
 .mark h1 { font-size: 1.35rem; font-weight: 600; margin: 0; letter-spacing: -0.01em; }
-.mark p { margin: 0.15rem 0 0; }
+.mark h1 .label { display: block; margin-top: 0.5rem; }
 
 h2.claim {
   font-size: clamp(2.1rem, 7vw, 3.2rem);
@@ -259,7 +315,7 @@ figure { margin: 0; }
   background: #000;
 }
 .compare.square { aspect-ratio: 1 / 1; }
-.compare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.compare img { position: absolute; max-width: none; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .compare .top { clip-path: inset(0 0 0 var(--split, 50%)); }
 .compare .seam {
   position: absolute; top: 0; bottom: 0; left: var(--split, 50%);
@@ -289,17 +345,9 @@ section h3 {
 section p { color: var(--dim); margin: 0 0 1rem; max-width: 34rem; }
 section p:last-child { margin-bottom: 0; }
 section p strong { color: var(--white); font-weight: 600; }
+section figure { margin-top: 1.8rem; }
 
-/* A line that is the argument, not a decoration around it. */
-.pull {
-  font-size: clamp(1.25rem, 3.6vw, 1.6rem);
-  line-height: 1.3; letter-spacing: -0.015em; font-weight: 600;
-  color: var(--white); max-width: 30rem;
-  margin: 1.8rem 0;
-  padding-left: 1.1rem; border-left: 2px solid var(--warm);
-}
-
-/* The three things a lookup table cannot do. */
+/* What the model works out, one cell each. */
 .points { display: grid; gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; margin-top: 1.8rem; }
 .point { background: var(--black); padding: 1.4rem 1.3rem; }
 .point .label { display: block; margin-bottom: 0.7rem; }
@@ -307,10 +355,14 @@ section p strong { color: var(--white); font-weight: 600; }
 .point span { display: block; color: var(--dim); font-size: 0.95rem; line-height: 1.55; }
 .point em { display: block; color: var(--faint); font-size: 0.88rem; font-style: normal; margin-top: 0.6rem; }
 
-.stocks { display: grid; gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; margin-top: 1.6rem; }
-.stock { background: var(--black); padding: 1.1rem 1.2rem; }
-.stock b { display: block; font-weight: 600; margin-bottom: 0.15rem; }
-.stock span { color: var(--dim); font-size: 0.94rem; }
+/* One scene on every film, so the difference between them is the only thing that changes. */
+.films { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1.6rem 12px; margin-top: 1.8rem; }
+.film img { width: 100%; height: auto; border-radius: 8px; }
+.film figcaption { margin-top: 0.7rem; color: var(--dim); font-size: 0.9rem; line-height: 1.5; }
+.film .label { display: block; margin-bottom: 0.5rem; }
+.film b { display: block; color: var(--white); font-weight: 600; font-size: 1rem; margin-bottom: 0.2rem; }
+.film span { display: block; }
+.film em { display: block; color: var(--faint); font-style: normal; margin-top: 0.3rem; }
 
 /* Numbered, because the order is the product. */
 .steps { list-style: none; margin: 1.8rem 0 0; padding: 0; counter-reset: step; }
@@ -328,13 +380,11 @@ section p strong { color: var(--white); font-weight: 600; }
 .shots {
   display: grid; grid-auto-flow: column; gap: 12px;
   overflow-x: auto; padding-bottom: 0.6rem; margin-top: 1.6rem;
-  scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+  grid-auto-columns: 210px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
 }
-.shots img { width: 210px; border-radius: 12px; scroll-snap-align: start; }
+.shots img { width: 210px; max-width: none; height: auto; border-radius: 12px; scroll-snap-align: start; }
 .shots::-webkit-scrollbar { height: 6px; }
 .shots::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
-
-.field { border-radius: 10px; margin-top: 1.4rem; }
 
 /* Closing call, so the page does not end on a caveat. */
 .close { text-align: left; }
@@ -375,18 +425,15 @@ justify-content:center}
   <header>
     <div class="mark">
       <img src="/frmt/assets/icon.png" width="62" height="62" alt="Icône de l'app FRMT">
-      <div>
-        <h1>FRMT</h1>
-        <p class="label">Simulation argentique pour iPhone</p>
-      </div>
+      <h1>FRMT<span class="label">Simulation argentique pour iPhone</span></h1>
     </div>
 
-    <h2 class="claim">Pas un filtre. <br>Une pellicule.</h2>
+    <h2 class="claim">Sept pellicules, développées sur votre iPhone.</h2>
     <p class="lede">
-      Toutes les autres apps de film sur votre téléphone sont des filtres colorés. Une liste de ce que chaque couleur doit devenir, appliquée à une photo déjà prise.
+      FRMT est un appareil argentique pour iPhone. Il développe chaque photo à travers le modèle d'une vraie pellicule, sur votre téléphone.
     </p>
     <p class="lede">
-      <strong>FRMT simule la pellicule à la place.</strong> La lumière qui diffuse latéralement dans l'émulsion. Les couches de colorant qui se retiennent chimiquement. Le grain qui ne se forme que là où la lumière est réellement tombée. Votre iPhone calcule la chimie, image par image, depuis un négatif RAW.
+      Diapo, négatif couleur, cinéma et noir et blanc. Les pellicules sont construites à partir des fiches techniques publiées par les fabricants et de photographies de la vraie pellicule.
     </p>
 
     <a class="buy" href="https://apps.apple.com/app/id6800928630" data-appstore>Télécharger dans l'App Store <span class="price">14,99 $ une fois</span></a>
@@ -395,188 +442,175 @@ justify-content:center}
 
   <figure>
     <div class="compare" style="--split:50%">
-      <img src="/frmt/assets/before.jpg" alt="Un donjon éclairé au-dessus de douves au crépuscule, tel que l'iPhone le restitue.">
-      <img class="top" src="/frmt/assets/after.jpg" alt="La même image développée avec le profil Cinnabar 50 : les murs éclairés et les tours rayonnent dans l'obscurité autour d'eux.">
+      <img src="/frmt/assets/ba-13-iphone.jpg" width="1134" height="756" fetchpriority="high" alt="Une rue de nuit avec des enseignes au néon et des voitures qui passent, telle que l'iPhone la restitue.">
+      <img class="top" src="/frmt/assets/ba-13-realgar.jpg" width="1134" height="756" fetchpriority="high" alt="La même photo développée sur Realgar 500 : des blancs chauds et un halo rouge autour des lampes.">
       <span class="seam" aria-hidden="true"></span>
       <span class="tag label l">iPhone</span>
-      <span class="tag label r">Cinnabar 50</span>
+      <span class="tag label r">Realgar 500</span>
     </div>
-    <figcaption>Même image, même exposition. Faites glisser.</figcaption>
+    <figcaption>Une photo, telle que l'iPhone la restitue et sur Realgar 500. Faites glisser la ligne.</figcaption>
   </figure>
 
-  <section>
-    <p class="label">La différence</p>
-    <h3>Un filtre est une liste. La pellicule est une réaction.</h3>
+  <section id="films">
+    <p class="label">Les pellicules</p>
+    <h3>Sept pellicules. Une photo sur chacune.</h3>
     <p>
-      Un filtre fonctionne par consultation. Quelqu'un a décidé à l'avance ce que chaque couleur doit devenir, et l'app les échange pixel par pixel. Donnez-lui deux fois le même bleu et vous obtenez deux fois la même réponse, que ce bleu ait été un morceau de ciel du soir ou le reflet sur un pare-chocs chromé.
+      Vous chargez une pellicule à la fois. Pour choisir, touchez le nom de la pellicule au-dessus du viseur. FRMT montre votre dernière photo sur les sept, et vous touchez celle que vous voulez. Il n'y a pas de curseurs.
     </p>
-    <p>
-      La pellicule n'a pas de liste à consulter. Elle a de la chimie, et la chimie fait attention à ce qui l'entoure. La lumière qui frappe un bord clair continue, rebondit sur le dos du film et revient exposer les grains d'à côté. Le colorant qui se forme dans une couche libère un composé qui empêche la couche voisine de se former aussi fort. Le grain apparaît là où assez de photons sont tombés, et ce n'est pas le même endroit dans les ombres que dans les tons moyens.
-    </p>
-    <p class="pull">
-      Rien de tout cela ne peut s'écrire sous forme de liste, parce que la réponse dépend de ce qu'il y a d'autre dans le cadre.
-    </p>
-    <p>
-      C'est toute la raison pour laquelle une enseigne au néon sur pellicule rayonne dans l'obscurité autour d'elle, pour laquelle les rouges restent distincts des verts au lieu de tourner à la boue, et pour laquelle le grain pèse le plus dans les tons moyens et disparaît dans les ombres profondes. C'est ce que les gens désignent quand ils disent qu'une photo fait argentique. Une table de conversion n'y arrive pas, aussi soigneusement qu'elle ait été faite.
-    </p>
+    <div class="films">
+      <figure class="film">
+        <img src="/frmt/assets/film-13-cinnabar.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Des fleurs roses et orange dans de hautes herbes, développées sur Cinnabar 50.">
+        <figcaption><span class="label">Diapo</span><b>Cinnabar 50</b><span>Punchy et saturée. À son mieux en pleine lumière.</span><em>Paysage, feuillage, fleurs, couchers de soleil.</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-galena.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Des fleurs roses et orange dans de hautes herbes, développées sur Galena 100.">
+        <figcaption><span class="label">Diapo</span><b>Galena 100</b><span>Neutre et régulière. La pellicule de tous les jours.</span><em>Voyage, rue, architecture, lumière mixte.</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-baryta.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Des fleurs roses et orange dans de hautes herbes, développées sur Baryta 100.">
+        <figcaption><span class="label">Diapo</span><b>Baryta 100</b><span>Douce et à grain fin. Aimable avec la peau.</span><em>Les gens, le portrait, la nature morte, les jours couverts.</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-flint.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Des fleurs roses et orange dans de hautes herbes, développées sur Flint 64.">
+        <figcaption><span class="label">Diapo</span><b>Flint 64</b><span>Granuleuse et chaude, avec des ombres froides.</span><em>La rue, le documentaire, la lumière dure, le néon. Les rouges et les jaunes surtout.</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-orpiment.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Des fleurs roses et orange dans de hautes herbes, développées sur Orpiment 400.">
+        <figcaption><span class="label">Négatif couleur</span><b>Orpiment 400</b><span>Lumineuse et ouverte, avec des noirs profonds. La plus claire de toutes.</span><em>Les gens, la lumière du jour, les intérieurs.</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-realgar.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Des fleurs roses et orange dans de hautes herbes, développées sur Realgar 500.">
+        <figcaption><span class="label">Négatif de cinéma</span><b>Realgar 500</b><span>Des couleurs de cinéma retenues, avec un halo rouge autour des lumières.</span><em>La nuit, les rues, les lampes, les néons, les intérieurs.</em></figcaption>
+      </figure>
+      <figure class="film">
+        <img src="/frmt/assets/film-13-stibnite.jpg" width="660" height="880" loading="lazy" decoding="async" alt="Des fleurs roses et orange dans de hautes herbes, développées sur Stibnite 400.">
+        <figcaption><span class="label">Noir et blanc</span><b>Stibnite 400</b><span>Noir et blanc, avec un grain qui se voit.</span><em>Les rues, les visages, le mauvais temps, la lumière dure.</em></figcaption>
+      </figure>
+    </div>
   </section>
 
-  <section>
-    <p class="label">La preuve</p>
-    <h3>Nous avons construit le filtre, puis nous l'avons battu.</h3>
+  <section id="model">
+    <p class="label">Simulation argentique</p>
+    <h3>Halo, couleur et grain, calculés pour chaque photo.</h3>
     <p>
-      Une photographie, développée deux fois. À gauche, le meilleur filtre coloré possible de cette pellicule précise, construit à partir des mêmes mesures que le modèle. À droite, la simulation complète. C'est un recadrage 1:1, vous regardez donc de vrais pixels et non une version redimensionnée.
-    </p>
-    <figure>
-      <div class="compare square" style="--split:50%">
-        <img src="/frmt/assets/crop-filter.jpg" alt="Un recadrage 1:1 de ciel clair vu à travers des branches d'automne sombres, développé avec une table de conversion : propre, lisse, les bords coupés net contre le ciel.">
-        <img class="top" src="/frmt/assets/crop-frmt.jpg" alt="Le même recadrage à travers la simulation complète de FRMT : du grain sur tout le ciel, et le ciel clair qui rayonne dans chaque branche et chaque feuille sombre.">
-        <span class="seam" aria-hidden="true"></span>
-        <span class="tag label l">Filtre</span>
-        <span class="tag label r">FRMT</span>
-      </div>
-      <figcaption>
-        Faites glisser. Le ciel prend du grain, et chaque branche sombre se fait grignoter par la lumière derrière elle. Le filtre coupe net contre le ciel parce qu'un filtre n'a aucun moyen de déplacer la lumière latéralement. Flint 64.
-      </figcaption>
-    </figure>
-    <p style="margin-top:2rem">
-      Dézoomez et c'est partout. Voici chaque endroit où les deux versions divergent sur toute l'image, amplifié et montré seul. C'est la lumière qu'un filtre ne peut pas produire, parce que la produire suppose de déplacer de la lumière à travers l'image plutôt que de la recolorer sur place.
-    </p>
-    <figure>
-      <img class="field" src="/frmt/assets/difference.jpg" width="1000" alt="Un champ sombre montrant seulement la différence entre les deux versions : une lumière chaude qui trace chaque feuille, branche et arête éclairée de l'image.">
-      <figcaption>L'écart entre un filtre et une pellicule, isolé. Une image réelle.</figcaption>
-    </figure>
-  </section>
-
-  <section>
-    <p class="label">Trois choses qu'un filtre ne sait pas faire</p>
-    <h3>Ce que votre téléphone calcule vraiment.</h3>
-    <p>
-      Chaque photographie les traverse dans l'ordre, le même ordre qu'un négatif, sur le processeur graphique de votre téléphone.
+      La plupart des apps de pellicule sont des filtres : une couleur entre, une autre sort. La pellicule est différente. La lumière se diffuse dans l'émulsion, chaque couche de colorant retient les couches voisines, et le colorant se forme en grains. FRMT calcule chacune de ces étapes pour chaque photo.
     </p>
     <div class="points">
       <div class="point">
         <span class="label">01 · Halo</span>
-        <b>La lumière entre et ressort à côté d'elle-même.</b>
         <span>
-          Une partie de la lumière traverse franchement l'émulsion, se réfléchit sur le support en dessous et expose la pellicule une seconde fois à côté de son point d'entrée. Les choses claires ne s'arrêtent pas à leurs bords. Elles débordent sur ce qui les entoure.
+          La lumière traverse la pellicule, rebondit sur le support et expose la pellicule une seconde fois, un peu à côté. Son intensité dépend de la pellicule : sur Realgar 500, les lampes portent un halo rouge.
         </span>
-        <em>On le remarque sur : le néon, les lampadaires, les fenêtres, le soleil à travers les feuilles.</em>
       </div>
       <div class="point">
-        <span class="label">02 · Effets inter-image</span>
-        <b>Les couches de couleur se disputent.</b>
+        <span class="label">02 · Couleur</span>
         <span>
-          Pendant que le colorant se développe dans une couche, il libère un composé qui migre latéralement et retient ses voisines. C'est l'essentiel de ce qui donne sa signature colorée à une pellicule, et la raison pour laquelle un rouge reste rouge quand il jouxte un vert, au lieu que les deux glissent vers le brun.
+          Quand le colorant se forme dans une couche, il freine les couches voisines. C'est de là que vient l'essentiel de la couleur d'une pellicule.
         </span>
-        <em>On le remarque sur : le feuillage, la peau à côté d'une couleur, tout ce qui est saturé.</em>
       </div>
       <div class="point">
         <span class="label">03 · Grain</span>
-        <b>Pas une texture posée par-dessus.</b>
-        <span>
-          Ici, le grain est la variation réelle de la quantité de colorant formée, point par point, il suit donc les tonalités au lieu de se poser dessus. Le plus fort dans les tons moyens, presque absent dans les ombres profondes, et il bouge quand votre exposition bouge.
-        </span>
-        <em>On le remarque sur : les ciels, la peau, les murs lisses, partout où une fausse couche de grain a l'air collée.</em>
+        <span>Le grain est le colorant lui-même, il suit donc les tons de l'image.</span>
+      </div>
+      <div class="point">
+        <span class="label">04 · Cellule</span>
+        <span>Chaque photo est mesurée pour la pellicule avant d'être développée.</span>
       </div>
     </div>
+    <figure>
+      <div class="compare square" style="--split:50%">
+        <img src="/frmt/assets/hal-13-off.jpg" width="640" height="640" loading="lazy" decoding="async" alt="Des lampadaires et une enseigne au néon de nuit sur Realgar 500, halo désactivé.">
+        <img class="top" src="/frmt/assets/hal-13-on.jpg" width="640" height="640" loading="lazy" decoding="async" alt="Le même détail avec le halo : les lampes et l'enseigne portent un halo rouge.">
+        <span class="seam" aria-hidden="true"></span>
+        <span class="tag label l">Sans halo</span>
+        <span class="tag label r">Realgar 500</span>
+      </div>
+      <figcaption>Un détail de la même photo. À gauche, le halo est désactivé. Faites glisser la ligne.</figcaption>
+    </figure>
   </section>
 
-  <section>
-    <p class="label">Le halo, seul</p>
-    <h3>C'est réel, et c'est dans chaque image.</h3>
-    <p>
-      La lumière de retour d'une seule photographie, extraite et amplifiée pour que vous la voyiez. Rien n'a été peint ici. C'est ce que le modèle a produit à partir du négatif.
-    </p>
-    <img class="field" src="/frmt/assets/halation.jpg" width="900" alt="Un champ en fausses couleurs montrant seulement la lumière de retour dans une photographie : des contours chauds qui tracent chaque arête éclairée d'un château la nuit.">
-  </section>
-
-  <section>
-    <p class="label">Quatre pellicules</p>
-    <h3>Mesurées, pas stylisées.</h3>
-    <p>
-      Les nombres derrière chacune viennent de la fiche technique publiée par son propre fabricant : les courbes de réponse, la sensibilité spectrale, les chiffres de grain. Personne ne s'est assis pour régler un préréglage à l'oeil jusqu'à ce que ça paraisse à peu près juste.
-    </p>
-    <p>
-      Vous en chargez une à la fois, comme on charge une pellicule. Il n'y a pas de sélecteur de rendu sur l'écran de prise de vue ni de curseurs, et aucune des quatre n'est une variante d'une autre.
-    </p>
-    <div class="stocks">
-      <div class="stock"><b>Cinnabar 50</b><span>Punchy et saturée. Paysage, feuillage, couchers de soleil.</span></div>
-      <div class="stock"><b>Galena 100</b><span>Neutre et régulière. Voyage, rue, lumière mixte.</span></div>
-      <div class="stock"><b>Baryta 100</b><span>Douce et à grain fin. Les gens, le portrait, les jours couverts.</span></div>
-      <div class="stock"><b>Flint 64</b><span>Granuleuse et chaude avec des ombres froides. Rue, lumière dure, néon.</span></div>
-    </div>
-  </section>
-
-  <section>
+  <section id="how">
     <p class="label">Comment ça marche</p>
-    <h3>Un appareil photo, pas un tableau de bord.</h3>
+    <h3>Du déclencheur à la photo terminée.</h3>
     <ol class="steps">
       <li>
         <b>Appuyez sur le déclencheur.</b>
-        <span>Un négatif RAW est écrit immédiatement. Le déclencheur n'attend jamais le traitement, l'app reste donc aussi rapide que l'appareil photo d'origine.</span>
-      </li>
-      <li>
-        <b>Elle passe sur la pellicule.</b>
-        <span>Les images font la queue exactement comme des poses sur une pellicule. Continuez à photographier. Vous pouvez aussi faire attendre le développement jusqu'au branchement.</span>
+        <span>La photo est enregistrée comme négatif RAW. Une épreuve sur votre pellicule apparaît environ une seconde plus tard.</span>
       </li>
       <li>
         <b>Elle se développe.</b>
-        <span>Environ une minute par image, sur votre téléphone, avec le modèle complet du négatif au tirage. Vous regardez un chronomètre, pas une barre de progression qui fait semblant.</span>
+        <span>Le développement complet prend environ une minute par photo, tant que l'app est ouverte. Si vous quittez l'app, il reprend à votre retour là où il s'était arrêté. Vous pouvez faire attendre le développement jusqu'à ce que le téléphone soit en charge.</span>
       </li>
       <li>
         <b>Vous la récupérez.</b>
-        <span>Les photos terminées sont enregistrées dans votre photothèque et restent dans l'application, vous pouvez donc les parcourir sans en sortir. Vous avez photographié avec un autre appareil ? Importez le RAW et développez-le aussi.</span>
+        <span>Les photos terminées restent dans l'app et peuvent être enregistrées dans votre photothèque.</span>
+      </li>
+      <li>
+        <b>Ou importez.</b>
+        <span>Vous pouvez aussi importer des fichiers RAW d'un autre appareil et les développer.</span>
       </li>
     </ol>
     <div class="shots">
-      <img src="/frmt/assets/shot-1.jpg" width="560" alt="Une photographie développée d'un oiseau sur un rocher au-dessus d'une eau turquoise.">
-      <img src="/frmt/assets/shot-2.jpg" width="560" alt="Une comparaison filtre et pellicule de feuilles à contre-jour, agrandie.">
-      <img src="/frmt/assets/shot-3.jpg" width="560" alt="Une scène développée avec les quatre pellicules.">
-      <img src="/frmt/assets/shot-4.jpg" width="560" alt="L'écran de prise de vue : viseur, molettes d'exposition et de zoom, déclencheur.">
-      <img src="/frmt/assets/shot-5.jpg" width="560" alt="La pellicule : des images en attente de développement au-dessus d'une grille de photos terminées.">
+      <img src="/frmt/assets/l10n/fr/shot-13-1.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="La pellicule, développée sur votre iPhone.">
+      <img src="/frmt/assets/l10n/fr/shot-13-2.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="La photo du téléphone. La même image en argentique.">
+      <img src="/frmt/assets/l10n/fr/shot-13-3.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="Sept pellicules. Une photo sur chacune.">
+      <img src="/frmt/assets/l10n/fr/shot-13-4.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="Noir et blanc, avec un grain qui se voit.">
+      <img src="/frmt/assets/l10n/fr/shot-13-5.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="L'appareil.">
+      <img src="/frmt/assets/l10n/fr/shot-13-6.jpg" width="560" height="1217" loading="lazy" decoding="async" alt="Vos photos restent sur votre téléphone.">
     </div>
   </section>
 
-  <section>
-    <p class="label">Honnêtement</p>
-    <h3>C'est lent, et c'est le marché.</h3>
+  <section id="expect">
+    <p class="label">À quoi s'attendre</p>
+    <h3>Un viseur comme celui d'un appareil argentique.</h3>
     <p>
-      Une minute du processeur graphique de votre téléphone par photographie, c'est une quantité de calcul absurde pour une seule image, et c'est la raison pour laquelle personne d'autre ne le fait. Un filtre, c'est une consultation par pixel, et c'est fini avant que vous ne leviez le pouce. Nous pensons que cette minute achète quelque chose qu'une consultation n'achètera jamais.
+      Le viseur montre la scène, pas la pellicule, comme celui d'un appareil argentique. L'épreuve montre la pellicule une seconde après la prise de vue. La molette d'exposition éclaircit ou assombrit une photo.
     </p>
     <p>
-      Le viseur vous montre la scène, pas la pellicule. Étalonner un aperçu en direct revient à deviner la réponse avant que le travail soit fait, et un aperçu qui devine mal est pire qu'un aperçu honnête. Servez-vous de la molette d'exposition pour placer vos hautes lumières.
-    </p>
-    <p>
-      C'est un film inversible. Il n'y a pas beaucoup de marge au-dessus des hautes lumières. C'est fidèle et non accidentel, et c'est la part qui changera votre façon de photographier.
+      FRMT est le plus exact à partir d'un négatif ProRAW. Sur un iPhone sans ProRAW, il fonctionne quand même : il développe les photos du téléphone à travers la même pellicule et les signale sur la pellicule.
     </p>
   </section>
 
-  <section class="close">
-    <p class="label">Un prix, une fois</p>
-    <h3>14,99 $. C'est tout le modèle économique.</h3>
+  <section class="close" id="price">
+    <p class="label">Prix</p>
+    <h3>14,99 $ une fois</h3>
     <p>
-      Sans abonnement, sans compte, sans cloud, sans publicité, sans filigrane, sans achat intégré, sans supplément pour débloquer les bonnes pellicules. Vos photographies ne quittent jamais votre téléphone, parce que l'app ne contient aucun code réseau.
+      Un seul paiement. Pas de compte, pas de cloud, pas de publicité, pas de filigrane, pas d'achats intégrés. Vos photos ne quittent jamais votre téléphone.
     </p>
     <p style="margin-bottom:1.8rem">
-      Le plus fidèle sur un iPhone capable de photographier en Apple ProRAW. Fonctionne sur tout iPhone sous iOS 17.2 ou plus récent.
+      Fonctionne sur tout iPhone sous iOS 17.2 ou version ultérieure. Le plus exact sur un iPhone capable de photographier en ProRAW.
     </p>
     <a class="buy" href="https://apps.apple.com/app/id6800928630" data-appstore>Télécharger dans l'App Store <span class="price">14,99 $ une fois</span></a>
   </section>
 
-  <section>
+  <section id="questions">
     <p class="label">Questions</p>
-    <h3>Ce que les gens demandent en premier.</h3>
+    <h3>Questions sur FRMT.</h3>
 
     <div class="faq">
+      <h4>Qu'est-ce que FRMT ?</h4>
+      <p>
+        FRMT est un appareil argentique pour iPhone. Il développe chaque photo à travers le modèle d'une vraie pellicule, sur votre téléphone.
+      </p>
+
       <h4>En quoi FRMT diffère-t-il d'un filtre argentique ou d'une LUT ?</h4>
       <p>
-        Un filtre est une table de conversion. Quelqu'un a décidé à l'avance ce que devient chaque couleur, et la même entrée donne toujours la même sortie. FRMT simule le procédé à la place, si bien que ce qui arrive à un pixel dépend de ce qui l'entoure : la lumière s'étend latéralement vers les zones voisines, les couches de colorant se retiennent, et le grain se forme selon la quantité de lumière réellement tombée.
+        La plupart des apps de pellicule sont des filtres : une couleur entre, une autre sort. La pellicule est différente. La lumière se diffuse dans l'émulsion, chaque couche de colorant retient les couches voisines, et le colorant se forme en grains. FRMT calcule chacune de ces étapes pour chaque photo.
       </p>
 
       <h4>Quelles pellicules sont incluses ?</h4>
       <p>
-        Quatre, chacune construite à partir des courbes caractéristiques et des données de sensibilité spectrale publiées par son fabricant, et non estimée à l'oeil depuis les scans de quelqu'un.
+        Sept. Quatre pellicules diapo : Cinnabar 50, Galena 100, Baryta 100 et Flint 64. Un négatif couleur, Orpiment 400. Un négatif de cinéma, Realgar 500. Un négatif noir et blanc, Stibnite 400.
+      </p>
+
+      <h4>Y a-t-il une pellicule noir et blanc ?</h4>
+      <p>
+        Oui. Stibnite 400 est un négatif noir et blanc tiré sur papier, avec un grain qui se voit.
+      </p>
+
+      <h4>Qu'est-ce que le halo (halation) ?</h4>
+      <p>
+        La lumière traverse la pellicule, rebondit sur le support et expose la pellicule une seconde fois, un peu à côté. Son intensité dépend de la pellicule : sur Realgar 500, les lampes portent un halo rouge.
       </p>
 
       <h4>Est-ce un abonnement ?</h4>
@@ -589,9 +623,19 @@ justify-content:center}
         Non. Chaque image est développée sur le GPU de l'iPhone lui-même. L'app ne contient aucun code réseau, il n'y a donc rien à envoyer et aucun serveur qui en garde une copie.
       </p>
 
-      <h4>Pourquoi le développement est-il si long ?</h4>
+      <h4>Combien de temps prend le développement ?</h4>
       <p>
-        Parce qu'il calcule la chimie au lieu de consulter une réponse. Le transport de la lumière dans l'émulsion, l'interaction entre les couches de colorant et la formation du grain sont calculés pour chaque image, et cela coûte du temps réel sur un téléphone.
+        Le développement complet prend environ une minute par photo, tant que l'app est ouverte. Si vous quittez l'app, il reprend à votre retour là où il s'était arrêté.
+      </p>
+
+      <h4>Le viseur montre-t-il la pellicule ?</h4>
+      <p>
+        Non. Le viseur montre la scène, pas la pellicule, comme celui d'un appareil argentique. L'épreuve montre la pellicule une seconde après la prise de vue. La molette d'exposition éclaircit ou assombrit une photo.
+      </p>
+
+      <h4>Puis-je développer les photos d'un autre appareil ?</h4>
+      <p>
+        Oui. Importez un fichier RAW et FRMT le développe sur la pellicule chargée.
       </p>
 
       <h4>Sur quels iPhone fonctionne-t-il ?</h4>
@@ -607,6 +651,7 @@ justify-content:center}
       <a href="https://apps.apple.com/app/id6800928630">App Store</a>
       <a href="/modul8/">MODUL8</a>
       <a href="/cyano/">CYANO</a>
+      <a href="/grnge/">GRNGE</a>
       <a href="/frmt/privacy/">Confidentialité</a>
       <a href="mailto:hello@redarrowmarketing.com">Assistance</a>
       <a rel="me" href="https://x.com/cybermynd">X</a>

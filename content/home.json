@@ -1013,18 +1013,18 @@
     "pt-BR": "iPhone, pagamento único de $14.99",
     "zh-Hans": "iPhone，$14.99 买断"
   },
-  "A film simulation camera. Four film stocks built from published manufacturer data, developed from a RAW negative on the phone.": {
+  "A film simulation camera. Seven films built from published manufacturer data, developed from a RAW negative on the phone.": {
     "kind": "text:p",
-    "de": "Eine Filmsimulationskamera. Vier Filme, gebaut aus veröffentlichten Herstellerdaten, auf dem Handy aus einem RAW-Negativ entwickelt.",
-    "es": "Una cámara de simulación de película. Cuatro películas construidas a partir de datos publicados por los fabricantes, reveladas desde un negativo RAW en el teléfono.",
-    "es-MX": "Una cámara de simulación de película. Cuatro películas construidas a partir de datos publicados por los fabricantes, reveladas desde un negativo RAW en el celular.",
-    "fr": "Un appareil photo à simulation argentique. Quatre pellicules construites à partir des données publiées par les fabricants, développées depuis un négatif RAW sur le téléphone.",
-    "it": "Una fotocamera a simulazione di pellicola. Quattro pellicole costruite dai dati pubblicati dai produttori, sviluppate da un negativo RAW sul telefono.",
-    "ja": "フィルムシミュレーションカメラ。メーカー公開のデータから組み上げた 4 種のフィルムを、端末上で RAW ネガから現像します。",
-    "ko": "필름 시뮬레이션 카메라. 제조사가 공개한 데이터로 만든 네 가지 필름을, 휴대폰 안에서 RAW 네거티브로부터 현상합니다.",
-    "nl": "Een filmsimulatiecamera. Vier films, gebouwd op gepubliceerde gegevens van de fabrikanten, op de telefoon ontwikkeld vanuit een RAW-negatief.",
-    "pt-BR": "Uma câmera de simulação de filme. Quatro filmes construídos a partir de dados publicados pelos fabricantes, revelados de um negativo RAW no celular.",
-    "zh-Hans": "一款胶片模拟相机。四款胶片依据厂商公开的数据构建，在手机上从 RAW 底片完成显影。"
+    "de": "Eine Filmsimulationskamera. Sieben Filme, gebaut aus veröffentlichten Herstellerdaten, auf dem Handy aus einem RAW-Negativ entwickelt.",
+    "es": "Una cámara de simulación de película. Siete películas construidas a partir de datos publicados por los fabricantes, reveladas desde un negativo RAW en el teléfono.",
+    "es-MX": "Una cámara de simulación de película. Siete películas construidas a partir de datos publicados por los fabricantes, reveladas desde un negativo RAW en el celular.",
+    "fr": "Un appareil photo à simulation argentique. Sept pellicules construites à partir des données publiées par les fabricants, développées depuis un négatif RAW sur le téléphone.",
+    "it": "Una fotocamera a simulazione di pellicola. Sette pellicole costruite dai dati pubblicati dai produttori, sviluppate da un negativo RAW sul telefono.",
+    "ja": "フィルムシミュレーションカメラ。メーカー公開のデータから組み上げた 7 種のフィルムを、端末上で RAW ネガから現像します。",
+    "ko": "필름 시뮬레이션 카메라. 제조사가 공개한 데이터로 만든 일곱 가지 필름을, 휴대폰 안에서 RAW 네거티브로부터 현상합니다.",
+    "nl": "Een filmsimulatiecamera. Zeven films, gebouwd op gepubliceerde gegevens van de fabrikanten, op de telefoon ontwikkeld vanuit een RAW-negatief.",
+    "pt-BR": "Uma câmera de simulação de filme. Sete filmes construídos a partir de dados publicados pelos fabricantes, revelados de um negativo RAW no celular.",
+    "zh-Hans": "一款胶片模拟相机。七款胶片依据厂商公开的数据构建，在手机上从 RAW 底片完成显影。"
   },
   "lf.wtf/frmt": {
     "kind": "text:a",
