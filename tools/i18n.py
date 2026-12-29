@@ -79,6 +79,7 @@ PAGES = {
     #: AI Research, the lab write-ups division (element 16 on the home page). Index plus one page per post.
     "research/index.html": "research/",
     "research/circuit-grafts/index.html": "research/circuit-grafts/",
+    "research/mortal-models/index.html": "research/mortal-models/",
 }
 
 ATTRS = {"content", "alt", "title", "aria-label", "placeholder"}
@@ -411,7 +412,7 @@ def build_page(source, locale, page_url, table):
 
     if locale != "en" and (page_url == "" or page_url.startswith("research/")):
         # Home -> research index -> post and back stay in the visitor's language. Longest URL first.
-        for path in ("research/circuit-grafts/", "research/"):
+        for path in ("research/mortal-models/", "research/circuit-grafts/", "research/"):
             out = out.replace(f'href="https://lf.wtf/{path}"', f'href="{_canonical(locale, path)}"')
         if page_url.startswith("research/"):
             out = out.replace('href="https://lf.wtf/"', f'href="{_canonical(locale, "")}"')

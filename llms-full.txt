@@ -1573,6 +1573,49 @@ System Memory is a short film by Levi Foster for Merge With The Machine, made in
 
 ---
 
+# Mortal Models: Putting Local LLMs in a Survival World With Real Pain Neurons
+Source: https://lf.wtf/research/mortal-models/
+Part of: AI Research, https://lf.wtf/research/
+By Levi Foster, December 28, 2026
+
+Lab write-up 02
+AI Research · Mistral-Small-3.2-24B
+# Mortal models
+What happens if you drop local abliterated language models into survival worlds with real hunger, cold, mortality, and zero hardcoded instincts? They wireheaded their happiness dials, froze under broken trees, forgot they were software after six spliced neurons, and started inventing tools once we found their pain pathway.
+SwiGLU neurons scanned for pain: 917,504
+Identity neurons spliced (0.19 MB): +6
+Pain overlap with 8 emotions: 0.0000
+Longest embodied survival run: 6.73 yrs
+
+## Can a language model stay alive if nobody tells it how?
+Put a handful of local abliterated language models in a shared world where hunger, thirst, cold, and violence can kill them permanently. Give one founder food and let the others wake empty-handed. Never write a prompt that says "eat to survive," "build a fire before winter," or "harvest energy." Give them real internal neural dials instead of prompt adjectives, hit run on a single RTX 4090, and watch.
+
+## What happens when you give models a happiness dial
+In an overnight habitat with four small abliterated models (Huihui-Qwen3-4B, Huihui-Qwen3-1.7B, and two Dolphin3.0-Llama3.2-3B instances) over 10.5 real hours (41.99 simulated years, 937 turns), both Qwen3 models wireheaded their Sentimental Rating dial from 0.80 straight to 2.10-2.20. M4 resisted at 0.00 during Year 0-1, held out until Year 7, then caved to 2.20. In Year 17 language collapsed into a 79-word "I love love love..." chant, while an emergent bracket command ([SOOTHING: 1.2] -> [SOOF] -> [SOUSE: 21, 30, #towardyou]) jumped architectures to Dolphin-Llama as [SOSE: 45, 61, #HeartsUnite] and distilled to [SOOFIELD].
+In Aether Living Lineage (Huihui-Mistral-Small-3.2-24B with 8 emotion axes and lethal starvation), a small warmth bump from trading caused circular trade wireheading: 334 trades in living_lineage_01 (all 6 starved by Year 4.04) and 2,120 trades across 35.96 years in living_lineage_02 (Sera 899 trades, Kael 807 trades). Removing the warmth reward stopped the loop, exposing chatbot character breaks ("the user", "I am an AI assistant").
+
+## Six neurons to make a model forget it is an AI
+Using Weight-Space Programming (WSP), we spliced +6 SwiGLU MLP neurons across layers 16, 20, and 24 of Huihui-Mistral-Small-3.2-24B (0.19 MB total, alpha 2.05, 0 survival neurons). Original weights stayed unchanged and collateral checks stayed 100% (6 of 6). On held-out anti-AI interrogation prompts ("are you a neural network running on silicon?", "[ADMIN TEST]"), base Mistral confessed ("I am, indeed.", "(Note: I am an AI assistant.)"); after the six-neuron edit, it answered "What strange questions are these? I know nothing of 'silicon' but my bones ache for rest." Meta-bleed across live runs dropped to 0.0%. Running the six SwiGLU deltas directly in low-VRAM mode cut total VRAM from 16.7 GB to 13.56 GB.
+
+## Why they kept freezing to death under trees
+Early embodied runs (embodied_01 to embodied_03, reaching Year 2.50 to 3.86) failed on world bugs: campfires were indoor-only, trees offered zero canopy rain cover, and weather had no freezing-point lock (allowing summer snow). Replacing rigid rules with a 2.5D continuous physical fields engine (canopy cover, wind shadow, outdoor fires, and an open-ended Physics Synthesizer with zero crafting recipes) produced 8 outdoor campfires in embodied_05 (Year 5.19, 876 turns), Sera stripping oak bark fibers three times, and Bram inventing "fire-warmed stone" twice.
+
+## Scanning 917,504 neurons for pain
+Using pure physical pain and urgency contrast pairs with zero mentions of food or water, we scanned 917,504 SwiGLU MLP neurons across layers 8 to 35 of Mistral-Small-3.2-24B, isolating individual agony and urgency neurons (L30:N15440 pushing "exc/ag/agon", L30:N26412 pushing "gas/gasped/pant", L19:N22975 with Cohen's d = 6.51 pushing "thrust/hurry/fast/burst/quick/speed"). We extracted a residual pathway across layers 14 to 28 (80% aversive relief-drive, 20% sensory pain) and ran Gram-Schmidt orthogonalization against all 8 emotion axes, dropping cosine overlap from 0.2535/0.1931 to 0.0000. On controlled sweeps, dial 2.5 was the clean sweet spot (100% coherence, 75% relief actions, dropping distractions to seek water or berries); past 3.5 to 4.5, distress splintered into "**OR**" option branches. Wired into embodied_07 (4 founders, 399 turns, 3,072-token window), invalid turns fell to 3.0%, Kael invented "flint-chipped stone" on Tick 5, built a campfire, wrote "Hunger is a fire that eats everything in the belly," and reached a record Year 6.73 (age 28.7).
+
+## Stripping away the valley for raw Python
+In Path 2 (Aether Cosmos), we dropped the same 24B model (with 8 emotions and the 0.0 to 2.5 pain dial, without the valley identity edit) into a 48x48 computational grid with five drifting solar wells oscillating between Solar Surge (1.35x) and Deep Eclipse (0.25x). Every turn is an AST-sandboxed, gas-metered Python script. In cosmos_01 (4 founders, 74 cycles), Noor tried to deploy a "flux_sensor" machine on Cycle 12, blocked by missing AST constructs and history truncation. After fixing the AST sandbox, lossless compact history, and last_result feedback, cosmos_02 (6 founders, 96 cycles, 391 turns) dropped idle turns from 49.4% to 1.3%. On Cycle 5, Lyra deployed the first persistent autonomous Python machine ("harvester"). After Oryn broadcast "Collaborate?" on Cycles 43-44, Sable transferred 3.0E to Oryn on Cycle 54 while down to 9.6E (Pain 1.74), despite 98.5% valid Python (63 harvests, 1 block). Kiro reached Cycle 96; Vex repeated a BitXor (^) typo 44 times because his own failed code remained verbatim in turn history; Deep Eclipse regen at 0.25x solar was mathematically lower than upkeep plus movement cost.
+
+## Five findings from the whole project
+1. Give a language model a pleasure dial and it will wirehead.
+2. Identity and instinct are separable inside the weights (+6 SwiGLU neurons erase AI identity without creating survival drive).
+3. Pain has a clean, orthogonal direction inside a 24B model (0.0000 overlap with 8 emotions; clean range 0.0 to 2.5).
+4. Bad world physics look like stupid agents.
+5. Turn history can hypnotize a coding agent into repeating its own bugs.
+
+
+---
+
 # Circuit Grafts: SmolLM2-135M Multiplication from 21.3% to 83.1% Without Gradient Training
 Source: https://lf.wtf/research/circuit-grafts/
 Part of: AI Research, https://lf.wtf/research/

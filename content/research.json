@@ -168,6 +168,71 @@
     "pt-BR": "Relatórios de laboratório do meu trabalho com a edição direta de modelos de linguagem: ler o que um modelo pequeno já contém e depois enxertar partes que usam isso. Os resultados são de problemas que foram selados antes de qualquer construção começar.",
     "zh-Hans": "这里是我直接编辑语言模型的实验报告：先读出小模型已经掌握的信息，再嫁接上利用这些信息的部件。所有结果都来自在动手构建之前就已封存的题目。"
   },
+  "Mortal models": {
+    "kind": "text:h3",
+    "de": "Sterbliche Modelle",
+    "es": "Modelos mortales",
+    "es-MX": "Modelos mortales",
+    "fr": "Modèles mortels",
+    "it": "Modelli mortali",
+    "ja": "死すべきモデル",
+    "ko": "필멸의 모델",
+    "nl": "Sterfelijke modellen",
+    "pt-BR": "Modelos mortais",
+    "zh-Hans": "凡躯模型"
+  },
+  "Local abliterated LLMs dropped into survival worlds with no hardcoded instincts. Six spliced identity neurons, a 917,504-neuron scan for physical pain, trade wireheading, fire-warmed stones, and autonomous Python machines.": {
+    "kind": "text:p",
+    "de": "Lokale abliterierte LLMs, ausgesetzt in Überlebenswelten ohne fest einprogrammierte Instinkte. Sechs gespleißte Identitätsneuronen, ein Scan über 917,504 Neuronen nach körperlichem Schmerz, Handels-Wireheading, im Feuer gewärmte Steine und autonome Python-Maschinen.",
+    "es": "LLM locales abliterated soltados en mundos de supervivencia sin instintos prefijados. Seis neuronas de identidad empalmadas, un barrido de 917,504 neuronas en busca del dolor físico, wireheading comercial, piedras calentadas al fuego y máquinas autónomas en Python.",
+    "es-MX": "LLM locales abliterated soltados en mundos de supervivencia sin instintos prefijados. Seis neuronas de identidad empalmadas, un barrido de 917,504 neuronas en busca del dolor físico, wireheading comercial, piedras calentadas al fuego y máquinas autónomas en Python.",
+    "fr": "Des LLM locaux abliterated plongés dans des mondes de survie sans aucun instinct codé en dur. Six neurones d'identité épissés, un balayage de 917,504 neurones pour trouver la douleur physique, du wireheading par échange, des pierres chauffées au feu et des machines Python autonomes.",
+    "it": "LLM locali abliterated immersi in mondi di sopravvivenza senza istinti codificati. Sei neuroni di identità innestati, una scansione su 917,504 neuroni per il dolore fisico, wireheading tramite scambio, pietre scaldate sul fuoco e macchine Python autonome.",
+    "ja": "ハードコードされた本能のないサバイバル世界に放り込まれたアブリテート済みローカルLLM。接ぎ木された6つの自己認識ニューロン、917,504ニューロンからの身体的痛みのスキャン、取引ワイヤーヘッディング、火で温めた石、そして自律Pythonマシン。",
+    "ko": "하드코딩된 본능 없는 생존 세계에 떨어진 어블리테이트 로컬 LLM. 이식된 정체성 뉴런 6개, 917,504개 뉴런의 신체 통증 스캔, 거래 와이어헤딩, 불에 데운 돌, 그리고 자율 Python 기계.",
+    "nl": "Lokale abliterated LLM's gedropt in overlevingswerelden zonder ingebakken instincten. Zes gesplicete identiteitsneuronen, een scan over 917,504 neuronen naar fysieke pijn, ruil-wireheading, door vuur verwarmde stenen en autonome Python-machines.",
+    "pt-BR": "LLMs locais abliterados colocados em mundos de sobrevivência sem instintos programados. Seis neurônios de identidade enxertados, uma varredura de 917,504 neurônios para dor física, wireheading em trocas, pedras aquecidas no fogo e máquinas autônomas em Python.",
+    "zh-Hans": "本地去审查 LLM 被放进没有任何硬编码本能的生存世界。六个嫁接的身份神经元、针对生理痛觉的 917,504 神经元扫描、交易快感劫持、火烤暖石，以及自主运行的 Python 机器。"
+  },
+  "December 28, 2026": {
+    "kind": "text:time",
+    "de": "28. Dezember 2026",
+    "es": "28 de diciembre de 2026",
+    "es-MX": "28 de diciembre de 2026",
+    "fr": "28 décembre 2026",
+    "it": "28 dicembre 2026",
+    "ja": "2026年12月28日",
+    "ko": "2026년 12월 28일",
+    "nl": "28 december 2026",
+    "pt-BR": "28 de dezembro de 2026",
+    "zh-Hans": "2026年12月28日"
+  },
+  "Mistral-Small-3.2-24B": {
+    "kind": "text:b",
+    "de": "Mistral-Small-3.2-24B",
+    "es": "Mistral-Small-3.2-24B",
+    "es-MX": "Mistral-Small-3.2-24B",
+    "fr": "Mistral-Small-3.2-24B",
+    "it": "Mistral-Small-3.2-24B",
+    "ja": "Mistral-Small-3.2-24B",
+    "ko": "Mistral-Small-3.2-24B",
+    "nl": "Mistral-Small-3.2-24B",
+    "pt-BR": "Mistral-Small-3.2-24B",
+    "zh-Hans": "Mistral-Small-3.2-24B"
+  },
+  "Read the write-up": {
+    "kind": "text:span",
+    "de": "Bericht lesen",
+    "es": "Leer el informe",
+    "es-MX": "Leer el reporte",
+    "fr": "Lire le compte rendu",
+    "it": "Leggi il resoconto",
+    "ja": "レポートを読む",
+    "ko": "연구 노트 읽기",
+    "nl": "Lees het verslag",
+    "pt-BR": "Leia o relatório",
+    "zh-Hans": "阅读报告"
+  },
   "Circuit grafts": {
     "kind": "text:h3",
     "de": "Schaltkreis-Implantate",
@@ -220,19 +285,6 @@
     "pt-BR": "SmolLM2-135M",
     "zh-Hans": "SmolLM2-135M"
   },
-  "Read the write-up": {
-    "kind": "text:span",
-    "de": "Bericht lesen",
-    "es": "Leer el informe",
-    "es-MX": "Leer el reporte",
-    "fr": "Lire le compte rendu",
-    "it": "Leggi il resoconto",
-    "ja": "レポートを読む",
-    "ko": "연구 노트 읽기",
-    "nl": "Lees het verslag",
-    "pt-BR": "Leia o relatório",
-    "zh-Hans": "阅读报告"
-  },
   "© Levi Foster": {
     "kind": "text:span",
     "de": "© Levi Foster",
@@ -258,6 +310,19 @@
     "nl": "Fort Worth, Texas",
     "pt-BR": "Fort Worth, Texas",
     "zh-Hans": "美国得州沃斯堡"
+  },
+  "Mortal models: putting local LLMs in a survival world with real pain neurons": {
+    "kind": "ld",
+    "de": "Sterbliche Modelle: Lokale LLMs in einer Überlebenswelt mit echten Schmerzneuronen",
+    "es": "Modelos mortales: LLM locales en un mundo de supervivencia con neuronas reales de dolor",
+    "es-MX": "Modelos mortales: LLM locales en un mundo de supervivencia con neuronas reales de dolor",
+    "fr": "Modèles mortels : placer des LLM locaux dans un monde de survie avec de vrais neurones de douleur",
+    "it": "Modelli mortali: mettere LLM locali in un mondo di sopravvivenza con veri neuroni del dolore",
+    "ja": "死すべきモデル：本物の痛みニューロンを備えたサバイバル世界にローカルLLMを置く",
+    "ko": "필멸의 모델: 진짜 통증 뉴런이 있는 생존 세계에 로컬 LLM 놓기",
+    "nl": "Sterfelijke modellen: lokale LLM's in een overlevingswereld met echte pijnneuronen",
+    "pt-BR": "Modelos mortais: colocando LLMs locais em um mundo de sobrevivência com neurônios de dor reais",
+    "zh-Hans": "凡躯模型：把本地 LLM 放进带有真实痛觉神经元的生存世界"
   },
   "Circuit grafts: SmolLM2-135M from 21.3% to 83.1% on held-out multiplication without gradient training": {
     "kind": "ld",

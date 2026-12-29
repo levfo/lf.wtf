@@ -10,11 +10,15 @@
   "Language": "Lingua",
   "AI Research": "Ricerca IA",
   "Lab write-ups from my work on editing language models directly: reading what a small model already holds, then grafting in parts that use it. Results are on problems that were sealed before any building started.": "Resoconti di laboratorio dal mio lavoro sulla modifica diretta dei modelli linguistici: leggere ciò che un piccolo modello contiene già, poi innestarvi parti che lo usano. I risultati sono su problemi sigillati prima di cominciare a costruire qualsiasi cosa.",
+  "Mortal models": "Modelli mortali",
+  "Local abliterated LLMs dropped into survival worlds with no hardcoded instincts. Six spliced identity neurons, a 917,504-neuron scan for physical pain, trade wireheading, fire-warmed stones, and autonomous Python machines.": "LLM locali abliterated immersi in mondi di sopravvivenza senza istinti codificati. Sei neuroni di identità innestati, una scansione su 917,504 neuroni per il dolore fisico, wireheading tramite scambio, pietre scaldate sul fuoco e macchine Python autonome.",
+  "December 28, 2026": "28 dicembre 2026",
   "Circuit grafts": "Innesti di circuiti",
   "Small rule circuits took SmolLM2-135M from 21.3% to 83.1% on held-out multiplication. Five math skills went up by 37 to 62 points, with no original weight changed and no gradient training.": "Piccoli circuiti di regole hanno portato SmolLM2-135M dal 21.3% all'83.1% nella moltiplicazione sui problemi riservati. Cinque abilità matematiche hanno guadagnato tra 37 e 62 punti, senza cambiare nessun peso originale e senza addestramento con gradiente.",
   "November 7, 2026": "7 novembre 2026",
   "Read the write-up": "Leggi il resoconto",
   "Fort Worth, Texas": "Fort Worth, Texas",
+  "Mortal models: putting local LLMs in a survival world with real pain neurons": "Modelli mortali: mettere LLM locali in un mondo di sopravvivenza con veri neuroni del dolore",
   "Circuit grafts: SmolLM2-135M from 21.3% to 83.1% on held-out multiplication without gradient training": "Innesti di circuiti: SmolLM2-135M dal 21.3% all'83.1% nella moltiplicazione su problemi riservati, senza addestramento con gradiente",
   "Lab write-ups on editing language models directly. First up: circuit grafts that took SmolLM2-135M from 21.3% to 83.1% on held-out multiplication, with no gradient training.": "Resoconti di laboratorio sulla modifica diretta dei modelli linguistici. Il primo: innesti di circuiti che hanno portato SmolLM2-135M dal 21.3% all'83.1% nella moltiplicazione su problemi riservati, senza addestramento con gradiente."
 }
