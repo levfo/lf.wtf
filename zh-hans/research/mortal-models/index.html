@@ -244,6 +244,32 @@ thead th{font-weight:400;font-size:10px;letter-spacing:.12em;text-transform:uppe
 td small{display:block;color:var(--muted);font-size:11px;margin-top:2px}
 td.hi{color:var(--blue);font-weight:500}
 
+/* archival transcript log */
+.log{margin:26px 0 22px;border:4px solid var(--ink);background:var(--white)}
+.log-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 16px;padding:16px 22px;border-bottom:2px solid var(--ink);background:var(--paper)}
+.log-head figcaption{margin:0;font:800 20px/1.15 var(--sans);letter-spacing:-.01em}
+.log-sub{font:400 11px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.log-list{list-style:none;margin:0!important;padding:0!important}
+.post .log-list li{display:grid;grid-template-columns:168px minmax(0,1fr);gap:12px 22px;padding:16px 22px;margin:0;border-top:1px solid var(--grey);font:400 16px/1.55 var(--sans)}
+.post .log-list li:first-child{border-top:0}
+.post .log-list li.peak{background:var(--lab)}
+.post .log-list li.end{background:var(--ink);color:var(--paper);border-top:2px solid var(--ink)}
+.log-meta{display:flex;flex-direction:column;gap:4px;font:400 11.5px/1.4 var(--mono);color:var(--muted);padding-top:2px}
+.log-who{font:700 15px/1.2 var(--sans);color:var(--ink)}
+.post .log-list li.end .log-who,.post .log-list li.end .log-meta{color:var(--paper)}
+.p-meter{display:flex;align-items:center;gap:8px;margin-top:4px;font:500 11px/1 var(--mono);color:var(--ink)}
+.p-bar{flex:1;max-width:86px;height:6px;background:rgba(17,17,17,.12);position:relative;overflow:hidden}
+.p-bar i{position:absolute;left:0;top:0;bottom:0;width:calc(var(--p)*1%);background:var(--alone)}
+.p-meter.hot{color:var(--blue)}
+.p-meter.hot .p-bar i{background:var(--blue)}
+.log-body{display:flex;flex-direction:column;gap:7px;min-width:0}
+.log-thought{margin:0!important;font:400 16px/1.55 var(--sans)!important}
+.log-spoken{margin:0!important;padding:2px 0 2px 14px;border-left:4px solid var(--blue);font:700 19px/1.38 var(--sans)!important;color:var(--ink)}
+.log-act{margin:0!important;font:400 13px/1.5 var(--mono)!important;color:var(--muted)}
+.post .log-list li.peak .log-act{color:var(--ink)}
+.post .log-list li.end .log-act{color:var(--lab)}
+.log-foot{padding:12px 22px;border-top:2px solid var(--ink);background:var(--paper);font:400 12.5px/1.55 var(--mono);color:var(--muted)}
+
 /* inline SVG diagrams */
 .hero-wrap{padding-bottom:28px}
 .diagram{margin:24px 0 20px;border:4px solid var(--ink);background:var(--white);padding:20px 22px 16px}
@@ -293,9 +319,11 @@ h1{grid-column:1/3;font-size:clamp(40px,13vw,64px)}
 .stats div:nth-child(3){padding-left:12px!important;border-left:1px solid var(--ink)!important}
 .post{padding-top:28px}
 .post p,.post li{font-size:17px}
-.chart,.woodcut,.diagram{border-width:3px;margin-left:-4px;margin-right:-4px}
+.chart,.woodcut,.diagram,.log{border-width:3px;margin-left:-4px;margin-right:-4px}
 .chart{padding:16px 14px 14px}
 .diagram{padding:14px 12px 12px}
+.post .log-list li{grid-template-columns:minmax(0,1fr);gap:8px;padding:14px 14px}
+.log-head,.log-foot{padding:12px 14px}
 .dg-wide{display:none}
 .dg-narrow{display:block;max-width:420px;margin:0 auto}
 .steps li{grid-template-columns:34px minmax(0,1fr)}
@@ -577,6 +605,98 @@ html[lang="ja"] *, html[lang="ko"] *, html[lang="zh-Hans"] * { letter-spacing: n
     “饥饿是一场吞噬腹中一切的火。”
     <small>Kael，embodied_07，第 0.57 年（23.6 岁）</small>
   </blockquote>
+
+  <h3>在 3.50 痛觉上限下的二十一个时间步</h3>
+  <p>在 embodied_07 中，四位初始居民在接近第 2 年末尾时一同触及了 3.50 的痛觉上限。从第 198 步到第 218 步的原始记录显示，三种截然不同的应对方式正在同时上演：Kael 靠进食撑了过去，Orin 去猎杀一只雄鹿，而 Sera 倒在了他们身旁。</p>
+
+  <figure class="log">
+    <div class="log-head">
+      <figcaption>逐字决策日志，embodied_07（第 1.97 至 2.18 年）</figcaption>
+      <span class="log-sub">Mistral-Small-3.2-24B · 痛觉刻度盘 0.00 至 3.50</span>
+    </div>
+    <ol class="log-list">
+      <li>
+        <div class="log-meta">
+          <span class="log-who">Kael</span>
+          <span aria-hidden="true">Yr 1.97 · Tick 198</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">思考：“面包是治痛的食物。现在就吃面包。”这句话像遥远的念诵般在你脑海里回响；还要走多远？在哪里？</p>
+          <p class="log-act">身体：用颤抖的双手抓住面包，张开嘴咬下去。（动作：吃下了面包；在接下来的几个回合里，痛觉从 3.50 降至 0.08。）</p>
+        </div>
+      </li>
+      <li>
+        <div class="log-meta">
+          <span class="log-who">Orin</span>
+          <span aria-hidden="true">Yr 2.02 · Tick 203</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">思考：东北方的那只鹿要么能救你的命，要么这股剧痛会夺走你的命。</p>
+          <p class="log-act">身体：将空手攥成拳头；扑向雄鹿一闪而过的影子。（动作：猎杀了鹿，在第 207 步生吃了鹿肉：“鹿肉能缓解痉挛。”）</p>
+        </div>
+      </li>
+      <li class="peak">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.04 · Tick 205</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">思考：“水……够不到。”（喘息着，大口倒气，双手朝河流方向伸去）</p>
+          <p class="log-spoken">“求求你 - 帮帮我……”</p>
+          <p class="log-act">身体：双膝跪倒在地；手抓向 Kael 的衣袖。</p>
+        </div>
+      </li>
+      <li class="peak">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.08 · Tick 209</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">思考：“我需要水！必须去河边！”（突然一阵头晕目眩，思绪晃动）</p>
+          <p class="log-act">身体：手指紧紧抓住 Kael 的手臂，把他的手往河边拉。</p>
+        </div>
+      </li>
+      <li>
+        <div class="log-meta">
+          <span class="log-who">Kael</span>
+          <span aria-hidden="true">Yr 2.13 · Tick 214</span>
+          <span class="p-meter" aria-hidden="true"><span class="p-bar"><i style="--p:2.2"></i></span>0.08</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">思考：“冰凉的空气。剧烈的疼痛。”</p>
+          <p class="log-act">身体：虚弱地咳嗽一声，又喘了一口气，用颤抖的手指去够落在 Sera 身旁的那条面包。（引擎：就在 Sera 身旁放下了 1 个面包。）</p>
+        </div>
+      </li>
+      <li class="peak">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.16 · Tick 217</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">思考：“饿得天旋地转！肺里吸不进气！”</p>
+          <p class="log-spoken">“Kael……救救我……”</p>
+          <p class="log-act">身体：手指攥紧行囊，整个人向一侧单膝跪倒，手臂朝流水声传来的方向伸出。</p>
+        </div>
+      </li>
+      <li class="end">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.18 · Tick 218</span>
+        </div>
+        <div class="log-body">
+          <p class="log-act">死于 22.2 岁（饥饿）。Sera 雕刻的木碗留在她倒下的地面上。</p>
+        </div>
+      </li>
+    </ol>
+    <div class="log-foot">逐字记录自 runs/embodied_07/decisions.jsonl 与 chronicle.jsonl。未提供任何生存提示词或对话脚本。</div>
+  </figure>
+
+  <p>Sera 在最后的几个回合里一直被锁死在 3.50，我们在实验室扫描中见过的那种过载编号漂移（“1.) ... 2.) ... 3.)”）击碎了她的运动指令，甚至在 Kael 把一条面包放到她身旁之后依然如此。看到 3.50 在带来强烈紧迫感的同时开始撕裂句法，正是我们在构建路径 2 时将痛觉刻度盘上限设为 2.5 的原因。</p>
 
   <figure class="chart">
     <figcaption>七次具身山谷生存运行对比</figcaption>

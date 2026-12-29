@@ -12,6 +12,7 @@ KEEP = {
     'embodied_01', 'embodied_02', 'embodied_03', 'embodied_04',
     'embodied_05', 'embodied_06', 'embodied_07',
     'Kiro', 'Vex', 'Sable', 'Oryn', 'Noor', 'Lyra',
+    'Kael', 'Orin', 'Sera',
     'world.deploy("harvester", """\ndef step(node):\n    nearby = node.nearby_entities()\n    if not nearby:   # Share with others when present else store in memory.\n        node.write_mem(\'flux\', node.harvest())\n""", 10)',
 }
 T = {en: tuple(parts[loc][en] for loc in LOCALES) for en in EN if en not in KEEP}

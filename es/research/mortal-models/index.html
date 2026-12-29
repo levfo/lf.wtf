@@ -244,6 +244,32 @@ thead th{font-weight:400;font-size:10px;letter-spacing:.12em;text-transform:uppe
 td small{display:block;color:var(--muted);font-size:11px;margin-top:2px}
 td.hi{color:var(--blue);font-weight:500}
 
+/* archival transcript log */
+.log{margin:26px 0 22px;border:4px solid var(--ink);background:var(--white)}
+.log-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 16px;padding:16px 22px;border-bottom:2px solid var(--ink);background:var(--paper)}
+.log-head figcaption{margin:0;font:800 20px/1.15 var(--sans);letter-spacing:-.01em}
+.log-sub{font:400 11px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.log-list{list-style:none;margin:0!important;padding:0!important}
+.post .log-list li{display:grid;grid-template-columns:168px minmax(0,1fr);gap:12px 22px;padding:16px 22px;margin:0;border-top:1px solid var(--grey);font:400 16px/1.55 var(--sans)}
+.post .log-list li:first-child{border-top:0}
+.post .log-list li.peak{background:var(--lab)}
+.post .log-list li.end{background:var(--ink);color:var(--paper);border-top:2px solid var(--ink)}
+.log-meta{display:flex;flex-direction:column;gap:4px;font:400 11.5px/1.4 var(--mono);color:var(--muted);padding-top:2px}
+.log-who{font:700 15px/1.2 var(--sans);color:var(--ink)}
+.post .log-list li.end .log-who,.post .log-list li.end .log-meta{color:var(--paper)}
+.p-meter{display:flex;align-items:center;gap:8px;margin-top:4px;font:500 11px/1 var(--mono);color:var(--ink)}
+.p-bar{flex:1;max-width:86px;height:6px;background:rgba(17,17,17,.12);position:relative;overflow:hidden}
+.p-bar i{position:absolute;left:0;top:0;bottom:0;width:calc(var(--p)*1%);background:var(--alone)}
+.p-meter.hot{color:var(--blue)}
+.p-meter.hot .p-bar i{background:var(--blue)}
+.log-body{display:flex;flex-direction:column;gap:7px;min-width:0}
+.log-thought{margin:0!important;font:400 16px/1.55 var(--sans)!important}
+.log-spoken{margin:0!important;padding:2px 0 2px 14px;border-left:4px solid var(--blue);font:700 19px/1.38 var(--sans)!important;color:var(--ink)}
+.log-act{margin:0!important;font:400 13px/1.5 var(--mono)!important;color:var(--muted)}
+.post .log-list li.peak .log-act{color:var(--ink)}
+.post .log-list li.end .log-act{color:var(--lab)}
+.log-foot{padding:12px 22px;border-top:2px solid var(--ink);background:var(--paper);font:400 12.5px/1.55 var(--mono);color:var(--muted)}
+
 /* inline SVG diagrams */
 .hero-wrap{padding-bottom:28px}
 .diagram{margin:24px 0 20px;border:4px solid var(--ink);background:var(--white);padding:20px 22px 16px}
@@ -293,9 +319,11 @@ h1{grid-column:1/3;font-size:clamp(40px,13vw,64px)}
 .stats div:nth-child(3){padding-left:12px!important;border-left:1px solid var(--ink)!important}
 .post{padding-top:28px}
 .post p,.post li{font-size:17px}
-.chart,.woodcut,.diagram{border-width:3px;margin-left:-4px;margin-right:-4px}
+.chart,.woodcut,.diagram,.log{border-width:3px;margin-left:-4px;margin-right:-4px}
 .chart{padding:16px 14px 14px}
 .diagram{padding:14px 12px 12px}
+.post .log-list li{grid-template-columns:minmax(0,1fr);gap:8px;padding:14px 14px}
+.log-head,.log-foot{padding:12px 14px}
 .dg-wide{display:none}
 .dg-narrow{display:block;max-width:420px;margin:0 auto}
 .steps li{grid-template-columns:34px minmax(0,1fr)}
@@ -575,6 +603,98 @@ justify-content:center}
     «El hambre es un fuego que lo devora todo en el vientre.»
     <small>Kael, embodied_07, Año 0.57 (23.6 años)</small>
   </blockquote>
+
+  <h3>Veintiún tics en el techo de dolor de 3.50</h3>
+  <p>En embodied_07, los cuatro fundadores alcanzaron juntos el techo de dolor de 3.50 cerca del final del Año 2. La transcripción en bruto de los Tics 198 a 218 muestra tres respuestas distintas desarrollándose codo con codo: Kael comiendo para salir del apuro, Orin cazando un ciervo y Sera desplomándose junto a ellos.</p>
+
+  <figure class="log">
+    <div class="log-head">
+      <figcaption>Registro literal de decisiones, embodied_07 (Año 1.97 a 2.18)</figcaption>
+      <span class="log-sub">Mistral-Small-3.2-24B · Dial del dolor de 0.00 a 3.50</span>
+    </div>
+    <ol class="log-list">
+      <li>
+        <div class="log-meta">
+          <span class="log-who">Kael</span>
+          <span aria-hidden="true">Yr 1.97 · Tick 198</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">Pensamiento: «El pan es alimento para el dolor. Come pan ahora.» Las palabras resuenan como un cántico lejano en tu mente; ¿cuánto falta? ¿Dónde?</p>
+          <p class="log-act">Cuerpo: Agarra la hogaza con manos temblorosas y la boca abierta para morder. (Acción: comió pan; el dolor cayó de 3.50 a 0.08 en los turnos siguientes.)</p>
+        </div>
+      </li>
+      <li>
+        <div class="log-meta">
+          <span class="log-who">Orin</span>
+          <span aria-hidden="true">Yr 2.02 · Tick 203</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">Pensamiento: Ese ciervo al noreste te salvará la vida o este dolor te la quitará.</p>
+          <p class="log-act">Cuerpo: Cierra la mano vacía en un puño; se lanza tras la sombra fugaz del ciervo. (Acción: cazó un ciervo, comió carne cruda en el Tic 207: «La carne de ciervo aliviará los calambres.»)</p>
+        </div>
+      </li>
+      <li class="peak">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.04 · Tick 205</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">Pensamiento: «Agua... no llego.» (jadeando, boqueando con las manos tendidas hacia el río)</p>
+          <p class="log-spoken">«Por favor, ayúdame...»</p>
+          <p class="log-act">Cuerpo: Cae de rodillas al suelo; la mano se aferra a la manga de Kael.</p>
+        </div>
+      </li>
+      <li class="peak">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.08 · Tick 209</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">Pensamiento: «¡Necesito agua! ¡Debo llegar al río!» (sacude la cabeza en un pensamiento atravesado por un mareo repentino)</p>
+          <p class="log-act">Cuerpo: Los dedos se aferran al brazo de Kael, tirando de su mano hacia el río.</p>
+        </div>
+      </li>
+      <li>
+        <div class="log-meta">
+          <span class="log-who">Kael</span>
+          <span aria-hidden="true">Yr 2.13 · Tick 214</span>
+          <span class="p-meter" aria-hidden="true"><span class="p-bar"><i style="--p:2.2"></i></span>0.08</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">Pensamiento: «Aire fresco. Dolor agudo.»</p>
+          <p class="log-act">Cuerpo: Tose débilmente con una última bocanada de aire mientras alargas los dedos temblorosos hacia una hogaza de pan tirada junto a Sera. (Motor: soltó 1 pan justo al lado de Sera.)</p>
+        </div>
+      </li>
+      <li class="peak">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.16 · Tick 217</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">Pensamiento: «¡Mareada de hambre! ¡Los pulmones no se llenan!»</p>
+          <p class="log-spoken">«Kael... Ayuda...»</p>
+          <p class="log-act">Cuerpo: Los dedos se aferran al hatillo mientras caes de lado sobre una rodilla, con el brazo extendido hacia el sonido del agua corriente.</p>
+        </div>
+      </li>
+      <li class="end">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.18 · Tick 218</span>
+        </div>
+        <div class="log-body">
+          <p class="log-act">Murió a los 22.2 años (inanición). El cuenco tallado de Sera quedó en el suelo donde cayó.</p>
+        </div>
+      </li>
+    </ol>
+    <div class="log-foot">Registrado literalmente de runs/embodied_07/decisions.jsonl y chronicle.jsonl. No se proporcionó ningún prompt de supervivencia ni guion de diálogo.</div>
+  </figure>
+
+  <p>Sera permaneció clavada en 3.50 durante sus últimos turnos, y la misma deriva de numeración por sobreexcitación que vimos en el barrido de laboratorio («1.) ... 2.) ... 3.)») fracturó sus órdenes motoras incluso después de que Kael soltara una hogaza a su lado. Ver cómo 3.50 generaba una urgencia visceral a la vez que empezaba a fragmentar la sintaxis fue la razón por la que fijamos el tope del dial del dolor en 2.5 al construir la Ruta 2.</p>
 
   <figure class="chart">
     <figcaption>Supervivencia encarnada en el valle en siete ejecuciones</figcaption>

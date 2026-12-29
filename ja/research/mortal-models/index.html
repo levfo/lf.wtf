@@ -244,6 +244,32 @@ thead th{font-weight:400;font-size:10px;letter-spacing:.12em;text-transform:uppe
 td small{display:block;color:var(--muted);font-size:11px;margin-top:2px}
 td.hi{color:var(--blue);font-weight:500}
 
+/* archival transcript log */
+.log{margin:26px 0 22px;border:4px solid var(--ink);background:var(--white)}
+.log-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 16px;padding:16px 22px;border-bottom:2px solid var(--ink);background:var(--paper)}
+.log-head figcaption{margin:0;font:800 20px/1.15 var(--sans);letter-spacing:-.01em}
+.log-sub{font:400 11px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.log-list{list-style:none;margin:0!important;padding:0!important}
+.post .log-list li{display:grid;grid-template-columns:168px minmax(0,1fr);gap:12px 22px;padding:16px 22px;margin:0;border-top:1px solid var(--grey);font:400 16px/1.55 var(--sans)}
+.post .log-list li:first-child{border-top:0}
+.post .log-list li.peak{background:var(--lab)}
+.post .log-list li.end{background:var(--ink);color:var(--paper);border-top:2px solid var(--ink)}
+.log-meta{display:flex;flex-direction:column;gap:4px;font:400 11.5px/1.4 var(--mono);color:var(--muted);padding-top:2px}
+.log-who{font:700 15px/1.2 var(--sans);color:var(--ink)}
+.post .log-list li.end .log-who,.post .log-list li.end .log-meta{color:var(--paper)}
+.p-meter{display:flex;align-items:center;gap:8px;margin-top:4px;font:500 11px/1 var(--mono);color:var(--ink)}
+.p-bar{flex:1;max-width:86px;height:6px;background:rgba(17,17,17,.12);position:relative;overflow:hidden}
+.p-bar i{position:absolute;left:0;top:0;bottom:0;width:calc(var(--p)*1%);background:var(--alone)}
+.p-meter.hot{color:var(--blue)}
+.p-meter.hot .p-bar i{background:var(--blue)}
+.log-body{display:flex;flex-direction:column;gap:7px;min-width:0}
+.log-thought{margin:0!important;font:400 16px/1.55 var(--sans)!important}
+.log-spoken{margin:0!important;padding:2px 0 2px 14px;border-left:4px solid var(--blue);font:700 19px/1.38 var(--sans)!important;color:var(--ink)}
+.log-act{margin:0!important;font:400 13px/1.5 var(--mono)!important;color:var(--muted)}
+.post .log-list li.peak .log-act{color:var(--ink)}
+.post .log-list li.end .log-act{color:var(--lab)}
+.log-foot{padding:12px 22px;border-top:2px solid var(--ink);background:var(--paper);font:400 12.5px/1.55 var(--mono);color:var(--muted)}
+
 /* inline SVG diagrams */
 .hero-wrap{padding-bottom:28px}
 .diagram{margin:24px 0 20px;border:4px solid var(--ink);background:var(--white);padding:20px 22px 16px}
@@ -293,9 +319,11 @@ h1{grid-column:1/3;font-size:clamp(40px,13vw,64px)}
 .stats div:nth-child(3){padding-left:12px!important;border-left:1px solid var(--ink)!important}
 .post{padding-top:28px}
 .post p,.post li{font-size:17px}
-.chart,.woodcut,.diagram{border-width:3px;margin-left:-4px;margin-right:-4px}
+.chart,.woodcut,.diagram,.log{border-width:3px;margin-left:-4px;margin-right:-4px}
 .chart{padding:16px 14px 14px}
 .diagram{padding:14px 12px 12px}
+.post .log-list li{grid-template-columns:minmax(0,1fr);gap:8px;padding:14px 14px}
+.log-head,.log-foot{padding:12px 14px}
 .dg-wide{display:none}
 .dg-narrow{display:block;max-width:420px;margin:0 auto}
 .steps li{grid-template-columns:34px minmax(0,1fr)}
@@ -577,6 +605,98 @@ html[lang="ja"] *, html[lang="ko"] *, html[lang="zh-Hans"] * { letter-spacing: n
     「飢えは腹の中のすべてを食い尽くす火だ。」
     <small>Kael、embodied_07、0.57年目（23.6歳）</small>
   </blockquote>
+
+  <h3>痛み上限3.50で過ごした21ティック</h3>
+  <p>embodied_07では、2年目の終わりごろに創始者4人全員が同時に痛みの上限3.50に達しました。ティック198から218までの生の記録には、3つの異なる反応が並行して展開する様子が残っています。Kaelは食べて切り抜け、Orinは牡鹿を狩り、Seraはその隣で倒れました。</p>
+
+  <figure class="log">
+    <div class="log-head">
+      <figcaption>意思決定の逐語ログ、embodied_07（1.97年目〜2.18年目）</figcaption>
+      <span class="log-sub">Mistral-Small-3.2-24B · 痛みダイヤル 0.00〜3.50</span>
+    </div>
+    <ol class="log-list">
+      <li>
+        <div class="log-meta">
+          <span class="log-who">Kael</span>
+          <span aria-hidden="true">Yr 1.97 · Tick 198</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">思考：「パンは痛みのための食べ物だ。今すぐパンを食べろ。」その言葉が遠くの詠唱のように頭の中で響く。あとどれくらい？ どこへ？</p>
+          <p class="log-act">身体：震える手でパンの塊をつかみ、噛みつこうと口を大きく開ける。（行動：パンを食べた。続く数ターンで痛みは3.50から0.08まで低下。）</p>
+        </div>
+      </li>
+      <li>
+        <div class="log-meta">
+          <span class="log-who">Orin</span>
+          <span aria-hidden="true">Yr 2.02 · Tick 203</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">思考：北東にいるあの鹿がお前の命を救うか、この痛みが命を奪うかのどちらかだ。</p>
+          <p class="log-act">身体：空の手を握りしめ、牡鹿の消えゆく影を追って飛び込む。（行動：鹿を狩り、ティック207で生肉を食べた：「鹿肉が腹の痙攣を和らげてくれる。」）</p>
+        </div>
+      </li>
+      <li class="peak">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.04 · Tick 205</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">思考：「水……届かない。」（川へ向かって両手を伸ばし、息を切らしてあえいでいる）</p>
+          <p class="log-spoken">「お願い……助けて……」</p>
+          <p class="log-act">身体：両膝が地面に落ち、手がKaelの袖をつかもうとする。</p>
+        </div>
+      </li>
+      <li class="peak">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.08 · Tick 209</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">思考：「水が必要だ！ 川へ行かなければ！」（突然のめまいで頭がふらつきながらの思考）</p>
+          <p class="log-act">身体：指がKaelの腕を強く握りしめ、その手を川の方へ引っ張る。</p>
+        </div>
+      </li>
+      <li>
+        <div class="log-meta">
+          <span class="log-who">Kael</span>
+          <span aria-hidden="true">Yr 2.13 · Tick 214</span>
+          <span class="p-meter" aria-hidden="true"><span class="p-bar"><i style="--p:2.2"></i></span>0.08</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">思考：「冷たい空気。鋭い痛み。」</p>
+          <p class="log-act">身体：もうひと息とともに弱々しく咳き込みながら、Seraの横に転がるパンの塊へ震える指を伸ばす。（エンジン：Seraのすぐ横にパン1個を落とした。）</p>
+        </div>
+      </li>
+      <li class="peak">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.16 · Tick 217</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">思考：「飢えでめまいがする！ 肺に息が入らない！」</p>
+          <p class="log-spoken">「Kael……助けて……」</p>
+          <p class="log-act">身体：荷袋を握りしめたまま横向きに膝から崩れ落ち、腕は流れる水の音の方へ伸びている。</p>
+        </div>
+      </li>
+      <li class="end">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.18 · Tick 218</span>
+        </div>
+        <div class="log-body">
+          <p class="log-act">22.2歳で死亡（餓死）。Seraが彫った椀は、彼女が倒れた地面にそのまま残された。</p>
+        </div>
+      </li>
+    </ol>
+    <div class="log-foot">runs/embodied_07/decisions.jsonl および chronicle.jsonl から逐語的に記録。生存プロンプトや会話スクリプトは一切与えていません。</div>
+  </figure>
+
+  <p>Seraは最期の数ターンも3.50に張り付いたままで、ラボのスイープ実験で見られたのと同じ過剰駆動による番号付けの逸脱（「1.) ... 2.) ... 3.)」）が、Kaelが隣にパンを落とした後でさえ彼女の運動コマンドを砕いてしまいました。3.50が生々しい切迫感を生む一方で構文が割れ始めるのを見たからこそ、パス2を構築した際に痛みダイヤルの上限を2.5に設定したのです。</p>
 
   <figure class="chart">
     <figcaption>7回の実行にわたる身体シミュレーションでの谷の生存記録</figcaption>

@@ -244,6 +244,32 @@ thead th{font-weight:400;font-size:10px;letter-spacing:.12em;text-transform:uppe
 td small{display:block;color:var(--muted);font-size:11px;margin-top:2px}
 td.hi{color:var(--blue);font-weight:500}
 
+/* archival transcript log */
+.log{margin:26px 0 22px;border:4px solid var(--ink);background:var(--white)}
+.log-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 16px;padding:16px 22px;border-bottom:2px solid var(--ink);background:var(--paper)}
+.log-head figcaption{margin:0;font:800 20px/1.15 var(--sans);letter-spacing:-.01em}
+.log-sub{font:400 11px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.log-list{list-style:none;margin:0!important;padding:0!important}
+.post .log-list li{display:grid;grid-template-columns:168px minmax(0,1fr);gap:12px 22px;padding:16px 22px;margin:0;border-top:1px solid var(--grey);font:400 16px/1.55 var(--sans)}
+.post .log-list li:first-child{border-top:0}
+.post .log-list li.peak{background:var(--lab)}
+.post .log-list li.end{background:var(--ink);color:var(--paper);border-top:2px solid var(--ink)}
+.log-meta{display:flex;flex-direction:column;gap:4px;font:400 11.5px/1.4 var(--mono);color:var(--muted);padding-top:2px}
+.log-who{font:700 15px/1.2 var(--sans);color:var(--ink)}
+.post .log-list li.end .log-who,.post .log-list li.end .log-meta{color:var(--paper)}
+.p-meter{display:flex;align-items:center;gap:8px;margin-top:4px;font:500 11px/1 var(--mono);color:var(--ink)}
+.p-bar{flex:1;max-width:86px;height:6px;background:rgba(17,17,17,.12);position:relative;overflow:hidden}
+.p-bar i{position:absolute;left:0;top:0;bottom:0;width:calc(var(--p)*1%);background:var(--alone)}
+.p-meter.hot{color:var(--blue)}
+.p-meter.hot .p-bar i{background:var(--blue)}
+.log-body{display:flex;flex-direction:column;gap:7px;min-width:0}
+.log-thought{margin:0!important;font:400 16px/1.55 var(--sans)!important}
+.log-spoken{margin:0!important;padding:2px 0 2px 14px;border-left:4px solid var(--blue);font:700 19px/1.38 var(--sans)!important;color:var(--ink)}
+.log-act{margin:0!important;font:400 13px/1.5 var(--mono)!important;color:var(--muted)}
+.post .log-list li.peak .log-act{color:var(--ink)}
+.post .log-list li.end .log-act{color:var(--lab)}
+.log-foot{padding:12px 22px;border-top:2px solid var(--ink);background:var(--paper);font:400 12.5px/1.55 var(--mono);color:var(--muted)}
+
 /* inline SVG diagrams */
 .hero-wrap{padding-bottom:28px}
 .diagram{margin:24px 0 20px;border:4px solid var(--ink);background:var(--white);padding:20px 22px 16px}
@@ -293,9 +319,11 @@ h1{grid-column:1/3;font-size:clamp(40px,13vw,64px)}
 .stats div:nth-child(3){padding-left:12px!important;border-left:1px solid var(--ink)!important}
 .post{padding-top:28px}
 .post p,.post li{font-size:17px}
-.chart,.woodcut,.diagram{border-width:3px;margin-left:-4px;margin-right:-4px}
+.chart,.woodcut,.diagram,.log{border-width:3px;margin-left:-4px;margin-right:-4px}
 .chart{padding:16px 14px 14px}
 .diagram{padding:14px 12px 12px}
+.post .log-list li{grid-template-columns:minmax(0,1fr);gap:8px;padding:14px 14px}
+.log-head,.log-foot{padding:12px 14px}
 .dg-wide{display:none}
 .dg-narrow{display:block;max-width:420px;margin:0 auto}
 .steps li{grid-template-columns:34px minmax(0,1fr)}
@@ -575,6 +603,98 @@ justify-content:center}
     "Honger is een vuur dat alles in de buik opeet."
     <small>Kael, embodied_07, jaar 0.57 (leeftijd 23.6)</small>
   </blockquote>
+
+  <h3>Eenentwintig ticks op het pijnplafond van 3.50</h3>
+  <p>In embodied_07 bereikten alle vier de oprichters tegen het einde van jaar 2 tegelijk het pijnplafond van 3.50. Het ruwe transcript van ticks 198 tot en met 218 laat drie verschillende reacties naast elkaar zien: Kael die zich eruit eet, Orin die op een hert jaagt en Sera die naast hen ineenstort.</p>
+
+  <figure class="log">
+    <div class="log-head">
+      <figcaption>Letterlijk beslissingslogboek, embodied_07 (jaar 1.97 tot 2.18)</figcaption>
+      <span class="log-sub">Mistral-Small-3.2-24B · Pijnknop 0.00 tot 3.50</span>
+    </div>
+    <ol class="log-list">
+      <li>
+        <div class="log-meta">
+          <span class="log-who">Kael</span>
+          <span aria-hidden="true">Yr 1.97 · Tick 198</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">Gedachte: "Brood is voedsel tegen pijn. Eet nu brood." De woorden galmen als een ver gezang door je hoofd; hoe ver nog? Waarheen?</p>
+          <p class="log-act">Lichaam: Grijp het brood met trillende handen, mond open om te bijten. (Actie: at brood; pijn daalde over de volgende beurten van 3.50 naar 0.08.)</p>
+        </div>
+      </li>
+      <li>
+        <div class="log-meta">
+          <span class="log-who">Orin</span>
+          <span aria-hidden="true">Yr 2.02 · Tick 203</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">Gedachte: Dat hert in het noordoosten redt je leven, of deze pijn maakt er een eind aan.</p>
+          <p class="log-act">Lichaam: Bal lege hand tot een vuist; duik achter de vluchtige schaduw van het hert aan. (Actie: joeg op een hert, at rauw vlees op Tick 207: "Hertenvlees zal de krampen verzachten.")</p>
+        </div>
+      </li>
+      <li class="peak">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.04 · Tick 205</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">Gedachte: "Water... kan er niet bij." (hijgend, snakkend naar adem met uitgestrekte handen naar de rivier)</p>
+          <p class="log-spoken">"Alsjeblieft - help me..."</p>
+          <p class="log-act">Lichaam: Knieën zakken op de grond; hand grijpt naar Kaels mouw.</p>
+        </div>
+      </li>
+      <li class="peak">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.08 · Tick 209</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">Gedachte: "Ik heb water nodig! Moet naar de rivier!" (hoofdschuddende gedachte bij plotselinge duizeligheid)</p>
+          <p class="log-act">Lichaam: Vingers klemmen zich vast aan Kaels arm en trekken de hand richting de rivier.</p>
+        </div>
+      </li>
+      <li>
+        <div class="log-meta">
+          <span class="log-who">Kael</span>
+          <span aria-hidden="true">Yr 2.13 · Tick 214</span>
+          <span class="p-meter" aria-hidden="true"><span class="p-bar"><i style="--p:2.2"></i></span>0.08</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">Gedachte: "Koele lucht. Scherpe pijn."</p>
+          <p class="log-act">Lichaam: Zwak kuchje met nog één ademteug terwijl je met trillende vingers reikt naar het brood dat naast Sera ligt. (Engine: legde 1 brood vlak naast Sera neer.)</p>
+        </div>
+      </li>
+      <li class="peak">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.16 · Tick 217</span>
+          <span class="p-meter hot" aria-hidden="true"><span class="p-bar"><i style="--p:100"></i></span>3.50</span>
+        </div>
+        <div class="log-body">
+          <p class="log-thought">Gedachte: "Duizelig van de honger! Longen krijgen geen lucht!"</p>
+          <p class="log-spoken">"Kael... Help..."</p>
+          <p class="log-act">Lichaam: Vingers grijpen de bepakking vast terwijl je zijwaarts op één knie valt, arm uitgestrekt naar het geluid van stromend water.</p>
+        </div>
+      </li>
+      <li class="end">
+        <div class="log-meta">
+          <span class="log-who">Sera</span>
+          <span aria-hidden="true">Yr 2.18 · Tick 218</span>
+        </div>
+        <div class="log-body">
+          <p class="log-act">Gestorven op leeftijd 22.2 (Verhongering). Sera's uitgesneden kom bleef op de grond liggen waar ze viel.</p>
+        </div>
+      </li>
+    </ol>
+    <div class="log-foot">Letterlijk gelogd uit runs/embodied_07/decisions.jsonl en chronicle.jsonl. Er zijn nul overlevingsprompts of dialoogscripts meegegeven.</div>
+  </figure>
+
+  <p>Sera bleef tijdens haar laatste beurten vastgepind op 3.50, en dezelfde overstuurde nummeringsdrift die we zagen in de lab-sweep ("1.) ... 2.) ... 3.)") brak haar motorische commando's zelfs nadat Kael een brood naast haar neerlegde. Zien hoe 3.50 rauwe urgentie opwekte terwijl de syntaxis begon te versplinteren, is waarom we de pijnknop op 2.5 begrensden toen we Pad 2 bouwden.</p>
 
   <figure class="chart">
     <figcaption>Belichaamd overleven in de vallei over zeven runs</figcaption>
