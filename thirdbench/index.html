@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-66ZSZNSB3X"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-66ZSZNSB3X');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thirdbench: Ear Training for iOS</title>
+<link rel="canonical" href="https://lf.wtf/thirdbench/">
+<meta name="description" content="Ear training for iOS. Compare missed intervals and chords side by side on a sampled grand piano, then sing back single notes with live pitch tracking. Works offline with no account.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F3EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#191A18" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/thirdbench/assets/icon.png">
+<style>
+:root{
+  --canvas:#F5F3EE; --surface:#FFFDF8; --rule:#D6D1C6;
+  --ink:#252522; --muted:#666259; --accent:#C84A18;
+  --body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --canvas:#191A18; --surface:#242522; --rule:#494A45;
+    --ink:#F5F2EA; --muted:#CAC8BC; --accent:#FF8653;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--canvas);color:var(--ink);font:400 17px/1.68 var(--body);padding:0 clamp(1rem,4vw,2rem) 3.5rem}
+main{max-width:42rem;margin:2.5rem auto 0;background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:clamp(1.4rem,4vw,2.6rem)}
+.label{font:600 .75rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.head{display:flex;align-items:center;gap:1rem;margin-bottom:1.4rem}
+.icon{width:64px;height:64px;border-radius:15px;border:1px solid var(--rule);flex-shrink:0}
+h1{font:700 clamp(1.7rem,4.5vw,2.2rem)/1.12 var(--body);letter-spacing:-.02em;margin:0}
+.sub{margin:.25rem 0 0;color:var(--muted);font-size:1rem}
+a{color:var(--accent);text-underline-offset:3px}
+h2{font:700 1.15rem/1.3 var(--body);letter-spacing:-.01em;margin:1.9rem 0 .6rem;padding-top:1.2rem;border-top:1px solid var(--rule)}
+p{margin:0 0 1rem}
+ul{margin:0 0 1rem;padding-left:1.25rem}
+li{margin:0 0 .45rem}
+footer{margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid var(--rule)}
+footer p{margin:0}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <div class="head">
+    <img class="icon" src="/thirdbench/assets/icon.png" alt="Thirdbench app icon" width="64" height="64">
+    <div>
+      <h1>Thirdbench</h1>
+      <p class="sub">Intervals, chords &amp; pitch for iOS</p>
+    </div>
+  </div>
+
+  <p>Thirdbench is an offline ear training app built around side-by-side comparison. When you miss an interval or chord, replay both answers from the same starting note on a sampled grand piano so you can hear the exact difference. Then try singing a piano note back and watch your pitch trace as you hold it.</p>
+
+  <h2>Support</h2>
+  <p>If you run into an issue, have a question about a drill, or need help with a purchase, email <a href="mailto:L@LF.WTF">L@LF.WTF</a>. Including your iPhone model and iOS version helps me reproduce bugs faster.</p>
+
+  <h2>Common questions</h2>
+  <ul>
+    <li><strong>Restoring Thirdbench Pro:</strong> Open Settings inside the app and tap Restore Purchases. You can also restore from the Thirdbench Pro sheet.</li>
+    <li><strong>Managing or cancelling an annual subscription:</strong> Subscriptions are handled by Apple. Open Settings in Thirdbench and tap Manage Subscription, or go to your Apple Account subscriptions in iOS Settings.</li>
+    <li><strong>Microphone access:</strong> Microphone permission is only used for optional Sing back practice. Vocal recordings stay in temporary memory and are never written to disk or uploaded.</li>
+  </ul>
+
+  <h2>Legal and privacy</h2>
+  <p><a href="/thirdbench/privacy/">Privacy policy</a> &middot; <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard Terms of Use</a></p>
+
+  <footer>
+    <p class="label"><a href="/">lf.wtf</a> &middot; <a href="/thirdbench/privacy/">Privacy</a> &middot; <a rel="me" href="https://x.com/cybermynd">X</a> &middot; <a rel="me" href="https://www.instagram.com/levfo/">Instagram</a> &middot; Built in Fort Worth, Texas</p>
+  </footer>
+</main>
+</body>
+</html>
