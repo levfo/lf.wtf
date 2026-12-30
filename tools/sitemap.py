@@ -17,12 +17,17 @@ ROOT = Path(__file__).resolve().parent.parent
 #: Pages that exist only in English, with why. Kept in the sitemap so they are still indexed.
 #: Empty again: Harmony Palette's two pages moved into `PAGES` once their copy was signed off and
 #: translated, so they carry eleven entries each like everything else.
-ENGLISH_ONLY = {"hearthvale/play/": "the Hearthvale game itself; its interface exists only in English"}
+ENGLISH_ONLY = {
+    "hearthvale/play/": "the Hearthvale game itself; its interface exists only in English",
+    "thirdbench/": "Thirdbench landing page; English only for now",
+    "thirdbench/privacy/": "Thirdbench privacy policy; English only for now",
+}
 
 WEIGHT = {"": ("weekly", "1.0"), "frmt/": ("monthly", "0.9"), "modul8/": ("monthly", "0.9"),
           "cyano/": ("monthly", "0.9"), "harmony/": ("monthly", "0.9"),
           "dollop/": ("monthly", "0.9"), "kippu/": ("monthly", "0.9"),
-          "grnge/": ("monthly", "0.9"), "carmeet/": ("monthly", "0.9"),
+          "grnge/": ("monthly", "0.9"), "thirdbench/": ("monthly", "0.9"),
+          "thirdbench/privacy/": ("yearly", "0.3"), "carmeet/": ("monthly", "0.9"),
           "riposte/": ("weekly", "0.9"), "hive/": ("monthly", "0.9"), "hearthvale/": ("monthly", "0.8"),
           "system-memory/": ("monthly", "0.8"), "teleframe/": ("weekly", "0.9"),
           "research/": ("weekly", "0.8"), "research/circuit-grafts/": ("monthly", "0.8"),
@@ -51,10 +56,11 @@ def main(lastmod):
                        f'\n    <priority>{priority}</priority>\n  </url>')
             count += 1
     for page_url, why in ENGLISH_ONLY.items():
+        freq, priority = WEIGHT.get(page_url, ("yearly", "0.2"))
         out.append(f'  <!-- English only: {why} -->\n  <url>'
                    f'\n    <loc>{_canonical("en", page_url)}</loc>'
                    f'\n    <lastmod>{lastmod}</lastmod>'
-                   f'\n    <changefreq>yearly</changefreq>\n    <priority>0.2</priority>\n  </url>')
+                   f'\n    <changefreq>{freq}</changefreq>\n    <priority>{priority}</priority>\n  </url>')
         count += 1
     out.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(out) + "\n")

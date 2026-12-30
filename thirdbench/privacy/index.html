@@ -4,83 +4,127 @@
 <meta charset="utf-8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-66ZSZNSB3X"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-66ZSZNSB3X');</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Thirdbench Privacy Policy</title>
-<link rel="canonical" href="https://lf.wtf/thirdbench/privacy/">
 <meta name="description" content="Thirdbench collects nothing. There is no account, no analytics, no advertising, and no tracking. Pitch detection runs on your device, and vocal recordings stay only in temporary memory and are never saved.">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F5F3EE" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#191A18" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Levi Foster">
+<meta name="theme-color" content="#FF723E">
+<link rel="canonical" href="https://lf.wtf/thirdbench/privacy/">
 <link rel="icon" href="/thirdbench/assets/icon.png">
+<link rel="apple-touch-icon" href="/thirdbench/assets/icon.png">
+<link rel="preload" href="/assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dm-mono-500.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{
-  --canvas:#F5F3EE; --surface:#FFFDF8; --rule:#D6D1C6;
-  --ink:#252522; --muted:#666259; --accent:#C84A18;
-  --body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
-}
-@media (prefers-color-scheme: dark){
-  :root{
-    --canvas:#191A18; --surface:#242522; --rule:#494A45;
-    --ink:#F5F2EA; --muted:#CAC8BC; --accent:#FF8653;
-  }
-}
+@font-face{font-family:Bench;src:url(/assets/fonts/schibsted-grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Legend;src:url(/assets/fonts/dm-mono-500.woff2) format("woff2");font-weight:500;font-display:swap}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--canvas);color:var(--ink);font:400 17px/1.68 var(--body);padding:0 clamp(1rem,4vw,2rem) 3.5rem}
-main{max-width:42rem;margin:2.5rem auto 0;background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:clamp(1.4rem,4vw,2.6rem)}
-.label{font:600 .75rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-a{color:var(--accent);text-underline-offset:3px}
-a.back{display:inline-block;text-decoration:none;color:var(--muted);margin-bottom:.75rem}
-a.back:hover{color:var(--accent)}
-h1{font:700 clamp(1.9rem,5vw,2.5rem)/1.12 var(--body);letter-spacing:-.02em;margin:.4rem 0 .5rem}
-p.stamp{margin:0 0 1.8rem;color:var(--muted);font-size:.9rem}
-h2{font:700 1.15rem/1.3 var(--body);letter-spacing:-.01em;margin:2rem 0 .6rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
-p{margin:0 0 1rem}
-code{font:500 .9em var(--mono)}
-footer{margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid var(--rule)}
-footer p{margin:0}
-footer a{color:var(--muted);text-decoration:none}
-footer a:hover{color:var(--accent)}
+body,h1,h2,p{margin:0}
+body{background:#f5f2ea;color:#252522;font:400 18px/1.6 Bench,-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-.012em;overflow-x:clip}
+.wrap{width:min(820px,90%);margin:auto}
+header{background:#ff723e;color:#201f1b}
+nav,.brand,footer div{display:flex;align-items:center;gap:24px}
+nav{justify-content:space-between;padding:22px 0;border-bottom:1px solid #201f1b66}
+.brand{font-size:29px;font-weight:850;letter-spacing:-.03em;gap:12px;text-decoration:none}
+.brand img{display:block;width:48px;height:48px;border-radius:12px}
+a{color:inherit;text-underline-offset:4px}
+nav a,footer a{display:inline-flex;align-items:center;min-height:44px}
+nav .back{font-size:15px;font-weight:650;text-decoration:none}
+nav a:hover,footer a:hover{text-decoration:underline;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.hero{background:#ff723e;color:#201f1b;padding:44px 0 48px}
+.label{display:block;font:500 13px/1.45 Legend,ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.065em;text-transform:uppercase}
+h1,h2{font-weight:850;line-height:1.05;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(44px,6vw,72px);margin-top:14px}
+.stamp{margin-top:16px;font:500 13px/1.45 Legend,ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.065em;text-transform:uppercase}
+main{padding:56px 0 76px}
+.doc{background:#fffdf8;border:1px solid #d6d1c6;border-radius:20px;padding:clamp(28px,5vw,52px)}
+.doc p{margin-top:16px;max-width:64ch;text-wrap:pretty}
+.doc p:first-child{margin-top:0}
+.doc h2{font-size:clamp(24px,3vw,32px);margin-top:36px;padding-top:26px;border-top:1px solid #d6d1c6}
+.doc a{color:#a0360d;font-weight:600}
+.doc a:hover{text-decoration-thickness:2px}
+code{font:500 .88em Legend,ui-monospace,SFMono-Regular,Menlo,monospace;background:#f5f2ea;padding:2px 6px;border-radius:6px}
+footer{background:#242522;color:#f5f2ea;padding:48px 0}
+footer a{color:#ff8653}
+footer div{flex-wrap:wrap;gap:4px 22px;font-size:16px}
+footer .origin{margin-top:14px;color:#cac8bc}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+@media(max-width:800px){
+  .wrap{width:min(89%,540px)}
+  nav{padding:14px 0;gap:8px}
+  .brand{font-size:22px;gap:8px}
+  .brand img{width:38px;height:38px;border-radius:9px}
+  nav .back{font-size:14px}
+  .hero{padding:32px 0 36px}
+  main{padding:36px 0 54px}
+  body{font-size:17px}
+  .label,.stamp{font-size:12px}
+}
+@media(max-width:379px){
+  .brand{font-size:19px;gap:6px}
+  .brand img{width:32px;height:32px}
+  h1{font-size:11vw}
+  .doc{padding:22px}
+  nav .back{text-align:right}
+}
 </style>
 </head>
 <body>
+<header>
+  <nav class="wrap" aria-label="Primary">
+    <a class="brand" href="/thirdbench/"><img src="/thirdbench/assets/icon.webp" width="192" height="192" alt="">Thirdbench</a>
+    <a class="back" href="/thirdbench/">Back to Thirdbench</a>
+  </nav>
+</header>
+<div class="hero">
+  <div class="wrap">
+    <span class="label">Thirdbench for iPhone</span>
+    <h1>Privacy policy</h1>
+    <p class="stamp">Last updated 29 December 2026</p>
+  </div>
+</div>
 <main>
-  <a class="back label" href="/thirdbench/">&larr; Thirdbench</a>
-  <h1>Privacy policy</h1>
-  <p class="stamp">Last updated 29 December 2026</p>
+  <div class="wrap">
+    <article class="doc">
+      <p><strong>Thirdbench does not collect any data.</strong> There is no account to create, no analytics, no advertising, no tracking, and no third-party code of any kind in the app.</p>
 
-  <p><strong>Thirdbench does not collect any data.</strong> There is no account to create, no analytics, no advertising, no tracking, and no third-party code of any kind in the app.</p>
+      <h2>What leaves your device</h2>
+      <p><strong>Nothing that reaches me.</strong> The app contains no networking code of its own: there is no server on this side and nothing in Thirdbench that could talk to one. All piano recordings and pitch detection run on your device, so every drill works the same in airplane mode. The only network traffic the app makes is with Apple, when the App Store loads plans, processes a purchase, restores a purchase, or checks whether Thirdbench Pro is active.</p>
 
-  <h2>What leaves your device</h2>
-  <p><strong>Nothing that reaches me.</strong> The app contains no networking code of its own: there is no server on this side and nothing in Thirdbench that could talk to one. All piano recordings and pitch detection run on your device, so every drill works the same in airplane mode. The only network traffic the app makes is with Apple, when the App Store loads plans, processes a purchase, restores a purchase, or checks whether Thirdbench Pro is active.</p>
+      <h2>Your voice and the microphone</h2>
+      <p>Sing back is optional. If you use it, Thirdbench listens briefly before the piano note (300 milliseconds) to measure room noise and set its level gate, then captures up to 5 seconds of your voice to trace your pitch on screen. All pitch analysis runs locally on your device.</p>
+      <p><strong>Your vocal recording stays only in temporary memory.</strong> It is kept in memory for a moment so you can tap Your take and hear it back. It is never written to storage, never uploaded, and never sent anywhere. Moving on, retrying, closing Sing back, switching audio devices during a take, or leaving the app wipes the recording from memory immediately.</p>
 
-  <h2>Your voice and the microphone</h2>
-  <p>Sing back is optional. If you use it, Thirdbench listens briefly before the piano note (300 milliseconds) to measure room noise and set its level gate, then captures up to 5 seconds of your voice to trace your pitch on screen. All pitch analysis runs locally on your device.</p>
-  <p><strong>Your vocal recording stays only in temporary memory.</strong> It is kept in memory for a moment so you can tap Your take and hear it back. It is never written to storage, never uploaded, and never sent anywhere. Moving on, retrying, closing Sing back, switching audio devices during a take, or leaving the app wipes the recording from memory immediately.</p>
+      <h2>Permissions the app asks for</h2>
+      <p><strong>Microphone.</strong> Asked for only when you enter Sing back, never at launch and never during listening drills. It is used solely for live pitch tracking and temporary in-memory playback during a sing-back take. If you refuse microphone access, interval and chord listening drills continue to work without it, and you can change the setting later in iOS Settings.</p>
 
-  <h2>Permissions the app asks for</h2>
-  <p><strong>Microphone.</strong> Asked for only when you enter Sing back, never at launch and never during listening drills. It is used solely for live pitch tracking and temporary in-memory playback during a sing-back take. If you refuse microphone access, interval and chord listening drills continue to work without it, and you can change the setting later in iOS Settings.</p>
+      <h2>What is saved, and where</h2>
+      <p>Your completed practice sessions, accuracy results, streaks, drill settings, pitch tolerance choice, first-run status, daily free sing-back prompt count, and whether the one-time App Store review prompt has been shown are stored locally on your device inside the app's own Application Support storage. A local copy of your verified Apple purchase status is also stored in the app's preferences (<code>UserDefaults</code>) so Pro access works offline between App Store checks.</p>
+      <p>None of this is synced to iCloud or to any server, and nothing else on your device can read it. Voice recordings are never included in saved sessions. Deleting the app deletes all stored data.</p>
 
-  <h2>What is saved, and where</h2>
-  <p>Your completed practice sessions, accuracy results, streaks, drill settings, pitch tolerance choice, first-run status, daily free sing-back prompt count, and whether the one-time App Store review prompt has been shown are stored locally on your device inside the app's own Application Support storage. A local copy of your verified Apple purchase status is also stored in the app's preferences (<code>UserDefaults</code>) so Pro access works offline between App Store checks.</p>
-  <p>None of this is synced to iCloud or to any server, and nothing else on your device can read it. Voice recordings are never included in saved sessions. Deleting the app deletes all stored data.</p>
+      <h2>Purchases</h2>
+      <p>Thirdbench is free to download, and Thirdbench Pro is sold through Apple's In-App Purchase system as an annual subscription (with a 7-day free trial for eligible subscribers) or as a one-time lifetime purchase. Apple takes the payment, manages the trial and renewals, and tells the app whether Pro access is active. <strong>Your payment details, your name, and your email address are never seen on this side.</strong> Restoring a purchase asks Apple, not me, and managing or cancelling a subscription is done in your Apple account.</p>
 
-  <h2>Purchases</h2>
-  <p>Thirdbench is free to download, and Thirdbench Pro is sold through Apple's In-App Purchase system as an annual subscription (with a 7-day free trial for eligible subscribers) or as a one-time lifetime purchase. Apple takes the payment, manages the trial and renewals, and tells the app whether Pro access is active. <strong>Your payment details, your name, and your email address are never seen on this side.</strong> Restoring a purchase asks Apple, not me, and managing or cancelling a subscription is done in your Apple account.</p>
+      <h2>Children</h2>
+      <p>The app is rated 4+ and is safe for any age, for the plain reason that it collects nothing from anybody. There is no chat, no feed, no profile, and nothing that asks for a name. External links in the app go only to this privacy policy, Apple's standard terms of use, and the Creative Commons attribution pages for the bundled Salamander Grand Piano V3 recordings.</p>
 
-  <h2>Children</h2>
-  <p>The app is rated 4+ and is safe for any age, for the plain reason that it collects nothing from anybody. There is no chat, no feed, no profile, and nothing that asks for a name. External links in the app go only to this privacy policy, Apple's standard terms of use, and the Creative Commons attribution pages for the bundled Salamander Grand Piano V3 recordings.</p>
+      <h2>Changes</h2>
+      <p>If this ever changes, the change will appear here with a new date, and any version of the app that collects something will say so on its App Store page before you install it.</p>
 
-  <h2>Changes</h2>
-  <p>If this ever changes, the change will appear here with a new date, and any version of the app that collects something will say so on its App Store page before you install it.</p>
-
-  <h2>Getting in touch</h2>
-  <p>Questions go to <a href="mailto:L@LF.WTF">L@LF.WTF</a>.</p>
-
-  <footer>
-    <p class="label"><a href="/thirdbench/">Thirdbench</a> &middot; <a href="/">lf.wtf</a> &middot; <a rel="me" href="https://x.com/cybermynd">X</a> &middot; <a rel="me" href="https://www.instagram.com/levfo/">Instagram</a> &middot; Built in Fort Worth, Texas</p>
-  </footer>
+      <h2>Getting in touch</h2>
+      <p>Questions go to <a href="mailto:L@LF.WTF">L@LF.WTF</a>.</p>
+    </article>
+  </div>
 </main>
+<footer>
+  <div class="wrap" style="display:block">
+    <div><a href="/thirdbench/">Thirdbench</a><a href="/">lf.wtf</a><a rel="me" href="https://x.com/cybermynd">X</a><a rel="me" href="https://www.instagram.com/levfo/">Instagram</a></div>
+    <p class="label origin">Built in Fort Worth, Texas</p>
+  </div>
+</footer>
 </body>
 </html>

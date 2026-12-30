@@ -4,75 +4,428 @@
 <meta charset="utf-8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-66ZSZNSB3X"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-66ZSZNSB3X');</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thirdbench: Ear Training for iOS</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thirdbench: Ear training app for iPhone | Intervals &amp; chords</title>
+<meta name="description" content="Compare missed intervals and chords from the same piano note. Thirdbench is an offline ear training app for iPhone with live pitch feedback as you sing.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Levi Foster">
+<meta name="theme-color" content="#FF723E">
 <link rel="canonical" href="https://lf.wtf/thirdbench/">
-<meta name="description" content="Ear training for iOS. Compare missed intervals and chords side by side on a sampled grand piano, then sing back single notes with live pitch tracking. Works offline with no account.">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F5F3EE" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#191A18" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/thirdbench/assets/icon.png">
+<link rel="apple-touch-icon" href="/thirdbench/assets/icon.png">
+<link rel="preload" href="/assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dm-mono-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/thirdbench/assets/thirds.jpg" fetchpriority="high">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Levi Foster">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://lf.wtf/thirdbench/">
+<meta property="og:title" content="Thirdbench: Hear what you missed.">
+<meta property="og:description" content="You heard a major third. The piano played a minor third. Replay both from middle C.">
+<meta property="og:image" content="https://lf.wtf/thirdbench/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thirdbench shows E flat beside the E you picked, one semitone too high.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@cybermynd">
+<meta name="twitter:title" content="Thirdbench: Hear what you missed.">
+<meta name="twitter:description" content="You heard a major third. The piano played a minor third. Replay both from middle C.">
+<meta name="twitter:image" content="https://lf.wtf/thirdbench/assets/og.png">
+<meta name="twitter:image:alt" content="Thirdbench shows E flat beside the E you picked, one semitone too high.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://lf.wtf/thirdbench/#app",
+      "name": "Thirdbench: Ear Training",
+      "alternateName": "Thirdbench",
+      "url": "https://lf.wtf/thirdbench/",
+      "image": "https://lf.wtf/thirdbench/assets/icon.png",
+      "description": "Compare missed intervals and chords from the same piano note. Thirdbench is an offline ear training app for iPhone with live pitch feedback as you sing.",
+      "applicationCategory": "EducationalApplication",
+      "applicationSubCategory": "Ear training",
+      "operatingSystem": "iOS 17 or later",
+      "mainEntityOfPage": {
+        "@id": "https://lf.wtf/thirdbench/#webpage"
+      },
+      "screenshot": [
+        "https://lf.wtf/thirdbench/assets/thirds.jpg",
+        "https://lf.wtf/thirdbench/assets/chords.jpg",
+        "https://lf.wtf/thirdbench/assets/voice.jpg",
+        "https://lf.wtf/thirdbench/assets/progress.jpg"
+      ],
+      "featureList": [
+        "Side-by-side replay of missed intervals and chords from the same root note",
+        "Ascending, descending and harmonic interval drills from unison to octave",
+        "Triad and seventh chord recognition with custom saved selections",
+        "Live vocal pitch trace in cents with temporary in-memory replay",
+        "Sampled Salamander Grand Piano V3 audio",
+        "Progress history, confusion breakdown and practice streaks",
+        "iPhone Duo layouts for the 7.6-inch inner screen and 5.4-inch outer screen",
+        "Works offline with no account, no ads and no tracking"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free download",
+          "price": "0",
+          "priceCurrency": "USD",
+          "category": "Free"
+        },
+        {
+          "@type": "Offer",
+          "name": "Thirdbench Pro Annual",
+          "price": "19.99",
+          "priceCurrency": "USD",
+          "category": "Annual subscription with 7-day free trial"
+        },
+        {
+          "@type": "Offer",
+          "name": "Thirdbench Pro Lifetime",
+          "price": "29.99",
+          "priceCurrency": "USD",
+          "category": "One-time purchase"
+        }
+      ],
+      "author": {
+        "@id": "https://lf.wtf/#levifoster"
+      },
+      "publisher": {
+        "@id": "https://lf.wtf/#levifoster"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://lf.wtf/thirdbench/#webpage",
+      "url": "https://lf.wtf/thirdbench/",
+      "name": "Thirdbench: Ear training app for iPhone | Intervals & chords",
+      "description": "Compare missed intervals and chords from the same piano note. Thirdbench is an offline ear training app for iPhone with live pitch feedback as you sing.",
+      "isPartOf": {
+        "@id": "https://lf.wtf/#website"
+      },
+      "about": {
+        "@id": "https://lf.wtf/thirdbench/#app"
+      },
+      "primaryImageOfPage": "https://lf.wtf/thirdbench/assets/og.png",
+      "dateModified": "2026-12-29",
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://lf.wtf/thirdbench/#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://lf.wtf/thirdbench/#faq"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://lf.wtf/thirdbench/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Levi Foster",
+          "item": "https://lf.wtf/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Thirdbench",
+          "item": "https://lf.wtf/thirdbench/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lf.wtf/thirdbench/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I use Thirdbench as a relative pitch trainer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For relative pitch training, start with the ascending thirds set. Listen to the distance between the notes. You can tell a major third from a minor third without knowing the name of the first note. Try the same exercise with a different starting note when it comes up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What’s a harmonic interval?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In an ascending interval you hear the lower note first. In a descending interval you hear the higher note first. In a harmonic interval both notes sound together. Descending and harmonic drills require Pro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use Thirdbench as an ear training app for singers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Match a single piano note or sing the upper note of an interval. If you tend to start in tune and drift flat, look for the point where the trace dips below the target. Singing is optional."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Thirdbench keep my recordings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Sing back uses the microphone only when you choose to sing. Your take stays in temporary memory on your device for replay. Thirdbench never saves it to disk or uploads it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I practice offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The app runs on your iPhone without a server or an account. There are no ads or tracking in the app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it fit both iPhone Duo screens?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Thirdbench has layouts for the 7.6-inch inner screen and the 5.4-inch outer screen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I restore Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Settings in Thirdbench and tap Restore Purchases. You can also restore from the Thirdbench Pro sheet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I cancel the annual subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Settings in Thirdbench and tap Manage Subscription. You can also manage or cancel through your Apple Account subscriptions in iPhone Settings."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <style>
-:root{
-  --canvas:#F5F3EE; --surface:#FFFDF8; --rule:#D6D1C6;
-  --ink:#252522; --muted:#666259; --accent:#C84A18;
-  --body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
-}
-@media (prefers-color-scheme: dark){
-  :root{
-    --canvas:#191A18; --surface:#242522; --rule:#494A45;
-    --ink:#F5F2EA; --muted:#CAC8BC; --accent:#FF8653;
-  }
-}
+@font-face{font-family:Bench;src:url(/assets/fonts/schibsted-grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Legend;src:url(/assets/fonts/dm-mono-500.woff2) format("woff2");font-weight:500;font-display:swap}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--canvas);color:var(--ink);font:400 17px/1.68 var(--body);padding:0 clamp(1rem,4vw,2rem) 3.5rem}
-main{max-width:42rem;margin:2.5rem auto 0;background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:clamp(1.4rem,4vw,2.6rem)}
-.label{font:600 .75rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.head{display:flex;align-items:center;gap:1rem;margin-bottom:1.4rem}
-.icon{width:64px;height:64px;border-radius:15px;border:1px solid var(--rule);flex-shrink:0}
-h1{font:700 clamp(1.7rem,4.5vw,2.2rem)/1.12 var(--body);letter-spacing:-.02em;margin:0}
-.sub{margin:.25rem 0 0;color:var(--muted);font-size:1rem}
-a{color:var(--accent);text-underline-offset:3px}
-h2{font:700 1.15rem/1.3 var(--body);letter-spacing:-.01em;margin:1.9rem 0 .6rem;padding-top:1.2rem;border-top:1px solid var(--rule)}
-p{margin:0 0 1rem}
-ul{margin:0 0 1rem;padding-left:1.25rem}
-li{margin:0 0 .45rem}
-footer{margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid var(--rule)}
-footer p{margin:0}
-footer a{color:var(--muted);text-decoration:none}
-footer a:hover{color:var(--accent)}
+body,h1,h2,h3,p,figure{margin:0}
+body{background:#f5f2ea;color:#252522;font:400 18px/1.54 Bench,-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-.012em;overflow-x:clip}
+.wrap{width:min(1120px,90%);margin:auto}
+header,.hero{background:#ff723e;color:#201f1b}
+nav,.brand,nav div,footer div{display:flex;align-items:center;gap:24px}
+nav{justify-content:space-between;padding:22px 0;border-bottom:1px solid #201f1b66}
+.brand{font-size:29px;font-weight:850;letter-spacing:-.03em;gap:12px}
+.brand img{width:48px;height:48px;border-radius:12px}
+a{color:inherit;text-underline-offset:4px}
+nav a,footer a{display:inline-flex;align-items:center;min-height:44px}
+nav a{font-size:15px;font-weight:650;text-decoration:none}
+nav a:hover,footer a:hover{text-decoration:underline;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:7%;align-items:center;padding:88px 0}
+.hero .grid{padding:48px 0 60px;grid-template-columns:1.4fr 1fr;gap:4%}
+h1,h2,h3{font-weight:850;line-height:1;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(64px,7.65vw,102px);line-height:.93}
+small,.label{display:block;font:500 13px/1.45 Legend,ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.065em;text-transform:uppercase}
+.label{margin-bottom:22px}
+p{margin-top:18px;max-width:49ch;text-wrap:pretty}
+.hero p{font-size:clamp(18px,1.65vw,23px);max-width:39ch;line-height:1.4;font-weight:500;margin:28px 0}
+#app-store-link{display:inline-flex;align-items:center;min-height:44px;background:#242522;color:#fffdf8;padding:15px 21px;border-radius:14px;font-weight:700;font-size:17px;margin-bottom:13px;text-decoration:none}
+a#app-store-link:hover{background:#191a18}
+img{display:block;width:100%;height:auto}
+figure{width:min(100%,398px);justify-self:center;background:#f5f2ea;border-radius:30px;padding:10px 0;overflow:hidden;box-shadow:0 14px 30px #201f1b17,0 0 0 1px #201f1b18}
+.hero figure{width:min(100%,412px)}
+.dark{background:#242522;color:#f5f2ea}
+.dark .label,.dark a{color:#ff8653}
+h2{font-size:clamp(42px,4.5vw,66px)}
+h3{font-size:32px;letter-spacing:-.04em}
+.mint{background:#c2d8d5}
+.reverse{grid-template-columns:1fr 1.15fr}
+.reverse figure{order:-1}
+button{font:inherit;letter-spacing:inherit;cursor:pointer;background:#fffdf8;color:#201f1b;border:none;padding:16px 4px;min-height:44px;font-weight:700;border-radius:14px;flex:1}
+button:hover,button.active{background:#ff8653}
+button:focus-visible{outline-color:#fffdf8}
+button:before{content:'';display:inline-block;border:6px solid transparent;border-left:10px solid;margin-right:4px}
+.keys,.plays{display:flex;gap:5px}
+.keys{height:clamp(110px,12vw,166px);margin-bottom:16px}
+.keys span{flex:1;background:#fffdf8;position:relative;border-radius:6px}
+.keys span:after{content:'';position:absolute;right:-35%;z-index:1;height:59%;width:61%;background:#191a18;border-radius:0 0 5px 5px;box-shadow:0 5px 5px #0003}
+.keys span:is(:nth-child(3),:nth-child(7),:last-child):after{display:none}
+.keys span:first-child{background:#c2d8d5}
+.keys b{position:absolute;bottom:6%;width:100%;text-align:center;color:#201f1b;font:16px Legend,ui-monospace,monospace}
+.keys span:nth-child(2):after{content:'Eb';background:#ff8653;color:#201f1b;display:grid;align-items:end;text-align:center;font:15px/2 Legend,ui-monospace,monospace}
+.keys span:nth-child(3){background:#f4d6c9}
+[data-note="3"] span:nth-child(2):after,[data-note="4"] span:nth-child(3),[data-note="0"] span:first-child{box-shadow:inset 0 0 0 4px #934737}
+#status{font-size:15px;color:#cac8bc;margin-top:14px}
+section+section{border-top:1px solid #25252226}
+.plans,.faq{padding:86px 0}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:7%;margin:42px 0 24px}
+.prices article{border-top:2px solid #ff8653;padding-top:26px}
+.prices strong{display:block;color:#ff8653;font-size:22px;margin:16px 0}
+.faq{max-width:850px}
+details{border-bottom:1px solid #b9b4aa;padding:6px 0}
+summary{cursor:pointer;list-style:none;font-size:21px;font-weight:700;letter-spacing:-.035em;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:18px 0;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary h3{font-size:inherit;font-weight:inherit;line-height:1.25;letter-spacing:inherit;text-wrap:pretty}
+summary:after{content:'+';font:26px Legend,ui-monospace,monospace;flex-shrink:0}
+details[open] summary:after{content:'\2212'}
+details p{margin:0 0 20px;max-width:64ch}
+.faq h2{margin-bottom:28px}
+footer{padding:50px 0}
+footer p{max-width:68ch;font-size:16px}
+footer div{flex-wrap:wrap;gap:4px 22px;margin-top:20px;font-size:16px}
+@media (prefers-reduced-motion: no-preference){
+  html{scroll-behavior:smooth}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+@media(max-width:800px){
+  .grid,.hero .grid,.prices{grid-template-columns:1fr;gap:32px}
+  .grid,.plans,.faq{padding:54px 0}
+  .hero .grid{padding:36px 0 40px}
+  .wrap{width:min(89%,540px)}
+  .reverse figure{order:0}
+  nav{padding:14px 0;gap:8px}
+  nav a{font-size:14px}
+  nav div{gap:8px}
+  nav a{min-width:44px;justify-content:center}
+  nav a:last-child{justify-content:flex-end;min-width:36px}
+  .brand{font-size:22px;gap:8px}
+  .brand img{width:38px;height:38px;border-radius:9px}
+  h1{font-size:min(15.2vw,86px)}
+  h2{font-size:min(11vw,54px)}
+  .label,small{font-size:12px}
+  .label{margin-bottom:16px}
+  .hero p{margin:20px 0}
+  body,button{font-size:17px}
+  summary{font-size:19px}
+}
+@media(max-width:379px){
+  .brand{font-size:19px;gap:6px}
+  .brand img{width:32px;height:32px}
+}
+@media(max-width:349px){
+  nav{flex-wrap:wrap}
+  nav div{width:100%;justify-content:space-between}
+}
+figure img[src$="/progress.jpg"]{clip-path:inset(1% 0 .5%)}
+.prices strong{text-wrap:balance}
+footer p a{display:inline}
 </style>
 </head>
 <body>
+<header><nav class="wrap" aria-label="Primary"><span class="brand"><img src="/thirdbench/assets/icon.webp" width="192" height="192" alt="">Thirdbench</span>
+<div><a href="#listen">Listen</a><a href="#plans">Pricing</a><a href="#questions">FAQ</a></div></nav></header>
 <main>
-  <div class="head">
-    <img class="icon" src="/thirdbench/assets/icon.png" alt="Thirdbench app icon" width="64" height="64">
-    <div>
-      <h1>Thirdbench</h1>
-      <p class="sub">Intervals, chords &amp; pitch for iOS</p>
-    </div>
-  </div>
-
-  <p>Thirdbench is an offline ear training app built around side-by-side comparison. When you miss an interval or chord, replay both answers from the same starting note on a sampled grand piano so you can hear the exact difference. Then try singing a piano note back and watch your pitch trace as you hold it.</p>
-
-  <h2>Support</h2>
-  <p>If you run into an issue, have a question about a drill, or need help with a purchase, email <a href="mailto:L@LF.WTF">L@LF.WTF</a>. Including your iPhone model and iOS version helps me reproduce bugs faster.</p>
-
-  <h2>Common questions</h2>
-  <ul>
-    <li><strong>Restoring Thirdbench Pro:</strong> Open Settings inside the app and tap Restore Purchases. You can also restore from the Thirdbench Pro sheet.</li>
-    <li><strong>Managing or cancelling an annual subscription:</strong> Subscriptions are handled by Apple. Open Settings in Thirdbench and tap Manage Subscription, or go to your Apple Account subscriptions in iOS Settings.</li>
-    <li><strong>Microphone access:</strong> Microphone permission is only used for optional Sing back practice. Vocal recordings stay in temporary memory and are never written to disk or uploaded.</li>
-  </ul>
-
-  <h2>Legal and privacy</h2>
-  <p><a href="/thirdbench/privacy/">Privacy policy</a> &middot; <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard Terms of Use</a></p>
-
-  <footer>
-    <p class="label"><a href="/">lf.wtf</a> &middot; <a href="/thirdbench/privacy/">Privacy</a> &middot; <a rel="me" href="https://x.com/cybermynd">X</a> &middot; <a rel="me" href="https://www.instagram.com/levfo/">Instagram</a> &middot; Built in Fort Worth, Texas</p>
-  </footer>
+<section class="hero"><div class="wrap grid"><div>
+<h1><span class="label">Ear training app for iPhone</span>Hear what<br>you missed.</h1>
+<p>You heard a major third. The piano played a minor third. Thirdbench lets you replay both from the same starting note so you can hear exactly where they differ.</p>
+<!-- APP_STORE_URL: when Thirdbench has an App Store ID, turn this element into <a href="https://apps.apple.com/app/idXXXXXXXXXX">Download on the App Store</a> -->
+<span id="app-store-link">Coming soon to the App Store</span>
+<small>Free download with optional Pro</small>
+</div>
+<figure><img src="/thirdbench/assets/thirds.jpg" width="900" height="1341" fetchpriority="high" alt="Interval ear training result on C4. The orange E flat is one semitone below the E you chose."></figure>
+</div></section>
+<section class="dark" id="listen"><div class="wrap grid"><div>
+<span class="label">01 / Interval ear training</span>
+<h2>Listen for the second note.</h2>
+<p>Play a minor third, then a major third. Both start on middle C. The first ends on E flat, three semitones up. The second goes one piano key farther, to E.</p>
+<p>Try them in reverse order. Once you know which ending to listen for, close your eyes and sing it before you press play.</p>
+</div>
+<div>
+<div class="keys" aria-hidden="true"><span><b>C</b></span><span></span><span><b>E</b></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="plays"><button type="button" value="3" aria-pressed="false">Minor third</button><button type="button" value="4" aria-pressed="false">Major third</button></div>
+<p id="status" role="status">This demo uses simple tones. The app plays a sampled grand piano.</p>
+</div></div></section>
+<section class="mint"><div class="wrap grid reverse"><div>
+<span class="label">02 / Chord recognition</span>
+<h2>Change the middle note.</h2>
+<p>Keep C and G where they are. Put E between them and play all three notes together. That’s a C major triad. Lower E to E flat and you have C minor.</p>
+<p>Start with just major and minor triads. If you mix them up, replay the two chords from the same root. Listen for the change you just heard in the thirds.</p>
+<p>Thirdbench Pro adds five more choices. Save a pair you often mix up and practice just those two.</p>
+</div><figure><img loading="lazy" decoding="async" src="/thirdbench/assets/chords.jpg" width="900" height="1339" alt="Thirdbench Pro chord recognition drill with four triad choices and three seventh chords."></figure></div></section>
+<section><div class="wrap grid"><div>
+<span class="label">03 / Pitch training</span>
+<h2>Hold the E flat.</h2>
+<p>Sing the upper note of the minor third. The orange line follows your voice as you sing. Below the center line you’re flat. Above it you’re sharp.</p>
+<p>This take starts low, rises past the note and settles just above it. The singer spent 1.8 seconds within 25 cents of E flat. A cent is one hundredth of a semitone.</p>
+<p>Replay your take on its own, then listen to the piano target again. You can also practice matching a single note without doing an interval drill.</p>
+</div><figure><img loading="lazy" decoding="async" src="/thirdbench/assets/voice.jpg" width="900" height="1079" alt="Sing back pitch trace ending 4 cents sharp on E flat, with 1.8 seconds in range."></figure></div></section>
+<section class="mint"><div class="wrap grid reverse"><div>
+<span class="label">04 / Progress</span>
+<h2>Both misses were a semitone high.</h2>
+<p>You scored eight out of ten. Twice you mistook a minor third for a major third. You got every major third right.</p>
+<p>Tap “Practice these thirds” in your results to try just those two intervals. After a few rounds, look back through your completed sessions to see whether you still mix them up.</p>
+<p>Progress keeps your practice streak and suggests what to work on next.</p>
+</div><figure><img loading="lazy" decoding="async" src="/thirdbench/assets/progress.jpg" width="900" height="1419" alt="Progress shows one of three minor thirds correct and all three major thirds correct, with a free practice round for thirds."></figure></div></section>
+<section class="dark" id="plans"><div class="wrap plans">
+<span class="label">Pricing</span><h2>Practice thirds for free.</h2>
+<div class="prices"><article><h3>Free</h3><strong>$0</strong>
+<p>Choose a basic ascending interval set or practice major and minor triads. Replay both answers after a miss and review completed sessions in Progress.</p>
+<p>You get 10 sing-back prompts a day. Listening drills work without microphone access.</p></article>
+<article><h3>Thirdbench Pro</h3><strong>$19.99 a year after a 7-day free trial<br>or $29.99 for lifetime access</strong>
+<p>Build sets of 2 to 6 intervals from unison to octave. Add descending and harmonic drills or sing without a daily limit.</p>
+<p>Practice diminished and augmented triads plus major, minor and dominant seventh chords. Save your own chord selections.</p>
+<p>The annual plan renews automatically. Lifetime is a one-time purchase.</p></article></div>
+<small>For iPhone with iOS 17 or later</small>
+</div></section>
+<section class="wrap faq" id="questions"><h2>Common questions</h2>
+<details><summary><h3>How do I use Thirdbench as a relative pitch trainer?</h3></summary><p>For relative pitch training, start with the ascending thirds set. Listen to the distance between the notes. You can tell a major third from a minor third without knowing the name of the first note. Try the same exercise with a different starting note when it comes up.</p></details>
+<details><summary><h3>What’s a harmonic interval?</h3></summary><p>In an ascending interval you hear the lower note first. In a descending interval you hear the higher note first. In a harmonic interval both notes sound together. Descending and harmonic drills require Pro.</p></details>
+<details><summary><h3>Can I use Thirdbench as an ear training app for singers?</h3></summary><p>Yes. Match a single piano note or sing the upper note of an interval. If you tend to start in tune and drift flat, look for the point where the trace dips below the target. Singing is optional.</p></details>
+<details><summary><h3>Does Thirdbench keep my recordings?</h3></summary><p>No. Sing back uses the microphone only when you choose to sing. Your take stays in temporary memory on your device for replay. Thirdbench never saves it to disk or uploads it.</p></details>
+<details><summary><h3>Can I practice offline?</h3></summary><p>Yes. The app runs on your iPhone without a server or an account. There are no ads or tracking in the app.</p></details>
+<details><summary><h3>Does it fit both iPhone Duo screens?</h3></summary><p>Yes. Thirdbench has layouts for the 7.6-inch inner screen and the 5.4-inch outer screen.</p></details>
+<details><summary><h3>How do I restore Pro?</h3></summary><p>Open Settings in Thirdbench and tap Restore Purchases. You can also restore from the Thirdbench Pro sheet.</p></details>
+<details><summary><h3>Where can I cancel the annual subscription?</h3></summary><p>Open Settings in Thirdbench and tap Manage Subscription. You can also manage or cancel through your Apple Account subscriptions in iPhone Settings.</p></details>
+</section>
 </main>
+<footer class="dark"><div class="wrap" style="display:block">
+<h2>Support</h2>
+<p>For help with a drill or purchase, email <a href="mailto:L@LF.WTF">L@LF.WTF</a>. Include your iPhone model and iOS version so I can reproduce the issue.</p>
+<p>Piano samples in Thirdbench come from Salamander Grand Piano V3 by Alexander Holm, licensed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
+<div><a href="/">lf.wtf</a><a href="/thirdbench/privacy/">Privacy policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard Terms of Use</a><a href="/harmony/">Harmony Palette</a><a href="/kippu/">Kippu</a><a rel="me" href="https://x.com/cybermynd">X</a><a rel="me" href="https://www.instagram.com/levfo/">Instagram</a></div>
+</div></footer>
+<script>
+let audio, output, timers=[];
+const keyboard=document.querySelector('.keys'), buttons=document.querySelectorAll('.plays button');
+for(const button of buttons) button.onclick=async()=>{
+ try{
+  const AudioCtx=window.AudioContext||window.webkitAudioContext;
+  audio ||= new AudioCtx();
+  await audio.resume();
+  timers.forEach(clearTimeout);
+  if(output) output.disconnect();
+  output=audio.createGain();
+  output.connect(audio.destination);
+  buttons.forEach(b=>{
+   const on=b===button;
+   b.classList.toggle('active',on);
+   b.setAttribute('aria-pressed',String(on));
+  });
+  timers=[0,+button.value].map((step,i)=>{
+   const t=audio.currentTime+i*.72, osc=audio.createOscillator(), gain=audio.createGain();
+   osc.frequency.value=440*2**((step-9)/12);
+   gain.gain.setValueAtTime(0,t).linearRampToValueAtTime(.15,t+.015).exponentialRampToValueAtTime(.001,t+.65);
+   osc.connect(gain).connect(output);
+   osc.start(t); osc.stop(t+.66);
+   return setTimeout(()=>keyboard.dataset.note=step,i*720);
+  });
+  timers.push(setTimeout(()=>{
+   delete keyboard.dataset.note;
+   button.classList.remove('active');
+   button.setAttribute('aria-pressed','false');
+  },1380));
+ }catch{document.querySelector('#status').textContent='Audio unavailable. Try another browser to hear the two intervals.'}
+};
+</script>
 </body>
 </html>

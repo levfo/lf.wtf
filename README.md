@@ -18,6 +18,8 @@ Levi Foster's site. Plain static HTML, no build step, no framework.
     /kippu/privacy    
     /grnge/           GRNGE, black-and-white photo prints for iPhone
     /grnge/privacy    
+    /thirdbench/      Thirdbench, ear training for iPhone (English only for now)
+    /thirdbench/privacy
     /teleframe/      Teleframe, Windows screen recorder sold for 9.99 USD; /teleframe/thanks/ is the noindex download page
     /riposte/        RIPOSTE, first-person 1v1 sword fighting (the game runs at riposte.lf.wtf)
     /carmeet/         Carmeet, the browser car meet (the game itself runs at carmeet.lf.wtf)
