@@ -10,6 +10,18 @@
 <meta name="robots" content="index, follow">
 <meta name="author" content="Levi Foster">
 <meta name="theme-color" content="#FF723E">
+<link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/privacy/">
+<link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/privacy/">
+<link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/privacy/">
+<link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/privacy/">
+<link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/privacy/">
+<link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/privacy/">
+<link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/privacy/">
+<link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/privacy/">
+<link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/privacy/">
+<link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/privacy/">
+<link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/privacy/">
 <link rel="canonical" href="https://lf.wtf/thirdbench/privacy/">
 <link rel="icon" href="/thirdbench/assets/icon.png">
 <link rel="apple-touch-icon" href="/thirdbench/assets/icon.png">
@@ -45,6 +57,8 @@ main{padding:56px 0 76px}
 .doc h2{font-size:clamp(24px,3vw,32px);margin-top:36px;padding-top:26px;border-top:1px solid #d6d1c6}
 .doc a{color:#a0360d;font-weight:600}
 .doc a:hover{text-decoration-thickness:2px}
+/* The German heading "Datenschutzerklärung" is one long word and ran past the edge on phones. */
+h1{hyphens:auto;-webkit-hyphens:auto}
 code{font:500 .88em Legend,ui-monospace,SFMono-Regular,Menlo,monospace;background:#f5f2ea;padding:2px 6px;border-radius:6px}
 footer{background:#242522;color:#f5f2ea;padding:48px 0}
 footer a{color:#ff8653}
@@ -71,6 +85,15 @@ footer .origin{margin-top:14px;color:#cac8bc}
   .doc{padding:22px}
   nav .back{text-align:right}
 }
+
+/* i18n:start */
+.i18n{max-width:var(--w,initial);margin:0 auto;padding:26px 22px 40px;display:flex;flex-wrap:wrap;
+gap:6px 14px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.55;
+justify-content:center}
+.i18n a{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
+.i18n a:hover{border-bottom-color:currentColor}
+.i18n span[aria-current]{opacity:.5;cursor:default}
+/* i18n:end */
 </style>
 </head>
 <body>
@@ -126,5 +149,19 @@ footer .origin{margin-top:14px;color:#cac8bc}
     <p class="label origin">Built in Fort Worth, Texas</p>
   </div>
 </footer>
+
+<nav class="i18n" aria-label="Language">
+  <span aria-current="true" lang="en">English</span>
+  <a href="/de/thirdbench/privacy/" hreflang="de" lang="de">Deutsch</a>
+  <a href="/es/thirdbench/privacy/" hreflang="es" lang="es">Español</a>
+  <a href="/es-mx/thirdbench/privacy/" hreflang="es-MX" lang="es-MX">Español (MX)</a>
+  <a href="/fr/thirdbench/privacy/" hreflang="fr" lang="fr">Français</a>
+  <a href="/it/thirdbench/privacy/" hreflang="it" lang="it">Italiano</a>
+  <a href="/ja/thirdbench/privacy/" hreflang="ja" lang="ja">日本語</a>
+  <a href="/ko/thirdbench/privacy/" hreflang="ko" lang="ko">한국어</a>
+  <a href="/nl/thirdbench/privacy/" hreflang="nl" lang="nl">Nederlands</a>
+  <a href="/pt-br/thirdbench/privacy/" hreflang="pt-BR" lang="pt-BR">Português (BR)</a>
+  <a href="/zh-hans/thirdbench/privacy/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+</nav>
 </body>
 </html>

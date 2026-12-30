@@ -62,6 +62,8 @@ PAGES = {
     "kippu/privacy/index.html": "kippu/privacy/",
     "grnge/index.html": "grnge/",
     "grnge/privacy/index.html": "grnge/privacy/",
+    "thirdbench/index.html": "thirdbench/",
+    "thirdbench/privacy/index.html": "thirdbench/privacy/",
     #: Carmeet, the browser car meet. The game itself lives at carmeet.lf.wtf; this is its page.
     "carmeet/index.html": "carmeet/",
     "riposte/index.html": "riposte/",

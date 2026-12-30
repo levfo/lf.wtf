@@ -19,8 +19,6 @@ ROOT = Path(__file__).resolve().parent.parent
 #: translated, so they carry eleven entries each like everything else.
 ENGLISH_ONLY = {
     "hearthvale/play/": "the Hearthvale game itself; its interface exists only in English",
-    "thirdbench/": "Thirdbench landing page; English only for now",
-    "thirdbench/privacy/": "Thirdbench privacy policy; English only for now",
 }
 
 WEIGHT = {"": ("weekly", "1.0"), "frmt/": ("monthly", "0.9"), "modul8/": ("monthly", "0.9"),

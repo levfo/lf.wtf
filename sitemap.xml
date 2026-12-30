@@ -2972,6 +2972,402 @@
     <priority>0.2</priority>
   </url>
   <url>
+    <loc>https://lf.wtf/thirdbench/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/de/thirdbench/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/es/thirdbench/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/es-mx/thirdbench/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/fr/thirdbench/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/it/thirdbench/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/ja/thirdbench/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/ko/thirdbench/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/nl/thirdbench/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/pt-br/thirdbench/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/zh-hans/thirdbench/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/thirdbench/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/privacy/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/de/thirdbench/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/privacy/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/es/thirdbench/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/privacy/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/es-mx/thirdbench/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/privacy/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/fr/thirdbench/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/privacy/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/it/thirdbench/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/privacy/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/ja/thirdbench/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/privacy/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/ko/thirdbench/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/privacy/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/nl/thirdbench/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/privacy/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/pt-br/thirdbench/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/privacy/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lf.wtf/zh-hans/thirdbench/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/privacy/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://lf.wtf/carmeet/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://lf.wtf/carmeet/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lf.wtf/de/carmeet/"/>
@@ -4759,19 +5155,5 @@
     <lastmod>2026-12-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
-  </url>
-  <!-- English only: Thirdbench landing page; English only for now -->
-  <url>
-    <loc>https://lf.wtf/thirdbench/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <!-- English only: Thirdbench privacy policy; English only for now -->
-  <url>
-    <loc>https://lf.wtf/thirdbench/privacy/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
 </urlset>

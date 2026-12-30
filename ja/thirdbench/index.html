@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-66ZSZNSB3X"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-66ZSZNSB3X');</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thirdbench：iPhone 用聴音・イヤートレーニングアプリ | 音程 &amp; コード</title>
+<meta name="description" content="間違えた音程やコードを同じピアノの基準音から聴き比べ。Thirdbench は歌った音程をリアルタイムで確認できる、iPhone 用のオフライン聴音・イヤートレーニングアプリです。">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Levi Foster">
+<meta name="theme-color" content="#FF723E">
+<link rel="alternate" hreflang="en" href="https://lf.wtf/thirdbench/">
+<link rel="alternate" hreflang="de" href="https://lf.wtf/de/thirdbench/">
+<link rel="alternate" hreflang="es" href="https://lf.wtf/es/thirdbench/">
+<link rel="alternate" hreflang="es-MX" href="https://lf.wtf/es-mx/thirdbench/">
+<link rel="alternate" hreflang="fr" href="https://lf.wtf/fr/thirdbench/">
+<link rel="alternate" hreflang="it" href="https://lf.wtf/it/thirdbench/">
+<link rel="alternate" hreflang="ja" href="https://lf.wtf/ja/thirdbench/">
+<link rel="alternate" hreflang="ko" href="https://lf.wtf/ko/thirdbench/">
+<link rel="alternate" hreflang="nl" href="https://lf.wtf/nl/thirdbench/">
+<link rel="alternate" hreflang="pt-BR" href="https://lf.wtf/pt-br/thirdbench/">
+<link rel="alternate" hreflang="zh-Hans" href="https://lf.wtf/zh-hans/thirdbench/">
+<link rel="alternate" hreflang="x-default" href="https://lf.wtf/thirdbench/">
+<link rel="canonical" href="https://lf.wtf/ja/thirdbench/">
+<link rel="icon" href="/thirdbench/assets/icon.png">
+<link rel="apple-touch-icon" href="/thirdbench/assets/icon.png">
+<link rel="preload" href="/assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dm-mono-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/thirdbench/assets/thirds.jpg" fetchpriority="high">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Levi Foster">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="es_MX">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:url" content="https://lf.wtf/ja/thirdbench/">
+<meta property="og:title" content="Thirdbench：聴き間違えた音を聴き比べる。">
+<meta property="og:description" content="長三度に聞こえたけれど、ピアノで鳴ったのは短三度。中央の C から両方を聴き直せます。">
+<meta property="og:image" content="https://lf.wtf/thirdbench/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thirdbench は、あなたが選んだ E の隣に半音低い E♭ を並べて表示します。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@cybermynd">
+<meta name="twitter:title" content="Thirdbench：聴き間違えた音を聴き比べる。">
+<meta name="twitter:description" content="長三度に聞こえたけれど、ピアノで鳴ったのは短三度。中央の C から両方を聴き直せます。">
+<meta name="twitter:image" content="https://lf.wtf/thirdbench/assets/og.png">
+<meta name="twitter:image:alt" content="Thirdbench は、あなたが選んだ E の隣に半音低い E♭ を並べて表示します。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://lf.wtf/thirdbench/#app",
+      "name": "Thirdbench：聴音・イヤートレーニング",
+      "alternateName": "Thirdbench",
+      "url": "https://lf.wtf/thirdbench/",
+      "image": "https://lf.wtf/thirdbench/assets/icon.png",
+      "description": "間違えた音程やコードを同じピアノの基準音から聴き比べ。Thirdbench は歌った音程をリアルタイムで確認できる、iPhone 用のオフライン聴音・イヤートレーニングアプリです。",
+      "applicationCategory": "EducationalApplication",
+      "applicationSubCategory": "Ear training",
+      "operatingSystem": "iOS 17 or later",
+      "mainEntityOfPage": {
+        "@id": "https://lf.wtf/thirdbench/#webpage"
+      },
+      "screenshot": [
+        "https://lf.wtf/thirdbench/assets/thirds.jpg",
+        "https://lf.wtf/thirdbench/assets/chords.jpg",
+        "https://lf.wtf/thirdbench/assets/voice.jpg",
+        "https://lf.wtf/thirdbench/assets/progress.jpg"
+      ],
+      "featureList": [
+        "間違えた音程とコードを同じルート音から並べて聴き直し",
+        "ユニゾンからオクターブまでの上行・下行・和声音程ドリル",
+        "三和音とセブンスコードの聴音、カスタムセット保存対応",
+        "セント単位のリアルタイムボーカルピッチ表示とメモリ内一時再生",
+        "Salamander Grand Piano V3 のサンプリング音源",
+        "練習履歴、間違えやすい組み合わせの分析、連続記録",
+        "内側の7.6インチ画面と外側の5.4インチ画面に対応した iPhone Duo 用レイアウト",
+        "オフライン動作、アカウント不要、広告なし、トラッキングなし"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "無料ダウンロード",
+          "price": "0",
+          "priceCurrency": "USD",
+          "category": "Free"
+        },
+        {
+          "@type": "Offer",
+          "name": "Thirdbench Pro 年額プラン",
+          "price": "19.99",
+          "priceCurrency": "USD",
+          "category": "Annual subscription with 7-day free trial"
+        },
+        {
+          "@type": "Offer",
+          "name": "Thirdbench Pro 買い切り版",
+          "price": "29.99",
+          "priceCurrency": "USD",
+          "category": "One-time purchase"
+        }
+      ],
+      "author": {
+        "@id": "https://lf.wtf/#levifoster"
+      },
+      "publisher": {
+        "@id": "https://lf.wtf/#levifoster"
+      },
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://lf.wtf/thirdbench/#webpage",
+      "url": "https://lf.wtf/thirdbench/",
+      "name": "Thirdbench：iPhone 用聴音・イヤートレーニングアプリ | 音程 & コード",
+      "description": "間違えた音程やコードを同じピアノの基準音から聴き比べ。Thirdbench は歌った音程をリアルタイムで確認できる、iPhone 用のオフライン聴音・イヤートレーニングアプリです。",
+      "isPartOf": {
+        "@id": "https://lf.wtf/#website"
+      },
+      "about": {
+        "@id": "https://lf.wtf/thirdbench/#app"
+      },
+      "primaryImageOfPage": "https://lf.wtf/thirdbench/assets/og.png",
+      "dateModified": "2026-12-29",
+      "inLanguage": "ja",
+      "breadcrumb": {
+        "@id": "https://lf.wtf/thirdbench/#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://lf.wtf/thirdbench/#faq"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://lf.wtf/thirdbench/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Levi Foster",
+          "item": "https://lf.wtf/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Thirdbench",
+          "item": "https://lf.wtf/thirdbench/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lf.wtf/thirdbench/#faq",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Thirdbench で相対音感を鍛えるには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "相対音感のトレーニングには、上行三度のセットから始めてください。2つの音の隔たりに耳を傾けます。最初の音名を知らなくても、長三度と短三度は聴き分けられます。別の基準音が出たときも同じように試してみてください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "和声音程とは何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "上行音程は低い音が先、下行音程は高い音が先に鳴ります。和声音程では2つの音が同時に鳴ります。下行音程と和声音程の練習には Pro が必要です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Thirdbench は歌の練習用イヤートレーニングアプリとしても使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。ピアノの単音に合わせて歌うことも、2音のうち高い方を歌うこともできます。歌い出しは合っているのに次第に下がる癖があるなら、線が目標の下に落ちる箇所を確認してみてください。歌う練習は任意です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Thirdbench は私の録音を保存しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。Sing back は歌う練習を選んだときだけマイクを使います。録音は聴き直しのため端末の一時メモリにだけ置かれ、Thirdbench がストレージに保存したりアップロードしたりすることは決してありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "オフラインで練習できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。アプリはサーバーもアカウントも使わず iPhone 上で動作します。広告もトラッキングもありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone Duo の両方の画面に対応していますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。Thirdbench は 内側の7.6インチ画面と外側の5.4インチ画面の両方に合わせたレイアウトを備えています。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pro を復元するにはどうすればいいですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Thirdbench 内の Settings を開き、Restore Purchases をタップしてください。Thirdbench Pro の画面からも復元できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "年額サブスクリプションはどこで解約できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Thirdbench 内の Settings を開き、Manage Subscription をタップしてください。iPhone の「設定」にある Apple Account のサブスクリプションからも管理・解約できます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+@font-face{font-family:Bench;src:url(/assets/fonts/schibsted-grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Legend;src:url(/assets/fonts/dm-mono-500.woff2) format("woff2");font-weight:500;font-display:swap}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body,h1,h2,h3,p,figure{margin:0}
+body{background:#f5f2ea;color:#252522;font:400 18px/1.54 Bench,-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-.012em;overflow-x:clip}
+.wrap{width:min(1120px,90%);margin:auto}
+header,.hero{background:#ff723e;color:#201f1b}
+nav,.brand,nav div,footer div{display:flex;align-items:center;gap:24px}
+nav{justify-content:space-between;padding:22px 0;border-bottom:1px solid #201f1b66}
+.brand{font-size:29px;font-weight:850;letter-spacing:-.03em;gap:12px}
+.brand img{width:48px;height:48px;border-radius:12px}
+a{color:inherit;text-underline-offset:4px}
+nav a,footer a{display:inline-flex;align-items:center;min-height:44px}
+nav a{font-size:15px;font-weight:650;text-decoration:none}
+nav a:hover,footer a:hover{text-decoration:underline;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:7%;align-items:center;padding:88px 0}
+.hero .grid{padding:48px 0 60px;grid-template-columns:1.4fr 1fr;gap:4%}
+h1,h2,h3{font-weight:850;line-height:1;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(64px,7.65vw,102px);line-height:.93}
+small,.label{display:block;font:500 13px/1.45 Legend,ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.065em;text-transform:uppercase}
+.label{margin-bottom:22px}
+p{margin-top:18px;max-width:49ch;text-wrap:pretty}
+.hero p{font-size:clamp(18px,1.65vw,23px);max-width:39ch;line-height:1.4;font-weight:500;margin:28px 0}
+#app-store-link{display:inline-flex;align-items:center;min-height:44px;background:#242522;color:#fffdf8;padding:15px 21px;border-radius:14px;font-weight:700;font-size:17px;margin-bottom:13px;text-decoration:none}
+a#app-store-link:hover{background:#191a18}
+img{display:block;width:100%;height:auto}
+figure{width:min(100%,398px);justify-self:center;background:#f5f2ea;border-radius:30px;padding:10px 0;overflow:hidden;box-shadow:0 14px 30px #201f1b17,0 0 0 1px #201f1b18}
+.hero figure{width:min(100%,412px)}
+.dark{background:#242522;color:#f5f2ea}
+.dark .label,.dark a{color:#ff8653}
+h2{font-size:clamp(42px,4.5vw,66px)}
+h3{font-size:32px;letter-spacing:-.04em}
+.mint{background:#c2d8d5}
+.reverse{grid-template-columns:1fr 1.15fr}
+.reverse figure{order:-1}
+button{font:inherit;letter-spacing:inherit;cursor:pointer;background:#fffdf8;color:#201f1b;border:none;padding:16px 4px;min-height:44px;font-weight:700;border-radius:14px;flex:1}
+button:hover,button.active{background:#ff8653}
+button:focus-visible{outline-color:#fffdf8}
+button:before{content:'';display:inline-block;border:6px solid transparent;border-left:10px solid;margin-right:4px}
+.keys,.plays{display:flex;gap:5px}
+.keys{height:clamp(110px,12vw,166px);margin-bottom:16px}
+.keys span{flex:1;background:#fffdf8;position:relative;border-radius:6px}
+.keys span:after{content:'';position:absolute;right:-35%;z-index:1;height:59%;width:61%;background:#191a18;border-radius:0 0 5px 5px;box-shadow:0 5px 5px #0003}
+.keys span:is(:nth-child(3),:nth-child(7),:last-child):after{display:none}
+.keys span:first-child{background:#c2d8d5}
+.keys b{position:absolute;bottom:6%;width:100%;text-align:center;color:#201f1b;font:16px Legend,ui-monospace,monospace}
+.keys span:nth-child(2):after{content:'Eb';background:#ff8653;color:#201f1b;display:grid;align-items:end;text-align:center;font:15px/2 Legend,ui-monospace,monospace}
+.keys span:nth-child(3){background:#f4d6c9}
+[data-note="3"] span:nth-child(2):after,[data-note="4"] span:nth-child(3),[data-note="0"] span:first-child{box-shadow:inset 0 0 0 4px #934737}
+#status{font-size:15px;color:#cac8bc;margin-top:14px}
+section+section{border-top:1px solid #25252226}
+.plans,.faq{padding:86px 0}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:7%;margin:42px 0 24px}
+.prices article{border-top:2px solid #ff8653;padding-top:26px}
+.prices strong{display:block;color:#ff8653;font-size:22px;margin:16px 0}
+.faq{max-width:850px}
+details{border-bottom:1px solid #b9b4aa;padding:6px 0}
+summary{cursor:pointer;list-style:none;font-size:21px;font-weight:700;letter-spacing:-.035em;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:18px 0;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary h3{font-size:inherit;font-weight:inherit;line-height:1.25;letter-spacing:inherit;text-wrap:pretty}
+summary:after{content:'+';font:26px Legend,ui-monospace,monospace;flex-shrink:0}
+details[open] summary:after{content:'\2212'}
+details p{margin:0 0 20px;max-width:64ch}
+.faq h2{margin-bottom:28px}
+footer{padding:50px 0}
+footer p{max-width:68ch;font-size:16px}
+footer div{flex-wrap:wrap;gap:4px 22px;margin-top:20px;font-size:16px}
+@media (prefers-reduced-motion: no-preference){
+  html{scroll-behavior:smooth}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+@media(max-width:800px){
+  .grid,.hero .grid,.prices{grid-template-columns:1fr;gap:32px}
+  .grid,.plans,.faq{padding:54px 0}
+  .hero .grid{padding:36px 0 40px}
+  .wrap{width:min(89%,540px)}
+  .reverse figure{order:0}
+  nav{padding:14px 0;gap:8px}
+  nav a{font-size:14px}
+  nav div{gap:8px}
+  nav a{min-width:44px;justify-content:center}
+  nav a:last-child{justify-content:flex-end;min-width:36px}
+  .brand{font-size:22px;gap:8px}
+  .brand img{width:38px;height:38px;border-radius:9px}
+  h1{font-size:min(15.2vw,86px)}
+  h2{font-size:min(11vw,54px)}
+  .label,small{font-size:12px}
+  .label{margin-bottom:16px}
+  .hero p{margin:20px 0}
+  body,button{font-size:17px}
+  summary{font-size:19px}
+}
+@media(max-width:379px){
+  .brand{font-size:19px;gap:6px}
+  .brand img{width:32px;height:32px}
+}
+@media(max-width:349px){
+  nav{flex-wrap:wrap}
+  nav div{width:100%;justify-content:space-between}
+}
+figure img[src$="/progress.jpg"]{clip-path:inset(1% 0 .5%)}
+.prices strong{text-wrap:balance}
+footer p a{display:inline}
+
+/* i18n:start */
+.i18n{max-width:var(--w,initial);margin:0 auto;padding:26px 22px 40px;display:flex;flex-wrap:wrap;
+gap:6px 14px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.55;
+justify-content:center}
+.i18n a{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
+.i18n a:hover{border-bottom-color:currentColor}
+.i18n span[aria-current]{opacity:.5;cursor:default}
+/* i18n:end */
+
+html[lang="ja"] *, html[lang="ko"] *, html[lang="zh-Hans"] * { letter-spacing: normal !important; }
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="メインナビゲーション"><span class="brand"><img src="/thirdbench/assets/icon.webp" width="192" height="192" alt="">Thirdbench</span>
+<div><a href="#listen">試聴</a><a href="#plans">料金</a><a href="#questions">FAQ</a></div></nav></header>
+<main>
+<section class="hero"><div class="wrap grid"><div>
+<h1><span class="label">iPhone 用聴音・イヤートレーニングアプリ</span>聴き違いを<br>比べよう。</h1>
+<p>長三度に聞こえたのに、ピアノで鳴ったのは短三度。Thirdbench なら同じ基準音から両方を聴き直せるので、どこが違うのかはっきり分かります。</p>
+<!-- APP_STORE_URL: when Thirdbench has an App Store ID, turn this element into <a href="https://apps.apple.com/app/idXXXXXXXXXX">Download on the App Store</a> -->
+<span id="app-store-link">App Store でまもなく公開</span>
+<small>無料ダウンロード（Pro は任意購入）</small>
+</div>
+<figure><img src="/thirdbench/assets/thirds.jpg" width="900" height="1341" fetchpriority="high" alt="C4 を基準にした音程の聴き取りの結果画面。オレンジ色の E♭ が、選んだ E より半音下に表示されています。"></figure>
+</div></section>
+<section class="dark" id="listen"><div class="wrap grid"><div>
+<span class="label">01 / 音程の聴き取り</span>
+<h2>2つ目の音に耳を澄ます。</h2>
+<p>まず短三度、次に長三度を鳴らしてみてください。どちらも中央の C から始まります。最初は半音3つ上の E♭。次はピアノの鍵盤1つ分先、E まで上がります。</p>
+<p>逆の順番でも試してみてください。狙うべき2つ目の音が分かってきたら、目を閉じて再生を押す前に自分で歌ってみましょう。</p>
+</div>
+<div>
+<div class="keys" aria-hidden="true"><span><b>C</b></span><span></span><span><b>E</b></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="plays"><button type="button" value="3" aria-pressed="false">短三度</button><button type="button" value="4" aria-pressed="false">長三度</button></div>
+<p id="status" role="status">このデモはシンプルな音色です。アプリではサンプリングしたグランドピアノが鳴ります。</p>
+</div></div></section>
+<section class="mint"><div class="wrap grid reverse"><div>
+<span class="label">02 / コード聴音</span>
+<h2>真ん中の音を変える。</h2>
+<p>C と G はそのままにして、間に E を入れて3音を同時に鳴らします。これが C メジャーの三和音。E を E♭ に下げると C マイナーになります。</p>
+<p>まずはメジャーとマイナーの三和音だけを練習しましょう。迷ったら、同じルート音から2つのコードを聴き直してみてください。さっきの三度と同じ変化が聴こえます。</p>
+<p>Thirdbench Pro では選択肢がさらに5つ増えます。よく間違える組み合わせを保存して、その2つだけを集中的に練習できます。</p>
+</div><figure><img loading="lazy" decoding="async" src="/thirdbench/assets/chords.jpg" width="900" height="1339" alt="4つの三和音と3つのセブンスコードから選ぶ Thirdbench Pro のコード聴音画面。"></figure></div></section>
+<section><div class="wrap grid"><div>
+<span class="label">03 / ピッチトレーニング</span>
+<h2>E♭ を保つ。</h2>
+<p>短三度の上の音を歌ってください。オレンジ色の線があなたの声に合わせて動きます。中央の線より下なら低く、上なら高い状態です。</p>
+<p>このテイクは低めから始まり、狙う音を少し通り過ぎてそのすぐ上に落ち着いています。E♭ との差が25セント以内に収まっていた時間は 1.8秒。1セントは半音の100分の1です。</p>
+<p>自分の声だけを聴き直してから、もう一度ピアノの目標音を聴けます。音程ドリルなしで、単音に合わせて歌う練習も可能です。</p>
+</div><figure><img loading="lazy" decoding="async" src="/thirdbench/assets/voice.jpg" width="900" height="1079" alt="Sing back のピッチ曲線。目標範囲内に収まった時間は1.8秒で、最後は E♭ より4セント高くなっています。"></figure></div></section>
+<section class="mint"><div class="wrap grid reverse"><div>
+<span class="label">04 / Progress（進捗）</span>
+<h2>2回の間違いはどちらも半音高め。</h2>
+<p>10問中8問正解。短三度を長三度と答えたのが2回。長三度はすべて正解でした。</p>
+<p>結果画面で「Practice these thirds」をタップすると、その2つの音程だけを練習できます。何周か終えたら、過去のセッションを見返してまだ迷うか確認してみてください。</p>
+<p>Progress タブでは連続練習日数を記録し、次に取り組むべき内容を提案します。</p>
+</div><figure><img loading="lazy" decoding="async" src="/thirdbench/assets/progress.jpg" width="900" height="1419" alt="Progress の画面。短三度は3問中1問、長三度は3問すべて正解。三度の無料練習も選べます。"></figure></div></section>
+<section class="dark" id="plans"><div class="wrap plans">
+<span class="label">料金</span><h2>三度の練習は無料。</h2>
+<div class="prices"><article><h3>無料</h3><strong>$0</strong>
+<p>基本的な上行音程セットや、メジャー・マイナーの三和音を練習できます。間違えたら両方の答えを聴き直し、完了したセッションを Progress で振り返れます。</p>
+<p>歌って答える練習は1日10回まで。聴き取りドリルはマイクの許可なしで使えます。</p></article>
+<article><h3>Thirdbench Pro</h3><strong>7日間の無料トライアル後、年額 $19.99<br>または $29.99 で買い切り</strong>
+<p>ユニゾンからオクターブまで、2〜6個の音程で自由にセットを作成。下行音程と和声音程の練習も追加でき、歌う練習の1日あたりの上限もなくなります。</p>
+<p>減三和音・増三和音に加え、メジャーセブンス、マイナーセブンス、ドミナントセブンスコードを練習。自分用のコードセットも保存できます。</p>
+<p>年額プランは自動更新されます。買い切りなら一度の支払いでずっと使えます。</p></article></div>
+<small>iOS 17 以降を搭載した iPhone に対応</small>
+</div></section>
+<section class="wrap faq" id="questions"><h2>よくある質問</h2>
+<details><summary><h3>Thirdbench で相対音感を鍛えるには？</h3></summary><p>相対音感のトレーニングには、上行三度のセットから始めてください。2つの音の隔たりに耳を傾けます。最初の音名を知らなくても、長三度と短三度は聴き分けられます。別の基準音が出たときも同じように試してみてください。</p></details>
+<details><summary><h3>和声音程とは何ですか？</h3></summary><p>上行音程は低い音が先、下行音程は高い音が先に鳴ります。和声音程では2つの音が同時に鳴ります。下行音程と和声音程の練習には Pro が必要です。</p></details>
+<details><summary><h3>Thirdbench は歌の練習用イヤートレーニングアプリとしても使えますか？</h3></summary><p>はい。ピアノの単音に合わせて歌うことも、2音のうち高い方を歌うこともできます。歌い出しは合っているのに次第に下がる癖があるなら、線が目標の下に落ちる箇所を確認してみてください。歌う練習は任意です。</p></details>
+<details><summary><h3>Thirdbench は私の録音を保存しますか？</h3></summary><p>いいえ。Sing back は歌う練習を選んだときだけマイクを使います。録音は聴き直しのため端末の一時メモリにだけ置かれ、Thirdbench がストレージに保存したりアップロードしたりすることは決してありません。</p></details>
+<details><summary><h3>オフラインで練習できますか？</h3></summary><p>はい。アプリはサーバーもアカウントも使わず iPhone 上で動作します。広告もトラッキングもありません。</p></details>
+<details><summary><h3>iPhone Duo の両方の画面に対応していますか？</h3></summary><p>はい。Thirdbench は 内側の7.6インチ画面と外側の5.4インチ画面の両方に合わせたレイアウトを備えています。</p></details>
+<details><summary><h3>Pro を復元するにはどうすればいいですか？</h3></summary><p>Thirdbench 内の Settings を開き、Restore Purchases をタップしてください。Thirdbench Pro の画面からも復元できます。</p></details>
+<details><summary><h3>年額サブスクリプションはどこで解約できますか？</h3></summary><p>Thirdbench 内の Settings を開き、Manage Subscription をタップしてください。iPhone の「設定」にある Apple Account のサブスクリプションからも管理・解約できます。</p></details>
+</section>
+</main>
+<footer class="dark"><div class="wrap" style="display:block">
+<h2>サポート</h2>
+<p>練習や購入については、 <a href="mailto:L@LF.WTF">L@LF.WTF</a> までメールでお問い合わせください。問題を再現できるよう、iPhone のモデルと iOS のバージョンをお書き添えください。</p>
+<p>Thirdbench のピアノ音源には Alexander Holm による Salamander Grand Piano V3 を使用しています。ライセンス： <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
+<div><a href="/">lf.wtf</a><a href="/thirdbench/privacy/">プライバシーポリシー</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 標準利用規約</a><a href="/harmony/">Harmony Palette</a><a href="/kippu/">Kippu</a><a rel="me" href="https://x.com/cybermynd">X</a><a rel="me" href="https://www.instagram.com/levfo/">Instagram</a></div>
+</div></footer>
+<script>
+let audio, output, timers=[];
+const keyboard=document.querySelector('.keys'), buttons=document.querySelectorAll('.plays button');
+for(const button of buttons) button.onclick=async()=>{
+ try{
+  const AudioCtx=window.AudioContext||window.webkitAudioContext;
+  audio ||= new AudioCtx();
+  await audio.resume();
+  timers.forEach(clearTimeout);
+  if(output) output.disconnect();
+  output=audio.createGain();
+  output.connect(audio.destination);
+  buttons.forEach(b=>{
+   const on=b===button;
+   b.classList.toggle('active',on);
+   b.setAttribute('aria-pressed',String(on));
+  });
+  timers=[0,+button.value].map((step,i)=>{
+   const t=audio.currentTime+i*.72, osc=audio.createOscillator(), gain=audio.createGain();
+   osc.frequency.value=440*2**((step-9)/12);
+   gain.gain.setValueAtTime(0,t).linearRampToValueAtTime(.15,t+.015).exponentialRampToValueAtTime(.001,t+.65);
+   osc.connect(gain).connect(output);
+   osc.start(t); osc.stop(t+.66);
+   return setTimeout(()=>keyboard.dataset.note=step,i*720);
+  });
+  timers.push(setTimeout(()=>{
+   delete keyboard.dataset.note;
+   button.classList.remove('active');
+   button.setAttribute('aria-pressed','false');
+  },1380));
+ }catch{document.querySelector('#status').textContent='Audio unavailable. Try another browser to hear the two intervals.'}
+};
+</script>
+
+<nav class="i18n" aria-label="Language">
+  <a href="/thirdbench/" hreflang="en" lang="en">English</a>
+  <a href="/de/thirdbench/" hreflang="de" lang="de">Deutsch</a>
+  <a href="/es/thirdbench/" hreflang="es" lang="es">Español</a>
+  <a href="/es-mx/thirdbench/" hreflang="es-MX" lang="es-MX">Español (MX)</a>
+  <a href="/fr/thirdbench/" hreflang="fr" lang="fr">Français</a>
+  <a href="/it/thirdbench/" hreflang="it" lang="it">Italiano</a>
+  <span aria-current="true" lang="ja">日本語</span>
+  <a href="/ko/thirdbench/" hreflang="ko" lang="ko">한국어</a>
+  <a href="/nl/thirdbench/" hreflang="nl" lang="nl">Nederlands</a>
+  <a href="/pt-br/thirdbench/" hreflang="pt-BR" lang="pt-BR">Português (BR)</a>
+  <a href="/zh-hans/thirdbench/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+</nav>
+</body>
+</html>

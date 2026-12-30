@@ -1139,6 +1139,7 @@ GRNGE does not collect any data. There is no account, no analytics, no advertisi
 
 # Thirdbench: Ear training app for iPhone | Intervals & chords
 Source: https://lf.wtf/thirdbench/
+Languages: English, plus German, Spanish, Mexican Spanish, French, Italian, Japanese, Korean, Dutch, Brazilian Portuguese and Simplified Chinese under the locale prefixes, for example https://lf.wtf/ja/thirdbench/
 
 ## Thirdbench
 
@@ -1232,6 +1233,7 @@ Piano samples in Thirdbench come from Salamander Grand Piano V3 by Alexander Hol
 
 # Thirdbench Privacy Policy
 Source: https://lf.wtf/thirdbench/privacy/
+Languages: English, plus German, Spanish, Mexican Spanish, French, Italian, Japanese, Korean, Dutch, Brazilian Portuguese and Simplified Chinese under the locale prefixes, for example https://lf.wtf/ja/thirdbench/privacy/
 
 Last updated 29 December 2026.
 
