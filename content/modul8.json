@@ -168,18 +168,18 @@
     "pt-BR": "O MODUL8 é um kit de modulação de imagem para iPhone. Vinte e nove efeitos, cada um modelado sobre um jeito específico pelo qual o hardware de verdade falhava: fita que perdia o tracking, tubos que floresciam nas bordas, um sinal de satélite que caía, compressão que desistia no meio de um quadro. Empilhe, reordene, e transforme uma foto ou um clipe de vídeo em algo que parece ter saído de uma máquina que já estava morrendo.",
     "zh-Hans": "MODUL8 是一套 iPhone 上的图像调制工具。二十九种效果，每一种都对应真实硬件当年出错的某种具体方式：跑了带的磁带、边缘晕开的显像管、失锁的卫星信号、在一帧中途放弃的压缩。把它们叠起来、换个顺序，一张照片或一段视频就会变成像是从一台已经在垂死的机器里吐出来的东西。"
   },
-  "The nineteen classic effects are free, there are no ads, everything renders on your phone,\n      and nothing you open in it is ever uploaded.": {
+  "The fifteen classic effects are free, there are no ads, everything renders on your phone,\n      and nothing you open in it is ever uploaded.": {
     "kind": "text:p",
-    "de": "Die neunzehn klassischen Effekte sind kostenlos, es gibt keine Werbung, alles wird auf deinem Telefon gerechnet, und nichts, was du darin öffnest, wird je hochgeladen.",
-    "es": "Los diecinueve efectos clásicos son gratis, no hay anuncios, todo se procesa en tu móvil y nada de lo que abres en ella se sube nunca.",
-    "es-MX": "Los diecinueve efectos clásicos son gratis, no hay anuncios, todo se procesa en tu celular y nada de lo que abres en ella se sube nunca.",
-    "fr": "Les dix-neuf effets classiques sont gratuits, il n'y a pas de publicité, tout est calculé sur votre téléphone, et rien de ce que vous y ouvrez n'est jamais envoyé.",
-    "it": "I diciannove effetti classici sono gratis, non c'è pubblicità, tutto viene elaborato sul tuo telefono, e niente di quello che ci apri viene mai caricato.",
-    "ja": "定番の十九のエフェクトは無料で、広告はなく、描画はすべてあなたの端末の上で行われ、開いたものがアップロードされることは一度もありません。",
-    "ko": "기본 효과 열아홉 가지는 무료이고, 광고는 없으며, 모든 렌더링이 당신의 휴대폰에서 이루어지고, 앱에서 연 것은 무엇도 업로드되지 않습니다.",
-    "nl": "De negentien klassieke effecten zijn gratis, er zijn geen advertenties, alles wordt op je telefoon gerenderd, en niets wat je erin opent wordt ooit geüpload.",
-    "pt-BR": "Os dezenove efeitos clássicos são grátis, não há anúncios, tudo é renderizado no seu telefone, e nada do que você abre nele é enviado, nunca.",
-    "zh-Hans": "十九种经典效果免费，没有广告，一切都在你的手机上渲染，你在里面打开的任何东西都不会被上传。"
+    "de": "Die fünfzehn klassischen Effekte sind kostenlos, es gibt keine Werbung, alles wird auf deinem Telefon gerechnet, und nichts, was du darin öffnest, wird je hochgeladen.",
+    "es": "Los quince efectos clásicos son gratis, no hay anuncios, todo se procesa en tu móvil y nada de lo que abres en ella se sube nunca.",
+    "es-MX": "Los quince efectos clásicos son gratis, no hay anuncios, todo se procesa en tu celular y nada de lo que abres en ella se sube nunca.",
+    "fr": "Les quinze effets classiques sont gratuits, il n'y a pas de publicité, tout est calculé sur votre téléphone, et rien de ce que vous y ouvrez n'est jamais envoyé.",
+    "it": "I quindici effetti classici sono gratis, non c'è pubblicità, tutto viene elaborato sul tuo telefono, e niente di quello che ci apri viene mai caricato.",
+    "ja": "定番の十五のエフェクトは無料で、広告はなく、描画はすべてあなたの端末の上で行われ、開いたものがアップロードされることは一度もありません。",
+    "ko": "기본 효과 열다섯 가지는 무료이고, 광고는 없으며, 모든 렌더링이 당신의 휴대폰에서 이루어지고, 앱에서 연 것은 무엇도 업로드되지 않습니다.",
+    "nl": "De vijftien klassieke effecten zijn gratis, er zijn geen advertenties, alles wordt op je telefoon gerenderd, en niets wat je erin opent wordt ooit geüpload.",
+    "pt-BR": "Os quinze efeitos clássicos são grátis, não há anúncios, tudo é renderizado no seu telefone, e nada do que você abre nele é enviado, nunca.",
+    "zh-Hans": "十五种经典效果免费，没有广告，一切都在你的手机上渲染，你在里面打开的任何东西都不会被上传。"
   },
   "Download on the App Store": {
     "kind": "text:a",
@@ -376,18 +376,18 @@
     "pt-BR": "Vinte e nove efeitos. Cada um deles é um modo de falha real.",
     "zh-Hans": "二十九种效果。每一种都是真实存在过的失效方式。"
   },
-  "They are not variations on a theme. Each one models something different, which is why stacking\n      them gets interesting instead of muddy. Nineteen classics are free, and ten more come with\n      Premium.": {
+  "They are not variations on a theme. Each one models something different, which is why stacking\n      them gets interesting instead of muddy. Fifteen classics are free, and fourteen more come with\n      Premium.": {
     "kind": "text:p",
-    "de": "Sie sind keine Variationen eines Themas. Jeder bildet etwas anderes nach, und darum wird das Stapeln interessant statt matschig. Neunzehn Klassiker sind kostenlos, zehn weitere gibt es mit Premium.",
-    "es": "No son variaciones sobre un tema. Cada uno modela algo distinto, y por eso apilarlos resulta interesante en vez de embarrado. Diecinueve clásicos son gratis, y diez más vienen con Premium.",
-    "es-MX": "No son variaciones sobre un tema. Cada uno modela algo distinto, y por eso apilarlos resulta interesante en vez de embarrado. Diecinueve clásicos son gratis, y diez más vienen con Premium.",
-    "fr": "Ce ne sont pas des variations sur un thème. Chacun modélise quelque chose de différent, et c'est pourquoi les empiler devient intéressant au lieu de devenir boueux. Dix-neuf classiques sont gratuits, et dix de plus viennent avec Premium.",
-    "it": "Non sono variazioni su un tema. Ognuno modella qualcosa di diverso, ed è per questo che impilarli diventa interessante invece che fangoso. Diciannove classici sono gratis, e altri dieci arrivano con Premium.",
-    "ja": "同じ主題の変奏ではありません。どれも別のものを再現しているので、重ねると濁るのではなく、面白くなります。定番の十九は無料で、さらに十が Premium で加わります。",
-    "ko": "하나의 주제에 대한 변주가 아닙니다. 각각이 서로 다른 것을 모델링하기 때문에, 쌓으면 탁해지는 대신 흥미로워집니다. 기본 열아홉 가지는 무료이고, 열 가지가 Premium으로 더해집니다.",
-    "nl": "Het zijn geen variaties op een thema. Elk modelleert iets anders, en daarom wordt stapelen interessant in plaats van modderig. Negentien klassiekers zijn gratis, en nog tien komen met Premium.",
-    "pt-BR": "Não são variações sobre um tema. Cada um modela algo diferente, e é por isso que empilhá-los fica interessante em vez de embolado. Dezenove clássicos são grátis, e mais dez vêm com o Premium.",
-    "zh-Hans": "它们不是同一个主题的变奏。每一种模拟的都是不同的东西，所以叠起来会变得有意思，而不是糊成一团。十九种经典效果免费，另外十种随 Premium 提供。"
+    "de": "Sie sind keine Variationen eines Themas. Jeder bildet etwas anderes nach, und darum wird das Stapeln interessant statt matschig. Fünfzehn Klassiker sind kostenlos, vierzehn weitere gibt es mit Premium.",
+    "es": "No son variaciones sobre un tema. Cada uno modela algo distinto, y por eso apilarlos resulta interesante en vez de embarrado. Quince clásicos son gratis, y catorce más vienen con Premium.",
+    "es-MX": "No son variaciones sobre un tema. Cada uno modela algo distinto, y por eso apilarlos resulta interesante en vez de embarrado. Quince clásicos son gratis, y catorce más vienen con Premium.",
+    "fr": "Ce ne sont pas des variations sur un thème. Chacun modélise quelque chose de différent, et c'est pourquoi les empiler devient intéressant au lieu de devenir boueux. Quinze classiques sont gratuits, et quatorze de plus viennent avec Premium.",
+    "it": "Non sono variazioni su un tema. Ognuno modella qualcosa di diverso, ed è per questo che impilarli diventa interessante invece che fangoso. Quindici classici sono gratis, e altri quattordici arrivano con Premium.",
+    "ja": "同じ主題の変奏ではありません。どれも別のものを再現しているので、重ねると濁るのではなく、面白くなります。定番の十五は無料で、さらに十四が Premium で加わります。",
+    "ko": "하나의 주제에 대한 변주가 아닙니다. 각각이 서로 다른 것을 모델링하기 때문에, 쌓으면 탁해지는 대신 흥미로워집니다. 기본 열다섯 가지는 무료이고, 열네 가지가 Premium으로 더해집니다.",
+    "nl": "Het zijn geen variaties op een thema. Elk modelleert iets anders, en daarom wordt stapelen interessant in plaats van modderig. Vijftien klassiekers zijn gratis, en nog veertien komen met Premium.",
+    "pt-BR": "Não são variações sobre um tema. Cada um modela algo diferente, e é por isso que empilhá-los fica interessante em vez de embolado. Quinze clássicos são grátis, e mais quatorze vêm com o Premium.",
+    "zh-Hans": "它们不是同一个主题的变奏。每一种模拟的都是不同的东西，所以叠起来会变得有意思，而不是糊成一团。十五种经典效果免费，另外十四种随 Premium 提供。"
   },
   "Analogue video": {
     "kind": "text:h3",
@@ -506,18 +506,18 @@
     "pt-BR": "Effects: CRT · Crush · Dither · RGB Split · Invert · Film · Noise · Distortion",
     "zh-Hans": "Effects: CRT · Crush · Dither · RGB Split · Invert · Film · Noise · Distortion"
   },
-  "Ten more with Premium": {
+  "10 new Premium effects in 2.0": {
     "kind": "text:h3",
-    "de": "Zehn weitere mit Premium",
-    "es": "Diez más con Premium",
-    "es-MX": "Diez más con Premium",
-    "fr": "Dix de plus avec Premium",
-    "it": "Altri dieci con Premium",
-    "ja": "Premium でさらに十",
-    "ko": "Premium으로 열 가지 더",
-    "nl": "Nog tien met Premium",
-    "pt-BR": "Mais dez com o Premium",
-    "zh-Hans": "Premium 再加十种"
+    "de": "10 neue Premium-Effekte in 2.0",
+    "es": "10 efectos Premium nuevos en la 2.0",
+    "es-MX": "10 efectos Premium nuevos en la 2.0",
+    "fr": "10 nouveaux effets Premium dans la version 2.0",
+    "it": "10 nuovi effetti Premium nella versione 2.0",
+    "ja": "2.0 で追加された 10 種類の Premium エフェクト",
+    "ko": "2.0에서 추가된 Premium 효과 10가지",
+    "nl": "10 nieuwe Premium-effecten in 2.0",
+    "pt-BR": "10 novos efeitos Premium na versão 2.0",
+    "zh-Hans": "2.0 新增的 10 种 Premium 效果"
   },
   "New in 2.0, and each one another machine to fail through: a satellite feed losing lock,\n            a broadcast arriving twice and leaving a ghost, slow-scan television, teletext, a fax\n            line, a picture reposted until it wears out, a webcam, a handheld games console, a\n            magnet held to a tube, and tape chewed up by the deck.": {
     "kind": "text:p",
@@ -545,18 +545,18 @@
     "pt-BR": "Effects: Satellite · Ghosting · Slow Scan · Teletext · Fax · Repost · Webcam · Handheld · Magnet · Chewed",
     "zh-Hans": "Effects: Satellite · Ghosting · Slow Scan · Teletext · Fax · Repost · Webcam · Handheld · Magnet · Chewed"
   },
-  "Free · 19 classics": {
+  "Free · 15 classics": {
     "kind": "text:p",
-    "de": "Kostenlos · 19 Klassiker",
-    "es": "Gratis · 19 clásicos",
-    "es-MX": "Gratis · 19 clásicos",
-    "fr": "Gratuit · 19 classiques",
-    "it": "Gratis · 19 classici",
-    "ja": "無料 · 定番の 19 種類",
-    "ko": "무료 · 기본 19가지",
-    "nl": "Gratis · 19 klassiekers",
-    "pt-BR": "Grátis · 19 clássicos",
-    "zh-Hans": "免费 · 19 种经典效果"
+    "de": "Kostenlos · 15 Klassiker",
+    "es": "Gratis · 15 clásicos",
+    "es-MX": "Gratis · 15 clásicos",
+    "fr": "Gratuit · 15 classiques",
+    "it": "Gratis · 15 classici",
+    "ja": "無料 · 定番の 15 種類",
+    "ko": "무료 · 기본 15가지",
+    "nl": "Gratis · 15 klassiekers",
+    "pt-BR": "Grátis · 15 clássicos",
+    "zh-Hans": "免费 · 15 种经典效果"
   },
   "NOISE": {
     "kind": "text:span",
@@ -805,18 +805,18 @@
     "pt-BR": "SINCRONIA",
     "zh-Hans": "信号同步"
   },
-  "Premium · 10 new in 2.0": {
+  "Premium · 14 effects": {
     "kind": "text:p",
-    "de": "Premium · 10 neue in 2.0",
-    "es": "Premium · 10 nuevos en la 2.0",
-    "es-MX": "Premium · 10 nuevos en la 2.0",
-    "fr": "Premium · 10 nouveaux dans la 2.0",
-    "it": "Premium · 10 nuovi nella 2.0",
-    "ja": "Premium · 2.0 で新しい 10 種類",
-    "ko": "Premium · 2.0의 새 효과 10가지",
-    "nl": "Premium · 10 nieuw in 2.0",
-    "pt-BR": "Premium · 10 novos na 2.0",
-    "zh-Hans": "Premium · 2.0 新增 10 种"
+    "de": "Premium · 14 Effekte",
+    "es": "Premium · 14 efectos",
+    "es-MX": "Premium · 14 efectos",
+    "fr": "Premium · 14 effets",
+    "it": "Premium · 14 effetti",
+    "ja": "Premium · 14 種類",
+    "ko": "Premium · 14가지",
+    "nl": "Premium · 14 effecten",
+    "pt-BR": "Premium · 14 efeitos",
+    "zh-Hans": "Premium · 14种效果"
   },
   "SATELLITE": {
     "kind": "text:span",
@@ -1429,18 +1429,18 @@
     "pt-BR": "Grátis. O Premium é opcional.",
     "zh-Hans": "免费。Premium 是可选的。"
   },
-  "The nineteen classic effects, the layers and the built-in presets work without a\n        subscription, and there are no ads. Premium adds everything new in 2.0 and bigger exports.\n        You can try any Premium feature on your own photo first: only saving asks.": {
+  "The fifteen classic effects, the layers and the built-in presets work without a\n        subscription, and there are no ads. Premium adds everything new in 2.0 and bigger exports.\n        You can try any Premium feature on your own photo first: only saving asks.": {
     "kind": "text:p",
-    "de": "Die neunzehn klassischen Effekte, die Ebenen und die eingebauten Presets funktionieren ohne Abo, und es gibt keine Werbung. Premium bringt alles Neue aus 2.0 und größere Exporte. Du kannst jede Premium-Funktion vorher an deinem eigenen Foto ausprobieren: Erst beim Sichern wird gefragt.",
-    "es": "Los diecinueve efectos clásicos, las capas y los preajustes incluidos funcionan sin suscripción, y no hay anuncios. Premium añade todo lo nuevo de la 2.0 y exportaciones más grandes. Puedes probar cualquier función Premium primero en tu propia foto: solo al guardar se te pregunta.",
-    "es-MX": "Los diecinueve efectos clásicos, las capas y los preajustes incluidos funcionan sin suscripción, y no hay anuncios. Premium agrega todo lo nuevo de la 2.0 y exportaciones más grandes. Puedes probar cualquier función Premium primero en tu propia foto: solo al guardar se te pregunta.",
-    "fr": "Les dix-neuf effets classiques, les calques et les préréglages intégrés fonctionnent sans abonnement, et il n'y a pas de publicité. Premium ajoute tout ce qui est nouveau dans la 2.0 et des exports plus grands. Vous pouvez essayer n'importe quelle fonction Premium sur votre propre photo d'abord : seul l'enregistrement la demande.",
-    "it": "I diciannove effetti classici, i livelli e i preset inclusi funzionano senza abbonamento, e non c'è pubblicità. Premium aggiunge tutto ciò che è nuovo nella 2.0 ed esportazioni più grandi. Puoi provare qualsiasi funzione Premium prima sulla tua foto: solo il salvataggio te lo chiede.",
-    "ja": "定番の十九のエフェクト、レイヤー、収録のプリセットはサブスクリプションなしで使え、広告もありません。Premium では 2.0 の新機能すべてと、より大きな書き出しが加わります。Premium の機能はどれも、まず自分の写真で試せます。確認が入るのは保存するときだけです。",
-    "ko": "기본 효과 열아홉 가지, 레이어, 기본 프리셋은 구독 없이 쓸 수 있고, 광고도 없습니다. Premium은 2.0의 새로운 것 전부와 더 큰 내보내기를 더합니다. Premium 기능은 모두 내 사진으로 먼저 써 볼 수 있고, 저장할 때만 묻습니다.",
-    "nl": "De negentien klassieke effecten, de lagen en de ingebouwde presets werken zonder abonnement, en er zijn geen advertenties. Premium voegt alles toe wat nieuw is in 2.0, en grotere exports. Je kunt elke Premium-functie eerst op je eigen foto proberen: alleen bewaren vraagt erom.",
-    "pt-BR": "Os dezenove efeitos clássicos, as camadas e os presets prontos funcionam sem assinatura, e não há anúncios. O Premium acrescenta tudo o que é novo na 2.0 e exportações maiores. Você pode experimentar qualquer recurso Premium antes na sua própria foto: só na hora de salvar ele pergunta.",
-    "zh-Hans": "十九种经典效果、图层和内置预设无需订阅即可使用，也没有广告。Premium 增加 2.0 的全部新功能和更大的导出尺寸。任何 Premium 功能都能先在自己的照片上试用，只有保存时才会询问。"
+    "de": "Die fünfzehn klassischen Effekte, die Ebenen und die eingebauten Presets funktionieren ohne Abo, und es gibt keine Werbung. Premium bringt alles Neue aus 2.0 und größere Exporte. Du kannst jede Premium-Funktion vorher an deinem eigenen Foto ausprobieren: Erst beim Sichern wird gefragt.",
+    "es": "Los quince efectos clásicos, las capas y los preajustes incluidos funcionan sin suscripción, y no hay anuncios. Premium añade todo lo nuevo de la 2.0 y exportaciones más grandes. Puedes probar cualquier función Premium primero en tu propia foto: solo al guardar se te pregunta.",
+    "es-MX": "Los quince efectos clásicos, las capas y los preajustes incluidos funcionan sin suscripción, y no hay anuncios. Premium agrega todo lo nuevo de la 2.0 y exportaciones más grandes. Puedes probar cualquier función Premium primero en tu propia foto: solo al guardar se te pregunta.",
+    "fr": "Les quinze effets classiques, les calques et les préréglages intégrés fonctionnent sans abonnement, et il n'y a pas de publicité. Premium ajoute tout ce qui est nouveau dans la 2.0 et des exports plus grands. Vous pouvez essayer n'importe quelle fonction Premium sur votre propre photo d'abord : seul l'enregistrement la demande.",
+    "it": "I quindici effetti classici, i livelli e i preset inclusi funzionano senza abbonamento, e non c'è pubblicità. Premium aggiunge tutto ciò che è nuovo nella 2.0 ed esportazioni più grandi. Puoi provare qualsiasi funzione Premium prima sulla tua foto: solo il salvataggio te lo chiede.",
+    "ja": "定番の十五のエフェクト、レイヤー、収録のプリセットはサブスクリプションなしで使え、広告もありません。Premium では 2.0 の新機能すべてと、より大きな書き出しが加わります。Premium の機能はどれも、まず自分の写真で試せます。確認が入るのは保存するときだけです。",
+    "ko": "기본 효과 열다섯 가지, 레이어, 기본 프리셋은 구독 없이 쓸 수 있고, 광고도 없습니다. Premium은 2.0의 새로운 것 전부와 더 큰 내보내기를 더합니다. Premium 기능은 모두 내 사진으로 먼저 써 볼 수 있고, 저장할 때만 묻습니다.",
+    "nl": "De vijftien klassieke effecten, de lagen en de ingebouwde presets werken zonder abonnement, en er zijn geen advertenties. Premium voegt alles toe wat nieuw is in 2.0, en grotere exports. Je kunt elke Premium-functie eerst op je eigen foto proberen: alleen bewaren vraagt erom.",
+    "pt-BR": "Os quinze efeitos clássicos, as camadas e os presets prontos funcionam sem assinatura, e não há anúncios. O Premium acrescenta tudo o que é novo na 2.0 e exportações maiores. Você pode experimentar qualquer recurso Premium antes na sua própria foto: só na hora de salvar ele pergunta.",
+    "zh-Hans": "十五种经典效果、图层和内置预设无需订阅即可使用，也没有广告。Premium 增加 2.0 的全部新功能和更大的导出尺寸。任何 Premium 功能都能先在自己的照片上试用，只有保存时才会询问。"
   },
   "Free": {
     "kind": "text:span",
@@ -1455,18 +1455,18 @@
     "pt-BR": "Grátis",
     "zh-Hans": "免费"
   },
-  "19 classic effects, layers, the built-in presets, saves at 1024 pixels, no ads": {
+  "15 classic effects, layers, the built-in presets, saves at 1024 pixels, no ads": {
     "kind": "text:li",
-    "de": "19 klassische Effekte, Ebenen, die eingebauten Presets, Sichern in 1024 Pixeln, keine Werbung",
-    "es": "19 efectos clásicos, capas, los preajustes incluidos, guardado a 1024 píxeles, sin anuncios",
-    "es-MX": "19 efectos clásicos, capas, los preajustes incluidos, guardado a 1024 píxeles, sin anuncios",
-    "fr": "19 effets classiques, calques, préréglages intégrés, enregistrement en 1024 pixels, aucune publicité",
-    "it": "19 effetti classici, livelli, i preset inclusi, salvataggio a 1024 pixel, nessuna pubblicità",
-    "ja": "定番の 19 のエフェクト、レイヤー、収録のプリセット、1024 ピクセルでの保存、広告なし",
-    "ko": "기본 효과 19가지, 레이어, 기본 프리셋, 1024픽셀 저장, 광고 없음",
-    "nl": "19 klassieke effecten, lagen, de ingebouwde presets, bewaren in 1024 pixels, geen advertenties",
-    "pt-BR": "19 efeitos clássicos, camadas, os presets prontos, salvamento em 1024 pixels, sem anúncios",
-    "zh-Hans": "19 种经典效果、图层、内置预设，以 1024 像素保存，无广告"
+    "de": "15 klassische Effekte, Ebenen, die eingebauten Presets, Sichern in 1024 Pixeln, keine Werbung",
+    "es": "15 efectos clásicos, capas, los preajustes incluidos, guardado a 1024 píxeles, sin anuncios",
+    "es-MX": "15 efectos clásicos, capas, los preajustes incluidos, guardado a 1024 píxeles, sin anuncios",
+    "fr": "15 effets classiques, calques, préréglages intégrés, enregistrement en 1024 pixels, aucune publicité",
+    "it": "15 effetti classici, livelli, i preset inclusi, salvataggio a 1024 pixel, nessuna pubblicità",
+    "ja": "定番の 15 のエフェクト、レイヤー、収録のプリセット、1024 ピクセルでの保存、広告なし",
+    "ko": "기본 효과 15가지, 레이어, 기본 프리셋, 1024픽셀 저장, 광고 없음",
+    "nl": "15 klassieke effecten, lagen, de ingebouwde presets, bewaren in 1024 pixels, geen advertenties",
+    "pt-BR": "15 efeitos clássicos, camadas, os presets prontos, salvamento em 1024 pixels, sem anúncios",
+    "zh-Hans": "15 种经典效果、图层、内置预设，以 1024 像素保存，无广告"
   },
   "Premium": {
     "kind": "text:span",
@@ -1481,18 +1481,18 @@
     "pt-BR": "Premium",
     "zh-Hans": "Premium"
   },
-  "Video with Sync to Audio, the ten new effects, settings that move, date stamps, masks, the Dead Air and Y2K preset packs, exports at 2048 pixels and 4K, three-second loops": {
+  "Video with Sync to Audio, 14 additional effects, settings that move, date stamps, masks, the Dead Air and Y2K preset packs, exports at 2048 pixels and 4K, three-second loops": {
     "kind": "text:li",
-    "de": "Video mit „Im Takt“, die zehn neuen Effekte, Regler, die sich von selbst bewegen, Datumsstempel, Masken, die Preset-Pakete Sendepause und Y2K, Export in 2048 Pixeln und 4K, Loops von drei Sekunden",
-    "es": "Vídeo con «Al ritmo», los diez efectos nuevos, controles que se mueven solos, marcas de fecha, máscaras, los paquetes de preajustes Fin de emisión e Y2K, exportación a 2048 píxeles y 4K, bucles de tres segundos",
-    "es-MX": "Video con “Al ritmo”, los diez efectos nuevos, controles que se mueven solos, marcas de fecha, máscaras, los paquetes de preajustes Fuera del aire y Y2K, exportación a 2048 píxeles y 4K, bucles de tres segundos",
-    "fr": "La vidéo avec « Au rythme », les dix nouveaux effets, des réglages qui bougent tout seuls, les dates incrustées, les masques, les packs de préréglages Blanc d'antenne et Y2K, l'export en 2048 pixels et en 4K, les boucles de trois secondes",
-    "it": "Video con «A tempo», i dieci nuovi effetti, controlli che si muovono da soli, date impresse, maschere, i pack di preset Fuori onda e Y2K, esportazione a 2048 pixel e 4K, loop di tre secondi",
-    "ja": "「音に合わせる」付きの動画、新しい 10 のエフェクト、ひとりでに動くパラメータ、日付スタンプ、マスク、プリセットパック「放送事故」と「Y2K」、2048 ピクセルと 4K での書き出し、3 秒のループ",
-    "ko": "‘소리에 맞추기’가 있는 동영상, 새 효과 10가지, 스스로 움직이는 설정, 날짜 스탬프, 마스킹, 방송 사고와 Y2K 프리셋 팩, 2048픽셀과 4K 내보내기, 3초 루프",
-    "nl": "Video met ‘Op het ritme’, de tien nieuwe effecten, regelaars die vanzelf bewegen, datumstempels, maskers, de presetpakketten Storing en Y2K, export in 2048 pixels en 4K, loops van drie seconden",
-    "pt-BR": "Vídeo com “No ritmo”, os dez efeitos novos, controles que se mexem sozinhos, carimbos de data, máscaras, os pacotes de presets Fora do ar e Y2K, exportação em 2048 pixels e 4K, loops de três segundos",
-    "zh-Hans": "带“跟随声音”的视频、十种新效果、会自己动的参数、日期水印、蒙版、“停播”和“千禧”预设合集、2048 像素与 4K 导出、三秒循环动画"
+    "de": "Video mit „Im Takt“, 14 weitere Effekte, Regler, die sich von selbst bewegen, Datumsstempel, Masken, die Preset-Pakete Sendepause und Y2K, Export in 2048 Pixeln und 4K, Loops von drei Sekunden",
+    "es": "Vídeo con «Al ritmo», 14 efectos más, controles que se mueven solos, marcas de fecha, máscaras, los paquetes de preajustes Fin de emisión e Y2K, exportación a 2048 píxeles y 4K, bucles de tres segundos",
+    "es-MX": "Video con “Al ritmo”, 14 efectos más, controles que se mueven solos, marcas de fecha, máscaras, los paquetes de preajustes Fuera del aire y Y2K, exportación a 2048 píxeles y 4K, bucles de tres segundos",
+    "fr": "La vidéo avec « Au rythme », 14 effets supplémentaires, des réglages qui bougent tout seuls, les dates incrustées, les masques, les packs de préréglages Blanc d'antenne et Y2K, l'export en 2048 pixels et en 4K, les boucles de trois secondes",
+    "it": "Video con «A tempo», 14 effetti in più, controlli che si muovono da soli, date impresse, maschere, i pack di preset Fuori onda e Y2K, esportazione a 2048 pixel e 4K, loop di tre secondi",
+    "ja": "「音に合わせる」付きの動画、さらに 14 種類のエフェクト、ひとりでに動くパラメータ、日付スタンプ、マスク、プリセットパック「放送事故」と「Y2K」、2048 ピクセルと 4K での書き出し、3 秒のループ",
+    "ko": "‘소리에 맞추기’가 있는 동영상, 추가 효과 14가지, 스스로 움직이는 설정, 날짜 스탬프, 마스킹, 방송 사고와 Y2K 프리셋 팩, 2048픽셀과 4K 내보내기, 3초 루프",
+    "nl": "Video met ‘Op het ritme’, 14 extra effecten, regelaars die vanzelf bewegen, datumstempels, maskers, de presetpakketten Storing en Y2K, export in 2048 pixels en 4K, loops van drie seconden",
+    "pt-BR": "Vídeo com “No ritmo”, mais 14 efeitos, controles que se mexem sozinhos, carimbos de data, máscaras, os pacotes de presets Fora do ar e Y2K, exportação em 2048 pixels e 4K, loops de três segundos",
+    "zh-Hans": "带“跟随声音”的视频、另外 14 种效果、会自己动的参数、日期水印、蒙版、“停播”和“千禧”预设合集、2048 像素与 4K 导出、三秒循环动画"
   },
   "Plans": {
     "kind": "text:span",
@@ -1572,18 +1572,18 @@
     "pt-BR": "O MODUL8 é grátis?",
     "zh-Hans": "MODUL8 是免费的吗？"
   },
-  "Yes. The 19 classic effects, layers and the built-in presets work without a subscription\n        and save at 1024 pixels, and there are no ads. Premium adds video, the ten new effects,\n        settings that move, date stamps, masks and two preset packs, plus exports at 2048 pixels and\n        4K and three-second loops. It is monthly or yearly, and the yearly plan starts with a 7-day\n        free trial.": {
+  "Yes. The 15 classic effects, layers and the built-in presets work without a subscription\n        and save at 1024 pixels, and there are no ads. Premium adds video, 14 additional effects,\n        settings that move, date stamps, masks and two preset packs, plus exports at 2048 pixels and\n        4K and three-second loops. It is monthly or yearly, and the yearly plan starts with a 7-day\n        free trial.": {
     "kind": "text:p",
-    "de": "Ja. Die 19 klassischen Effekte, Ebenen und die eingebauten Presets funktionieren ohne Abo und sichern in 1024 Pixeln, und es gibt keine Werbung. Premium bringt Video, die zehn neuen Effekte, Regler, die sich von selbst bewegen, Datumsstempel, Masken und zwei Preset-Pakete, dazu Export in 2048 Pixeln und 4K und Loops von drei Sekunden. Es läuft monatlich oder jährlich, und das Jahresabo beginnt mit einer 7-tägigen Gratis-Testphase.",
-    "es": "Sí. Los 19 efectos clásicos, las capas y los preajustes incluidos funcionan sin suscripción y guardan a 1024 píxeles, y no hay anuncios. Premium añade vídeo, los diez efectos nuevos, controles que se mueven solos, marcas de fecha, máscaras y dos paquetes de preajustes, además de exportación a 2048 píxeles y 4K y bucles de tres segundos. Es mensual o anual, y el plan anual empieza con una prueba gratuita de 7 días.",
-    "es-MX": "Sí. Los 19 efectos clásicos, las capas y los preajustes incluidos funcionan sin suscripción y guardan a 1024 píxeles, y no hay anuncios. Premium agrega video, los diez efectos nuevos, controles que se mueven solos, marcas de fecha, máscaras y dos paquetes de preajustes, además de exportación a 2048 píxeles y 4K y bucles de tres segundos. Es mensual o anual, y el plan anual empieza con una prueba gratis de 7 días.",
-    "fr": "Oui. Les 19 effets classiques, les calques et les préréglages intégrés fonctionnent sans abonnement et s'enregistrent en 1024 pixels, et il n'y a pas de publicité. Premium ajoute la vidéo, les dix nouveaux effets, des réglages qui bougent tout seuls, les dates incrustées, les masques et deux packs de préréglages, plus l'export en 2048 pixels et en 4K et les boucles de trois secondes. C'est au mois ou à l'année, et la formule annuelle commence par un essai gratuit de 7 jours.",
-    "it": "Sì. I 19 effetti classici, i livelli e i preset inclusi funzionano senza abbonamento e salvano a 1024 pixel, e non c'è pubblicità. Premium aggiunge video, i dieci nuovi effetti, controlli che si muovono da soli, date impresse, maschere e due pack di preset, più esportazione a 2048 pixel e 4K e loop di tre secondi. È mensile o annuale, e il piano annuale inizia con una prova gratuita di 7 giorni.",
-    "ja": "はい。定番の 19 のエフェクト、レイヤー、収録のプリセットはサブスクリプションなしで使え、1024 ピクセルで保存でき、広告もありません。Premium では動画、新しい 10 のエフェクト、ひとりでに動くパラメータ、日付スタンプ、マスク、2 つのプリセットパックに加え、2048 ピクセルと 4K での書き出しと 3 秒のループが使えます。月額と年額があり、年額プランは 7 日間の無料体験から始まります。",
-    "ko": "네. 기본 효과 19가지, 레이어, 기본 프리셋은 구독 없이 쓸 수 있고 1024픽셀로 저장되며, 광고도 없습니다. Premium은 동영상, 새 효과 10가지, 스스로 움직이는 설정, 날짜 스탬프, 마스킹, 프리셋 팩 두 가지에 더해 2048픽셀과 4K 내보내기, 3초 루프를 제공합니다. 월간 또는 연간이며, 연간 플랜은 7일 무료 체험으로 시작합니다.",
-    "nl": "Ja. De 19 klassieke effecten, lagen en de ingebouwde presets werken zonder abonnement en bewaren in 1024 pixels, en er zijn geen advertenties. Premium voegt video toe, de tien nieuwe effecten, regelaars die vanzelf bewegen, datumstempels, maskers en twee presetpakketten, plus export in 2048 pixels en 4K en loops van drie seconden. Het is per maand of per jaar, en het jaarabonnement begint met een gratis proefperiode van 7 dagen.",
-    "pt-BR": "Sim. Os 19 efeitos clássicos, as camadas e os presets prontos funcionam sem assinatura e salvam em 1024 pixels, e não há anúncios. O Premium acrescenta vídeo, os dez efeitos novos, controles que se mexem sozinhos, carimbos de data, máscaras e dois pacotes de presets, mais exportação em 2048 pixels e 4K e loops de três segundos. É mensal ou anual, e o plano anual começa com um teste grátis de 7 dias.",
-    "zh-Hans": "是的。19 种经典效果、图层和内置预设无需订阅即可使用，以 1024 像素保存，也没有广告。Premium 增加视频、十种新效果、会自己动的参数、日期水印、蒙版和两套预设合集，另有 2048 像素与 4K 导出以及三秒循环动画。可按月或按年订阅，年付方案先享 7 天免费试用。"
+    "de": "Ja. Die 15 klassischen Effekte, Ebenen und die eingebauten Presets funktionieren ohne Abo und sichern in 1024 Pixeln, und es gibt keine Werbung. Premium bringt Video, 14 weitere Effekte, Regler, die sich von selbst bewegen, Datumsstempel, Masken und zwei Preset-Pakete, dazu Export in 2048 Pixeln und 4K und Loops von drei Sekunden. Es läuft monatlich oder jährlich, und das Jahresabo beginnt mit einer 7-tägigen Gratis-Testphase.",
+    "es": "Sí. Los 15 efectos clásicos, las capas y los preajustes incluidos funcionan sin suscripción y guardan a 1024 píxeles, y no hay anuncios. Premium añade vídeo, 14 efectos más, controles que se mueven solos, marcas de fecha, máscaras y dos paquetes de preajustes, además de exportación a 2048 píxeles y 4K y bucles de tres segundos. Es mensual o anual, y el plan anual empieza con una prueba gratuita de 7 días.",
+    "es-MX": "Sí. Los 15 efectos clásicos, las capas y los preajustes incluidos funcionan sin suscripción y guardan a 1024 píxeles, y no hay anuncios. Premium agrega video, 14 efectos más, controles que se mueven solos, marcas de fecha, máscaras y dos paquetes de preajustes, además de exportación a 2048 píxeles y 4K y bucles de tres segundos. Es mensual o anual, y el plan anual empieza con una prueba gratis de 7 días.",
+    "fr": "Oui. Les 15 effets classiques, les calques et les préréglages intégrés fonctionnent sans abonnement et s'enregistrent en 1024 pixels, et il n'y a pas de publicité. Premium ajoute la vidéo, 14 effets supplémentaires, des réglages qui bougent tout seuls, les dates incrustées, les masques et deux packs de préréglages, plus l'export en 2048 pixels et en 4K et les boucles de trois secondes. C'est au mois ou à l'année, et la formule annuelle commence par un essai gratuit de 7 jours.",
+    "it": "Sì. I 15 effetti classici, i livelli e i preset inclusi funzionano senza abbonamento e salvano a 1024 pixel, e non c'è pubblicità. Premium aggiunge video, 14 effetti in più, controlli che si muovono da soli, date impresse, maschere e due pack di preset, più esportazione a 2048 pixel e 4K e loop di tre secondi. È mensile o annuale, e il piano annuale inizia con una prova gratuita di 7 giorni.",
+    "ja": "はい。定番の 15 のエフェクト、レイヤー、収録のプリセットはサブスクリプションなしで使え、1024 ピクセルで保存でき、広告もありません。Premium では動画、さらに 14 種類のエフェクト、ひとりでに動くパラメータ、日付スタンプ、マスク、2 つのプリセットパックに加え、2048 ピクセルと 4K での書き出しと 3 秒のループが使えます。月額と年額があり、年額プランは 7 日間の無料体験から始まります。",
+    "ko": "네. 기본 효과 15가지, 레이어, 기본 프리셋은 구독 없이 쓸 수 있고 1024픽셀로 저장되며, 광고도 없습니다. Premium은 동영상, 추가 효과 14가지, 스스로 움직이는 설정, 날짜 스탬프, 마스킹, 프리셋 팩 두 가지에 더해 2048픽셀과 4K 내보내기, 3초 루프를 제공합니다. 월간 또는 연간이며, 연간 플랜은 7일 무료 체험으로 시작합니다.",
+    "nl": "Ja. De 15 klassieke effecten, lagen en de ingebouwde presets werken zonder abonnement en bewaren in 1024 pixels, en er zijn geen advertenties. Premium voegt video toe, 14 extra effecten, regelaars die vanzelf bewegen, datumstempels, maskers en twee presetpakketten, plus export in 2048 pixels en 4K en loops van drie seconden. Het is per maand of per jaar, en het jaarabonnement begint met een gratis proefperiode van 7 dagen.",
+    "pt-BR": "Sim. Os 15 efeitos clássicos, as camadas e os presets prontos funcionam sem assinatura e salvam em 1024 pixels, e não há anúncios. O Premium acrescenta vídeo, mais 14 efeitos, controles que se mexem sozinhos, carimbos de data, máscaras e dois pacotes de presets, mais exportação em 2048 pixels e 4K e loops de três segundos. É mensal ou anual, e o plano anual começa com um teste grátis de 7 dias.",
+    "zh-Hans": "是的。15 种经典效果、图层和内置预设无需订阅即可使用，以 1024 像素保存，也没有广告。Premium 增加视频、另外 14 种效果、会自己动的参数、日期水印、蒙版和两套预设合集，另有 2048 像素与 4K 导出以及三秒循环动画。可按月或按年订阅，年付方案先享 7 天免费试用。"
   },
   "What effects are in it?": {
     "kind": "text:h3",
@@ -1598,18 +1598,18 @@
     "pt-BR": "Que efeitos tem nele?",
     "zh-Hans": "里面有哪些效果？"
   },
-  "Twenty-nine. Nineteen classics are free: Noise, Pixel Shift, RGB Split, Scanlines,\n        Distortion, Corruption, Feedback, VHS, CRT, Chroma, Film, Crush, Interlace, Invert, Datamosh,\n        Dither, Static, Sort and Sync. Ten more come with Premium: Satellite, Ghosting, Slow Scan,\n        Teletext, Fax, Repost, Webcam, Handheld, Magnet and Chewed. Stack them in any order.": {
+  "Twenty-nine. Fifteen classics are free: Noise, Pixel Shift, RGB Split, Scanlines, Distortion,\n        Feedback, VHS, CRT, Chroma, Film, Crush, Interlace, Invert, Dither and Static. Fourteen\n        more with Premium: Sort, Datamosh, Corruption, Sync, Satellite, Ghosting, Slow Scan,\n        Teletext, Fax, Repost, Webcam, Handheld, Magnet and Chewed. Stack them in any order.": {
     "kind": "text:p",
-    "de": "Neunundzwanzig. Neunzehn Klassiker sind kostenlos: Rauschen, Versatz, RGB, Bildzeilen, Verzerrung, Defekt, Rückkopplung, VHS, CRT, Chroma, Film, Crush, Zeilen, Invertieren, Datamosh, Dither, Bildrauschen, Sortieren und Sync. Zehn weitere gibt es mit Premium: Satellit, Geisterbild, Slow Scan, Videotext, Fax, Repost, Webcam, Handheld, Magnet und Bandsalat. Staple sie in beliebiger Reihenfolge.",
-    "es": "Veintinueve. Diecinueve clásicos son gratis: Ruido, Corrimiento, RGB, Líneas, Distorsión, Corrupción, Realimentación, VHS, CRT, Croma, Película, Crush, Entrelazado, Invertir, Datamosh, Tramado, Nieve, Ordenar y Sincronía. Diez más vienen con Premium: Satélite, Doble imagen, Slow Scan, Teletexto, Fax, Resubida, Webcam, Portátil, Imán y Masticada. Apílalos en el orden que quieras.",
-    "es-MX": "Veintinueve. Diecinueve clásicos son gratis: Ruido, Corrimiento, RGB, Líneas, Distorsión, Corrupción, Realimentación, VHS, CRT, Croma, Película, Crush, Entrelazado, Invertir, Datamosh, Tramado, Nieve, Ordenar y Sincronía. Diez más vienen con Premium: Satélite, Doble imagen, Slow Scan, Teletexto, Fax, Resubida, Webcam, Portátil, Imán y Masticada. Apílalos en el orden que quieras.",
-    "fr": "Vingt-neuf. Dix-neuf classiques sont gratuits : Bruit, Décalage, RVB, Lignes, Distorsion, Corruption, Retour, VHS, CRT, Chroma, Pellicule, Crush, Entrelacé, Inversion, Datamosh, Tramage, Neige, Tri et Synchro. Dix de plus viennent avec Premium : Satellite, Dédoublement, Slow Scan, Télétexte, Fax, Repost, Webcam, Console, Aimant et Bande mangée. Empilez-les dans l'ordre que vous voulez.",
-    "it": "Ventinove. Diciannove classici sono gratis: Rumore, Sposta, RGB, Righe, Distorsione, Corruzione, Feedback, VHS, CRT, Croma, Pellicola, Crush, Interlaccio, Inverti, Datamosh, Dither, Neve, Ordina e Sync. Altri dieci arrivano con Premium: Satellite, Sdoppiamento, Slow Scan, Televideo, Fax, Repost, Webcam, Console, Calamita e Nastro mangiato. Impilali nell'ordine che vuoi.",
-    "ja": "29 種類です。定番の 19 種類は無料です：ノイズ、シフト、RGB分離、走査線、歪み、破損、反復、VHS、CRT、色ずれ、フィルム、劣化、インタレース、色反転、モッシュ、ディザ、砂嵐、ソート、同期ずれ。Premium でさらに 10 種類：衛星放送、ゴースト障害、低速走査、文字放送、FAX、再投稿、Webカメラ、携帯ゲーム機、磁石、テープ噛み。好きな順番で重ねられます。",
-    "ko": "스물아홉 가지입니다. 기본 19가지는 무료입니다: 노이즈, 픽셀 시프트, RGB 분리, 주사선, 왜곡, 손상, 피드백, VHS, CRT, 색 어긋남, 필름, 열화, 인터레이스, 색 반전, 모시, 디더, 지지직, 픽셀 정렬, 동기 오류. Premium으로 10가지 더: 위성 방송, 고스트 현상, 저속 주사, 문자방송, 팩스, 재업로드, 웹캠, 휴대 게임기, 자석, 테이프 씹힘. 원하는 순서로 쌓을 수 있습니다.",
-    "nl": "Negenentwintig. Negentien klassiekers zijn gratis: Ruis, Verschuif, RGB, Lijnen, Vervorming, Corruptie, Terugkoppeling, VHS, Beeldbuis, Chroma, Film, Crush, Interlace, Omkeren, Datamosh, Dither, Sneeuw, Sorteer en Sync. Nog tien komen met Premium: Satelliet, Spookbeeld, Slow Scan, Teletekst, Fax, Repost, Webcam, Handheld, Magneet en Bandsalade. Stapel ze in elke volgorde die je wilt.",
-    "pt-BR": "Vinte e nove. Dezenove clássicos são grátis: Ruído, Deslocar, RGB, Linhas, Distorção, Corrupção, Realimentação, VHS, CRT, Croma, Filme, Crush, Entrelaçamento, Inverter, Datamosh, Dither, Chuvisco, Ordenar e Sincronia. Mais dez vêm com o Premium: Satélite, Sombra, Slow Scan, Teletexto, Fax, Repost, Webcam, Portátil, Ímã e Enroscada. Empilhe na ordem que quiser.",
-    "zh-Hans": "二十九种。十九种经典效果免费：噪点、像素偏移、RGB 分离、扫描线、畸变、数据损坏、反馈、VHS、显像管、色度偏移、胶片、位深压碎、隔行扫描、反色、数据莫氏、抖动、雪花、像素排序和信号同步。Premium 再加十种：卫星、鬼影、慢扫描、图文电视、传真、电子包浆、摄像头、掌机、磁化和绞带。可以按任意顺序叠加。"
+    "de": "Neunundzwanzig. Fünfzehn Klassiker sind kostenlos: Rauschen, Versatz, RGB, Bildzeilen, Verzerrung, Rückkopplung, VHS, CRT, Chroma, Film, Crush, Zeilen, Invertieren, Dither und Bildrauschen. Vierzehn weitere mit Premium: Sortieren, Datamosh, Defekt, Sync, Satellit, Geisterbild, Slow Scan, Videotext, Fax, Repost, Webcam, Handheld, Magnet und Bandsalat. Staple sie in beliebiger Reihenfolge.",
+    "es": "Veintinueve. Quince clásicos son gratis: Ruido, Corrimiento, RGB, Líneas, Distorsión, Realimentación, VHS, CRT, Croma, Película, Crush, Entrelazado, Invertir, Tramado y Nieve. Catorce más con Premium: Ordenar, Datamosh, Corrupción, Sincronía, Satélite, Doble imagen, Slow Scan, Teletexto, Fax, Resubida, Webcam, Portátil, Imán y Masticada. Apílalos en el orden que quieras.",
+    "es-MX": "Veintinueve. Quince clásicos son gratis: Ruido, Corrimiento, RGB, Líneas, Distorsión, Realimentación, VHS, CRT, Croma, Película, Crush, Entrelazado, Invertir, Tramado y Nieve. Catorce más con Premium: Ordenar, Datamosh, Corrupción, Sincronía, Satélite, Doble imagen, Slow Scan, Teletexto, Fax, Resubida, Webcam, Portátil, Imán y Masticada. Apílalos en el orden que quieras.",
+    "fr": "Vingt-neuf. Quinze classiques sont gratuits : Bruit, Décalage, RVB, Lignes, Distorsion, Retour, VHS, CRT, Chroma, Pellicule, Crush, Entrelacé, Inversion, Tramage et Neige. Quatorze de plus avec Premium : Tri, Datamosh, Corruption, Synchro, Satellite, Dédoublement, Slow Scan, Télétexte, Fax, Repost, Webcam, Console, Aimant et Bande mangée. Empilez-les dans l'ordre que vous voulez.",
+    "it": "Ventinove. Quindici classici sono gratis: Rumore, Sposta, RGB, Righe, Distorsione, Feedback, VHS, CRT, Croma, Pellicola, Crush, Interlaccio, Inverti, Dither e Neve. Altri quattordici con Premium: Ordina, Datamosh, Corruzione, Sync, Satellite, Sdoppiamento, Slow Scan, Televideo, Fax, Repost, Webcam, Console, Calamita e Nastro mangiato. Impilali nell'ordine che vuoi.",
+    "ja": "29 種類です。定番の 15 種類は無料です：ノイズ、シフト、RGB分離、走査線、歪み、反復、VHS、CRT、色ずれ、フィルム、劣化、インタレース、色反転、ディザ、砂嵐。Premiumでさらに14種類：ソート、モッシュ、破損、同期ずれ、衛星放送、ゴースト障害、低速走査、文字放送、FAX、再投稿、Webカメラ、携帯ゲーム機、磁石、テープ噛み。好きな順番で重ねられます。",
+    "ko": "스물아홉 가지입니다. 기본 15가지는 무료입니다: 노이즈, 픽셀 시프트, RGB 분리, 주사선, 왜곡, 피드백, VHS, CRT, 색 어긋남, 필름, 열화, 인터레이스, 색 반전, 디더, 지지직. Premium으로 14가지 더: 픽셀 정렬, 모시, 손상, 동기 오류, 위성 방송, 고스트 현상, 저속 주사, 문자방송, 팩스, 재업로드, 웹캠, 휴대 게임기, 자석, 테이프 씹힘. 원하는 순서로 쌓을 수 있습니다.",
+    "nl": "Negenentwintig. Vijftien klassiekers zijn gratis: Ruis, Verschuif, RGB, Lijnen, Vervorming, Terugkoppeling, VHS, Beeldbuis, Chroma, Film, Crush, Interlace, Omkeren, Dither en Sneeuw. Nog veertien met Premium: Sorteer, Datamosh, Corruptie, Sync, Satelliet, Spookbeeld, Slow Scan, Teletekst, Fax, Repost, Webcam, Handheld, Magneet en Bandsalade. Stapel ze in elke volgorde die je wilt.",
+    "pt-BR": "Vinte e nove. Quinze clássicos são grátis: Ruído, Deslocar, RGB, Linhas, Distorção, Realimentação, VHS, CRT, Croma, Filme, Crush, Entrelaçamento, Inverter, Dither e Chuvisco. Mais quatorze com o Premium: Ordenar, Datamosh, Corrupção, Sincronia, Satélite, Sombra, Slow Scan, Teletexto, Fax, Repost, Webcam, Portátil, Ímã e Enroscada. Empilhe na ordem que quiser.",
+    "zh-Hans": "二十九种。十五种经典效果免费：噪点、像素偏移、RGB 分离、扫描线、畸变、反馈、VHS、显像管、色度偏移、胶片、位深压碎、隔行扫描、反色、抖动和雪花。Premium 再加十四种：像素排序、数据莫氏、数据损坏、信号同步、卫星、鬼影、慢扫描、图文电视、传真、电子包浆、摄像头、掌机、磁化和绞带。可以按任意顺序叠加。"
   },
   "How is it different from other glitch apps?": {
     "kind": "text:h3",
@@ -1871,18 +1871,18 @@
     "pt-BR": "Um app de glitch art para iPhone com 29 efeitos empilháveis para fotos e vídeos, cada um modelado sobre um jeito específico pelo qual o hardware de verdade falhava: tracking de VHS, brilho do fósforo de CRT, um sinal de satélite caindo, corrupção de blocos por datamosh, ordenação de pixels e separação de canais RGB. Tudo é renderizado na GPU e todo o processamento roda no aparelho.",
     "zh-Hans": "一款 iPhone 上的故障艺术应用，提供 29 种可叠加效果，照片和视频都能用，每一种都对应真实硬件当年出错的某种具体方式：VHS 循迹、CRT 荧光粉晕光、失锁的卫星信号、数据莫氏的区块损坏、像素排序和 RGB 通道分离。所有渲染都在 GPU 上完成，所有处理都在设备上运行。"
   },
-  "29 stackable glitch effects: 19 classics free, 10 more with Premium": {
+  "29 stackable glitch effects: 15 classics free, 14 more with Premium": {
     "kind": "ld",
-    "de": "29 stapelbare Glitch-Effekte: 19 Klassiker kostenlos, 10 weitere mit Premium",
-    "es": "29 efectos glitch apilables: 19 clásicos gratis, 10 más con Premium",
-    "es-MX": "29 efectos glitch apilables: 19 clásicos gratis, 10 más con Premium",
-    "fr": "29 effets glitch empilables : 19 classiques gratuits, 10 de plus avec Premium",
-    "it": "29 effetti glitch impilabili: 19 classici gratis, altri 10 con Premium",
-    "ja": "積み重ねられる 29 のグリッチエフェクト：定番の 19 は無料、さらに 10 が Premium で",
-    "ko": "쌓아 올릴 수 있는 글리치 효과 29가지: 기본 19가지 무료, Premium으로 10가지 더",
-    "nl": "29 stapelbare glitch-effecten: 19 klassiekers gratis, nog 10 met Premium",
-    "pt-BR": "29 efeitos glitch empilháveis: 19 clássicos grátis, mais 10 com o Premium",
-    "zh-Hans": "29 种可叠加的故障效果：19 种经典效果免费，另有 10 种随 Premium 提供"
+    "de": "29 stapelbare Glitch-Effekte: 15 Klassiker kostenlos, 14 weitere mit Premium",
+    "es": "29 efectos glitch apilables: 15 clásicos gratis, 14 más con Premium",
+    "es-MX": "29 efectos glitch apilables: 15 clásicos gratis, 14 más con Premium",
+    "fr": "29 effets glitch empilables : 15 classiques gratuits, 14 de plus avec Premium",
+    "it": "29 effetti glitch impilabili: 15 classici gratis, altri 14 con Premium",
+    "ja": "積み重ねられる 29 のグリッチエフェクト：定番の 15 は無料、さらに 14 が Premium で",
+    "ko": "쌓아 올릴 수 있는 글리치 효과 29가지: 기본 15가지 무료, Premium으로 14가지 더",
+    "nl": "29 stapelbare glitch-effecten: 15 klassiekers gratis, nog 14 met Premium",
+    "pt-BR": "29 efeitos glitch empilháveis: 15 clássicos grátis, mais 14 com o Premium",
+    "zh-Hans": "29 种可叠加的故障效果：15 种经典效果免费，另有 14 种随 Premium 提供"
   },
   "Reorderable effect layers": {
     "kind": "ld",
@@ -2027,31 +2027,31 @@
     "pt-BR": "Renderização na GPU e processamento no aparelho, sem envio, sem anúncios",
     "zh-Hans": "GPU 渲染，设备端处理，不上传，无广告"
   },
-  "Yes. The 19 classic effects, layers and the built-in presets work without a subscription and save at 1024 pixels, and there are no ads. Premium adds video, the ten new effects, settings that move, date stamps, masks and two preset packs, plus exports at 2048 pixels and 4K and three-second loops. It is monthly or yearly, and the yearly plan starts with a 7-day free trial.": {
+  "Yes. The 15 classic effects, layers and the built-in presets work without a subscription and save at 1024 pixels, and there are no ads. Premium adds video, 14 additional effects, settings that move, date stamps, masks and two preset packs, plus exports at 2048 pixels and 4K and three-second loops. It is monthly or yearly, and the yearly plan starts with a 7-day free trial.": {
     "kind": "ld",
-    "de": "Ja. Die 19 klassischen Effekte, Ebenen und die eingebauten Presets funktionieren ohne Abo und sichern in 1024 Pixeln, und es gibt keine Werbung. Premium bringt Video, die zehn neuen Effekte, Regler, die sich von selbst bewegen, Datumsstempel, Masken und zwei Preset-Pakete, dazu Export in 2048 Pixeln und 4K und Loops von drei Sekunden. Es läuft monatlich oder jährlich, und das Jahresabo beginnt mit einer 7-tägigen Gratis-Testphase.",
-    "es": "Sí. Los 19 efectos clásicos, las capas y los preajustes incluidos funcionan sin suscripción y guardan a 1024 píxeles, y no hay anuncios. Premium añade vídeo, los diez efectos nuevos, controles que se mueven solos, marcas de fecha, máscaras y dos paquetes de preajustes, además de exportación a 2048 píxeles y 4K y bucles de tres segundos. Es mensual o anual, y el plan anual empieza con una prueba gratuita de 7 días.",
-    "es-MX": "Sí. Los 19 efectos clásicos, las capas y los preajustes incluidos funcionan sin suscripción y guardan a 1024 píxeles, y no hay anuncios. Premium agrega video, los diez efectos nuevos, controles que se mueven solos, marcas de fecha, máscaras y dos paquetes de preajustes, además de exportación a 2048 píxeles y 4K y bucles de tres segundos. Es mensual o anual, y el plan anual empieza con una prueba gratis de 7 días.",
-    "fr": "Oui. Les 19 effets classiques, les calques et les préréglages intégrés fonctionnent sans abonnement et s'enregistrent en 1024 pixels, et il n'y a pas de publicité. Premium ajoute la vidéo, les dix nouveaux effets, des réglages qui bougent tout seuls, les dates incrustées, les masques et deux packs de préréglages, plus l'export en 2048 pixels et en 4K et les boucles de trois secondes. C'est au mois ou à l'année, et la formule annuelle commence par un essai gratuit de 7 jours.",
-    "it": "Sì. I 19 effetti classici, i livelli e i preset inclusi funzionano senza abbonamento e salvano a 1024 pixel, e non c'è pubblicità. Premium aggiunge video, i dieci nuovi effetti, controlli che si muovono da soli, date impresse, maschere e due pack di preset, più esportazione a 2048 pixel e 4K e loop di tre secondi. È mensile o annuale, e il piano annuale inizia con una prova gratuita di 7 giorni.",
-    "ja": "はい。定番の 19 のエフェクト、レイヤー、収録のプリセットはサブスクリプションなしで使え、1024 ピクセルで保存でき、広告もありません。Premium では動画、新しい 10 のエフェクト、ひとりでに動くパラメータ、日付スタンプ、マスク、2 つのプリセットパックに加え、2048 ピクセルと 4K での書き出しと 3 秒のループが使えます。月額と年額があり、年額プランは 7 日間の無料体験から始まります。",
-    "ko": "네. 기본 효과 19가지, 레이어, 기본 프리셋은 구독 없이 쓸 수 있고 1024픽셀로 저장되며, 광고도 없습니다. Premium은 동영상, 새 효과 10가지, 스스로 움직이는 설정, 날짜 스탬프, 마스킹, 프리셋 팩 두 가지에 더해 2048픽셀과 4K 내보내기, 3초 루프를 제공합니다. 월간 또는 연간이며, 연간 플랜은 7일 무료 체험으로 시작합니다.",
-    "nl": "Ja. De 19 klassieke effecten, lagen en de ingebouwde presets werken zonder abonnement en bewaren in 1024 pixels, en er zijn geen advertenties. Premium voegt video toe, de tien nieuwe effecten, regelaars die vanzelf bewegen, datumstempels, maskers en twee presetpakketten, plus export in 2048 pixels en 4K en loops van drie seconden. Het is per maand of per jaar, en het jaarabonnement begint met een gratis proefperiode van 7 dagen.",
-    "pt-BR": "Sim. Os 19 efeitos clássicos, as camadas e os presets prontos funcionam sem assinatura e salvam em 1024 pixels, e não há anúncios. O Premium acrescenta vídeo, os dez efeitos novos, controles que se mexem sozinhos, carimbos de data, máscaras e dois pacotes de presets, mais exportação em 2048 pixels e 4K e loops de três segundos. É mensal ou anual, e o plano anual começa com um teste grátis de 7 dias.",
-    "zh-Hans": "是的。19 种经典效果、图层和内置预设无需订阅即可使用，以 1024 像素保存，也没有广告。Premium 增加视频、十种新效果、会自己动的参数、日期水印、蒙版和两套预设合集，另有 2048 像素与 4K 导出以及三秒循环动画。可按月或按年订阅，年付方案先享 7 天免费试用。"
+    "de": "Ja. Die 15 klassischen Effekte, Ebenen und die eingebauten Presets funktionieren ohne Abo und sichern in 1024 Pixeln, und es gibt keine Werbung. Premium bringt Video, 14 weitere Effekte, Regler, die sich von selbst bewegen, Datumsstempel, Masken und zwei Preset-Pakete, dazu Export in 2048 Pixeln und 4K und Loops von drei Sekunden. Es läuft monatlich oder jährlich, und das Jahresabo beginnt mit einer 7-tägigen Gratis-Testphase.",
+    "es": "Sí. Los 15 efectos clásicos, las capas y los preajustes incluidos funcionan sin suscripción y guardan a 1024 píxeles, y no hay anuncios. Premium añade vídeo, 14 efectos más, controles que se mueven solos, marcas de fecha, máscaras y dos paquetes de preajustes, además de exportación a 2048 píxeles y 4K y bucles de tres segundos. Es mensual o anual, y el plan anual empieza con una prueba gratuita de 7 días.",
+    "es-MX": "Sí. Los 15 efectos clásicos, las capas y los preajustes incluidos funcionan sin suscripción y guardan a 1024 píxeles, y no hay anuncios. Premium agrega video, 14 efectos más, controles que se mueven solos, marcas de fecha, máscaras y dos paquetes de preajustes, además de exportación a 2048 píxeles y 4K y bucles de tres segundos. Es mensual o anual, y el plan anual empieza con una prueba gratis de 7 días.",
+    "fr": "Oui. Les 15 effets classiques, les calques et les préréglages intégrés fonctionnent sans abonnement et s'enregistrent en 1024 pixels, et il n'y a pas de publicité. Premium ajoute la vidéo, 14 effets supplémentaires, des réglages qui bougent tout seuls, les dates incrustées, les masques et deux packs de préréglages, plus l'export en 2048 pixels et en 4K et les boucles de trois secondes. C'est au mois ou à l'année, et la formule annuelle commence par un essai gratuit de 7 jours.",
+    "it": "Sì. I 15 effetti classici, i livelli e i preset inclusi funzionano senza abbonamento e salvano a 1024 pixel, e non c'è pubblicità. Premium aggiunge video, 14 effetti in più, controlli che si muovono da soli, date impresse, maschere e due pack di preset, più esportazione a 2048 pixel e 4K e loop di tre secondi. È mensile o annuale, e il piano annuale inizia con una prova gratuita di 7 giorni.",
+    "ja": "はい。定番の 15 のエフェクト、レイヤー、収録のプリセットはサブスクリプションなしで使え、1024 ピクセルで保存でき、広告もありません。Premium では動画、さらに 14 種類のエフェクト、ひとりでに動くパラメータ、日付スタンプ、マスク、2 つのプリセットパックに加え、2048 ピクセルと 4K での書き出しと 3 秒のループが使えます。月額と年額があり、年額プランは 7 日間の無料体験から始まります。",
+    "ko": "네. 기본 효과 15가지, 레이어, 기본 프리셋은 구독 없이 쓸 수 있고 1024픽셀로 저장되며, 광고도 없습니다. Premium은 동영상, 추가 효과 14가지, 스스로 움직이는 설정, 날짜 스탬프, 마스킹, 프리셋 팩 두 가지에 더해 2048픽셀과 4K 내보내기, 3초 루프를 제공합니다. 월간 또는 연간이며, 연간 플랜은 7일 무료 체험으로 시작합니다.",
+    "nl": "Ja. De 15 klassieke effecten, lagen en de ingebouwde presets werken zonder abonnement en bewaren in 1024 pixels, en er zijn geen advertenties. Premium voegt video toe, 14 extra effecten, regelaars die vanzelf bewegen, datumstempels, maskers en twee presetpakketten, plus export in 2048 pixels en 4K en loops van drie seconden. Het is per maand of per jaar, en het jaarabonnement begint met een gratis proefperiode van 7 dagen.",
+    "pt-BR": "Sim. Os 15 efeitos clássicos, as camadas e os presets prontos funcionam sem assinatura e salvam em 1024 pixels, e não há anúncios. O Premium acrescenta vídeo, mais 14 efeitos, controles que se mexem sozinhos, carimbos de data, máscaras e dois pacotes de presets, mais exportação em 2048 pixels e 4K e loops de três segundos. É mensal ou anual, e o plano anual começa com um teste grátis de 7 dias.",
+    "zh-Hans": "是的。15 种经典效果、图层和内置预设无需订阅即可使用，以 1024 像素保存，也没有广告。Premium 增加视频、另外 14 种效果、会自己动的参数、日期水印、蒙版和两套预设合集，另有 2048 像素与 4K 导出以及三秒循环动画。可按月或按年订阅，年付方案先享 7 天免费试用。"
   },
-  "Twenty-nine. Nineteen classics are free: Noise, Pixel Shift, RGB Split, Scanlines, Distortion, Corruption, Feedback, VHS, CRT, Chroma, Film, Crush, Interlace, Invert, Datamosh, Dither, Static, Sort and Sync. Ten more come with Premium: Satellite, Ghosting, Slow Scan, Teletext, Fax, Repost, Webcam, Handheld, Magnet and Chewed. Stack them in any order.": {
+  "Twenty-nine. Fifteen classics are free: Noise, Pixel Shift, RGB Split, Scanlines, Distortion, Feedback, VHS, CRT, Chroma, Film, Crush, Interlace, Invert, Dither and Static. Fourteen more with Premium: Sort, Datamosh, Corruption, Sync, Satellite, Ghosting, Slow Scan, Teletext, Fax, Repost, Webcam, Handheld, Magnet and Chewed. Stack them in any order.": {
     "kind": "ld",
-    "de": "Neunundzwanzig. Neunzehn Klassiker sind kostenlos: Rauschen, Versatz, RGB, Bildzeilen, Verzerrung, Defekt, Rückkopplung, VHS, CRT, Chroma, Film, Crush, Zeilen, Invertieren, Datamosh, Dither, Bildrauschen, Sortieren und Sync. Zehn weitere gibt es mit Premium: Satellit, Geisterbild, Slow Scan, Videotext, Fax, Repost, Webcam, Handheld, Magnet und Bandsalat. Staple sie in beliebiger Reihenfolge.",
-    "es": "Veintinueve. Diecinueve clásicos son gratis: Ruido, Corrimiento, RGB, Líneas, Distorsión, Corrupción, Realimentación, VHS, CRT, Croma, Película, Crush, Entrelazado, Invertir, Datamosh, Tramado, Nieve, Ordenar y Sincronía. Diez más vienen con Premium: Satélite, Doble imagen, Slow Scan, Teletexto, Fax, Resubida, Webcam, Portátil, Imán y Masticada. Apílalos en el orden que quieras.",
-    "es-MX": "Veintinueve. Diecinueve clásicos son gratis: Ruido, Corrimiento, RGB, Líneas, Distorsión, Corrupción, Realimentación, VHS, CRT, Croma, Película, Crush, Entrelazado, Invertir, Datamosh, Tramado, Nieve, Ordenar y Sincronía. Diez más vienen con Premium: Satélite, Doble imagen, Slow Scan, Teletexto, Fax, Resubida, Webcam, Portátil, Imán y Masticada. Apílalos en el orden que quieras.",
-    "fr": "Vingt-neuf. Dix-neuf classiques sont gratuits : Bruit, Décalage, RVB, Lignes, Distorsion, Corruption, Retour, VHS, CRT, Chroma, Pellicule, Crush, Entrelacé, Inversion, Datamosh, Tramage, Neige, Tri et Synchro. Dix de plus viennent avec Premium : Satellite, Dédoublement, Slow Scan, Télétexte, Fax, Repost, Webcam, Console, Aimant et Bande mangée. Empilez-les dans l'ordre que vous voulez.",
-    "it": "Ventinove. Diciannove classici sono gratis: Rumore, Sposta, RGB, Righe, Distorsione, Corruzione, Feedback, VHS, CRT, Croma, Pellicola, Crush, Interlaccio, Inverti, Datamosh, Dither, Neve, Ordina e Sync. Altri dieci arrivano con Premium: Satellite, Sdoppiamento, Slow Scan, Televideo, Fax, Repost, Webcam, Console, Calamita e Nastro mangiato. Impilali nell'ordine che vuoi.",
-    "ja": "29 種類です。定番の 19 種類は無料です：ノイズ、シフト、RGB分離、走査線、歪み、破損、反復、VHS、CRT、色ずれ、フィルム、劣化、インタレース、色反転、モッシュ、ディザ、砂嵐、ソート、同期ずれ。Premium でさらに 10 種類：衛星放送、ゴースト障害、低速走査、文字放送、FAX、再投稿、Webカメラ、携帯ゲーム機、磁石、テープ噛み。好きな順番で重ねられます。",
-    "ko": "스물아홉 가지입니다. 기본 19가지는 무료입니다: 노이즈, 픽셀 시프트, RGB 분리, 주사선, 왜곡, 손상, 피드백, VHS, CRT, 색 어긋남, 필름, 열화, 인터레이스, 색 반전, 모시, 디더, 지지직, 픽셀 정렬, 동기 오류. Premium으로 10가지 더: 위성 방송, 고스트 현상, 저속 주사, 문자방송, 팩스, 재업로드, 웹캠, 휴대 게임기, 자석, 테이프 씹힘. 원하는 순서로 쌓을 수 있습니다.",
-    "nl": "Negenentwintig. Negentien klassiekers zijn gratis: Ruis, Verschuif, RGB, Lijnen, Vervorming, Corruptie, Terugkoppeling, VHS, Beeldbuis, Chroma, Film, Crush, Interlace, Omkeren, Datamosh, Dither, Sneeuw, Sorteer en Sync. Nog tien komen met Premium: Satelliet, Spookbeeld, Slow Scan, Teletekst, Fax, Repost, Webcam, Handheld, Magneet en Bandsalade. Stapel ze in elke volgorde die je wilt.",
-    "pt-BR": "Vinte e nove. Dezenove clássicos são grátis: Ruído, Deslocar, RGB, Linhas, Distorção, Corrupção, Realimentação, VHS, CRT, Croma, Filme, Crush, Entrelaçamento, Inverter, Datamosh, Dither, Chuvisco, Ordenar e Sincronia. Mais dez vêm com o Premium: Satélite, Sombra, Slow Scan, Teletexto, Fax, Repost, Webcam, Portátil, Ímã e Enroscada. Empilhe na ordem que quiser.",
-    "zh-Hans": "二十九种。十九种经典效果免费：噪点、像素偏移、RGB 分离、扫描线、畸变、数据损坏、反馈、VHS、显像管、色度偏移、胶片、位深压碎、隔行扫描、反色、数据莫氏、抖动、雪花、像素排序和信号同步。Premium 再加十种：卫星、鬼影、慢扫描、图文电视、传真、电子包浆、摄像头、掌机、磁化和绞带。可以按任意顺序叠加。"
+    "de": "Neunundzwanzig. Fünfzehn Klassiker sind kostenlos: Rauschen, Versatz, RGB, Bildzeilen, Verzerrung, Rückkopplung, VHS, CRT, Chroma, Film, Crush, Zeilen, Invertieren, Dither und Bildrauschen. Vierzehn weitere mit Premium: Sortieren, Datamosh, Defekt, Sync, Satellit, Geisterbild, Slow Scan, Videotext, Fax, Repost, Webcam, Handheld, Magnet und Bandsalat. Staple sie in beliebiger Reihenfolge.",
+    "es": "Veintinueve. Quince clásicos son gratis: Ruido, Corrimiento, RGB, Líneas, Distorsión, Realimentación, VHS, CRT, Croma, Película, Crush, Entrelazado, Invertir, Tramado y Nieve. Catorce más con Premium: Ordenar, Datamosh, Corrupción, Sincronía, Satélite, Doble imagen, Slow Scan, Teletexto, Fax, Resubida, Webcam, Portátil, Imán y Masticada. Apílalos en el orden que quieras.",
+    "es-MX": "Veintinueve. Quince clásicos son gratis: Ruido, Corrimiento, RGB, Líneas, Distorsión, Realimentación, VHS, CRT, Croma, Película, Crush, Entrelazado, Invertir, Tramado y Nieve. Catorce más con Premium: Ordenar, Datamosh, Corrupción, Sincronía, Satélite, Doble imagen, Slow Scan, Teletexto, Fax, Resubida, Webcam, Portátil, Imán y Masticada. Apílalos en el orden que quieras.",
+    "fr": "Vingt-neuf. Quinze classiques sont gratuits : Bruit, Décalage, RVB, Lignes, Distorsion, Retour, VHS, CRT, Chroma, Pellicule, Crush, Entrelacé, Inversion, Tramage et Neige. Quatorze de plus avec Premium : Tri, Datamosh, Corruption, Synchro, Satellite, Dédoublement, Slow Scan, Télétexte, Fax, Repost, Webcam, Console, Aimant et Bande mangée. Empilez-les dans l'ordre que vous voulez.",
+    "it": "Ventinove. Quindici classici sono gratis: Rumore, Sposta, RGB, Righe, Distorsione, Feedback, VHS, CRT, Croma, Pellicola, Crush, Interlaccio, Inverti, Dither e Neve. Altri quattordici con Premium: Ordina, Datamosh, Corruzione, Sync, Satellite, Sdoppiamento, Slow Scan, Televideo, Fax, Repost, Webcam, Console, Calamita e Nastro mangiato. Impilali nell'ordine che vuoi.",
+    "ja": "29 種類です。定番の 15 種類は無料です：ノイズ、シフト、RGB分離、走査線、歪み、反復、VHS、CRT、色ずれ、フィルム、劣化、インタレース、色反転、ディザ、砂嵐。Premiumでさらに14種類：ソート、モッシュ、破損、同期ずれ、衛星放送、ゴースト障害、低速走査、文字放送、FAX、再投稿、Webカメラ、携帯ゲーム機、磁石、テープ噛み。好きな順番で重ねられます。",
+    "ko": "스물아홉 가지입니다. 기본 15가지는 무료입니다: 노이즈, 픽셀 시프트, RGB 분리, 주사선, 왜곡, 피드백, VHS, CRT, 색 어긋남, 필름, 열화, 인터레이스, 색 반전, 디더, 지지직. Premium으로 14가지 더: 픽셀 정렬, 모시, 손상, 동기 오류, 위성 방송, 고스트 현상, 저속 주사, 문자방송, 팩스, 재업로드, 웹캠, 휴대 게임기, 자석, 테이프 씹힘. 원하는 순서로 쌓을 수 있습니다.",
+    "nl": "Negenentwintig. Vijftien klassiekers zijn gratis: Ruis, Verschuif, RGB, Lijnen, Vervorming, Terugkoppeling, VHS, Beeldbuis, Chroma, Film, Crush, Interlace, Omkeren, Dither en Sneeuw. Nog veertien met Premium: Sorteer, Datamosh, Corruptie, Sync, Satelliet, Spookbeeld, Slow Scan, Teletekst, Fax, Repost, Webcam, Handheld, Magneet en Bandsalade. Stapel ze in elke volgorde die je wilt.",
+    "pt-BR": "Vinte e nove. Quinze clássicos são grátis: Ruído, Deslocar, RGB, Linhas, Distorção, Realimentação, VHS, CRT, Croma, Filme, Crush, Entrelaçamento, Inverter, Dither e Chuvisco. Mais quatorze com o Premium: Ordenar, Datamosh, Corrupção, Sincronia, Satélite, Sombra, Slow Scan, Teletexto, Fax, Repost, Webcam, Portátil, Ímã e Enroscada. Empilhe na ordem que quiser.",
+    "zh-Hans": "二十九种。十五种经典效果免费：噪点、像素偏移、RGB 分离、扫描线、畸变、反馈、VHS、显像管、色度偏移、胶片、位深压碎、隔行扫描、反色、抖动和雪花。Premium 再加十四种：像素排序、数据莫氏、数据损坏、信号同步、卫星、鬼影、慢扫描、图文电视、传真、电子包浆、摄像头、掌机、磁化和绞带。可以按任意顺序叠加。"
   },
   "Most of them lay a fixed pattern over whatever you give them, so every photo comes out wearing the same costume. Each MODUL8 effect models one specific hardware failure and reads the pixels underneath before deciding what to do, so the same settings give different results on different photographs.": {
     "kind": "ld",

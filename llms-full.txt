@@ -238,7 +238,7 @@ Glitch art app for iPhone
 
 ## Break your photos on purpose.
 MODUL8 is an image modulation kit for iPhone. Twenty-nine effects, each one modelled on a specific way that real hardware used to fail: tape that lost tracking, tubes that bloomed at the edges, a satellite feed losing lock, compression that gave up halfway through a frame. Stack them, reorder them, and turn a photo or a video clip into something that looks like it came off a machine that was already dying.
-The nineteen classic effects are free, there are no ads, everything renders on your phone, and nothing you open in it is ever uploaded.
+The fifteen classic effects are free, there are no ads, everything renders on your phone, and nothing you open in it is ever uploaded.
 The idea
 
 ### A filter paints over a photo. MODUL8 damages it.
@@ -248,7 +248,7 @@ Nothing is baked in. Twenty-nine effects, stacked in any order you like.
 What is actually in there
 
 ### Twenty-nine effects. Every one of them is a real failure mode.
-They are not variations on a theme. Each one models something different, which is why stacking them gets interesting instead of muddy. Nineteen classics are free, and ten more come with Premium.
+They are not variations on a theme. Each one models something different, which is why stacking them gets interesting instead of muddy. Fifteen classics are free, and fourteen more come with Premium.
 
 ### Analogue video
 VHS tracking errors, head switching noise at the bottom of the frame, chroma delay, interlacing comb, signal sync loss, analogue static. This is the family that makes a picture look like it was recorded off a television at two in the morning.
@@ -259,10 +259,10 @@ Datamosh copies blocks from one part of the frame into another and smears the mo
 ### Display and colour
 CRT adds phosphor glow, barrel curvature and a shadow mask. Bit Crush and Dither drop the colour depth to something a machine from 1994 could hold. RGB Split pulls the three channels apart. Film Grain and Noise put texture back on top.
 
-### Ten more with Premium
+### 10 new Premium effects in 2.0
 New in 2.0, and each one another machine to fail through: a satellite feed losing lock, a broadcast arriving twice and leaving a ghost, slow-scan television, teletext, a fax line, a picture reposted until it wears out, a webcam, a handheld games console, a magnet held to a tube, and tape chewed up by the deck.
-Free · 19 classics: Noise, Pixel Shift, RGB Split, Scanlines, Distortion, Corruption, Feedback, VHS, CRT, Chroma, Film, Crush, Interlace, Invert, Datamosh, Dither, Static, Sort, Sync
-Premium · 10 new in 2.0: Satellite, Ghosting, Slow Scan, Teletext, Fax, Repost, Webcam, Handheld, Magnet, Chewed
+Free · 15 classics: Noise, Pixel Shift, RGB Split, Scanlines, Distortion, Feedback, VHS, CRT, Chroma, Film, Crush, Interlace, Invert, Dither, Static
+Premium · 14 effects: Sort, Datamosh, Corruption, Sync, Satellite, Ghosting, Slow Scan, Teletext, Fax, Repost, Webcam, Handheld, Magnet, Chewed
 Same photo, different damage
 
 ### The stack decides the picture.
@@ -290,19 +290,19 @@ Open a video clip and watch it play through your effects, then trim it to any le
 The deal
 
 ### Free. Premium is optional.
-The nineteen classic effects, the layers and the built-in presets work without a subscription, and there are no ads. Premium adds everything new in 2.0 and bigger exports. You can try any Premium feature on your own photo first: only saving asks.
-- Free 19 classic effects, layers, the built-in presets, saves at 1024 pixels, no ads
-- Premium Video with Sync to Audio, the ten new effects, settings that move, date stamps, masks, the Dead Air and Y2K preset packs, exports at 2048 pixels and 4K, three-second loops
+The fifteen classic effects, the layers and the built-in presets work without a subscription, and there are no ads. Premium adds everything new in 2.0 and bigger exports. You can try any Premium feature on your own photo first: only saving asks.
+- Free 15 classic effects, layers, the built-in presets, saves at 1024 pixels, no ads
+- Premium Video with Sync to Audio, 14 additional effects, settings that move, date stamps, masks, the Dead Air and Y2K preset packs, exports at 2048 pixels and 4K, three-second loops
 - Plans Monthly or yearly. The yearly plan starts with a 7-day free trial, and the app shows prices in your own currency.
 Questions
 
 ### The things people ask first.
 
 ### Is MODUL8 free?
-Yes. The 19 classic effects, layers and the built-in presets work without a subscription and save at 1024 pixels, and there are no ads. Premium adds video, the ten new effects, settings that move, date stamps, masks and two preset packs, plus exports at 2048 pixels and 4K and three-second loops. It is monthly or yearly, and the yearly plan starts with a 7-day free trial.
+Yes. The 15 classic effects, layers and the built-in presets work without a subscription and save at 1024 pixels, and there are no ads. Premium adds video, 14 additional effects, settings that move, date stamps, masks and two preset packs, plus exports at 2048 pixels and 4K and three-second loops. It is monthly or yearly, and the yearly plan starts with a 7-day free trial.
 
 ### What effects are in it?
-Twenty-nine. Nineteen classics are free: Noise, Pixel Shift, RGB Split, Scanlines, Distortion, Corruption, Feedback, VHS, CRT, Chroma, Film, Crush, Interlace, Invert, Datamosh, Dither, Static, Sort and Sync. Ten more come with Premium: Satellite, Ghosting, Slow Scan, Teletext, Fax, Repost, Webcam, Handheld, Magnet and Chewed. Stack them in any order.
+Twenty-nine. Fifteen classics are free: Noise, Pixel Shift, RGB Split, Scanlines, Distortion, Feedback, VHS, CRT, Chroma, Film, Crush, Interlace, Invert, Dither and Static. Fourteen more with Premium: Sort, Datamosh, Corruption, Sync, Satellite, Ghosting, Slow Scan, Teletext, Fax, Repost, Webcam, Handheld, Magnet and Chewed. Stack them in any order.
 
 ### How is it different from other glitch apps?
 Most of them lay a fixed pattern over whatever you give them, so every photo comes out wearing the same costume. Each MODUL8 effect models one specific hardware failure and reads the pixels underneath before deciding what to do, so the same settings give different results on different photographs.
@@ -638,7 +638,7 @@ Cyanotype prints, worked out from the chemistry of the 1842 process.
 
 MODUL8
 
-Nineteen stackable glitch effects, layered and reordered. Free.
+29 stackable glitch effects, layered and reordered. 15 free, 14 with Premium.
 
 Privacy · Terms · Support · lf.wtf
 
